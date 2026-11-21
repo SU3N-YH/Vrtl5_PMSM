@@ -1,0 +1,15 @@
+# Output products list for <MTPL_18x35>
+MTPL_18x35.asy
+MTPL_18x35.gise
+MTPL_18x35.ngc
+MTPL_18x35.sym
+MTPL_18x35.v
+MTPL_18x35.veo
+MTPL_18x35.xco
+MTPL_18x35.xise
+MTPL_18x35\doc\mult_gen_ds255.pdf
+MTPL_18x35\doc\mult_gen_v11_2_readme.txt
+MTPL_18x35\doc\mult_gen_v11_2_vinfo.html
+MTPL_18x35_flist.txt
+MTPL_18x35_xmdf.tcl
+_xmsgs\pn_parser.xmsgs

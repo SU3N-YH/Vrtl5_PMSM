@@ -1,0 +1,1 @@
+xst -intstyle ise -ifn "E:/SUEN27/Vrtl5_PMSM/Top_5PMSM.xst" -ofn "E:/SUEN27/Vrtl5_PMSM/Top_5PMSM.syr" 
