@@ -1,0 +1,607 @@
+--------------------------------------------------------------------------------
+Release 14.7 Trace  (nt)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+
+E:\SUEN27\14.7\ISE_DS\ISE\bin\nt\unwrapped\trce.exe -intstyle ise -v 3 -s 2 -n
+3 -fastpaths -xml Top_5PMSM.twx Top_5PMSM.ncd -o Top_5PMSM.twr Top_5PMSM.pcf
+-ucf main.ucf
+
+Design file:              Top_5PMSM.ncd
+Physical constraint file: Top_5PMSM.pcf
+Device,package,speed:     xc6slx25,ftg256,C,-2 (PRODUCTION 1.23 2013-10-13)
+Report level:             verbose report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:3412 - To improve timing, see the Timing Closure User Guide (UG612).
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths 
+   option. All paths that are not constrained will be reported in the 
+   unconstrained paths section(s) of the report.
+INFO:Timing:3339 - The clock-to-out numbers in this timing report are based on 
+   a 50 Ohm transmission line loading model.  For the details of this model, 
+   and for more information on accounting for different loading conditions, 
+   please see the device datasheet.
+
+================================================================================
+Timing constraint: TS_SYS_CLK20 = PERIOD TIMEGRP "SYS_CLK20" 50 ns HIGH 50% 
+INPUT_JITTER 0.5 ns;
+For more information, see Period Analysis in the Timing Closure User Guide (UG612).
+
+ 0 paths analyzed, 0 endpoints analyzed, 0 failing endpoints
+ 0 timing errors detected. (0 component switching limit errors)
+ Minimum period is  20.000ns.
+--------------------------------------------------------------------------------
+
+Component Switching Limit Checks: TS_SYS_CLK20 = PERIOD TIMEGRP "SYS_CLK20" 50 ns HIGH 50% INPUT_JITTER 0.5 ns;
+--------------------------------------------------------------------------------
+Slack: 2.630ns (max period limit - period)
+  Period: 50.000ns
+  Max period limit: 52.630ns (19.001MHz) (Tpllper_CLKIN)
+  Physical resource: u_clock/CLOCK/pll_base_inst/PLL_ADV/CLKIN1
+  Logical resource: u_clock/CLOCK/pll_base_inst/PLL_ADV/CLKIN1
+  Location pin: PLL_ADV_X0Y1.CLKIN2
+  Clock network: u_clock/CLOCK/pll_base_inst/PLL_ADV_ML_NEW_DIVCLK
+--------------------------------------------------------------------------------
+Slack: 2.630ns (max period limit - period)
+  Period: 50.000ns
+  Max period limit: 52.630ns (19.001MHz) (Tpllper_CLKFB)
+  Physical resource: u_clock/CLOCK/pll_base_inst/PLL_ADV/CLKFBOUT
+  Logical resource: u_clock/CLOCK/pll_base_inst/PLL_ADV/CLKFBOUT
+  Location pin: PLL_ADV_X0Y1.CLKFBOUT
+  Clock network: u_clock/CLOCK/clkfbout
+--------------------------------------------------------------------------------
+Slack: 30.000ns (period - (min low pulse limit / (low pulse / period)))
+  Period: 50.000ns
+  Low pulse: 25.000ns
+  Low pulse limit: 10.000ns (Tdcmpw_CLKIN_10_25)
+  Physical resource: u_clock/CLOCK/pll_base_inst/PLL_ADV/CLKIN1
+  Logical resource: u_clock/CLOCK/pll_base_inst/PLL_ADV/CLKIN1
+  Location pin: PLL_ADV_X0Y1.CLKIN2
+  Clock network: u_clock/CLOCK/pll_base_inst/PLL_ADV_ML_NEW_DIVCLK
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_u_clock_CLOCK_clkout2 = PERIOD TIMEGRP 
+"u_clock_CLOCK_clkout2" TS_SYS_CLK20         / 9 HIGH 50% INPUT_JITTER 0.5 ns;
+For more information, see Period Analysis in the Timing Closure User Guide (UG612).
+
+ 189313 paths analyzed, 34029 endpoints analyzed, 0 failing endpoints
+ 0 timing errors detected. (0 setup errors, 0 hold errors, 0 component switching limit errors)
+ Minimum period is   5.225ns.
+--------------------------------------------------------------------------------
+
+Paths for end point u_cordic_tdm/ang17_r_16 (SLICE_X5Y21.C5), 325 paths
+--------------------------------------------------------------------------------
+Slack (setup path):     0.330ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               u_cordic_tdm/frame_cnt_0 (FF)
+  Destination:          u_cordic_tdm/ang17_r_16 (FF)
+  Requirement:          5.555ns
+  Data Path Delay:      5.075ns (Levels of Logic = 6)
+  Clock Path Skew:      -0.031ns (0.604 - 0.635)
+  Source Clock:         clk_180mhz rising at 0.000ns
+  Destination Clock:    clk_180mhz rising at 5.555ns
+  Clock Uncertainty:    0.119ns
+
+  Clock Uncertainty:          0.119ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.226ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: u_cordic_tdm/frame_cnt_0 to u_cordic_tdm/ang17_r_16
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X5Y11.AQ       Tcko                  0.430   u_cordic_tdm/frame_cnt<3>
+                                                       u_cordic_tdm/frame_cnt_0
+    SLICE_X5Y17.B1       net (fanout=42)       1.289   u_cordic_tdm/frame_cnt<0>
+    SLICE_X5Y17.B        Tilo                  0.259   u_pci/Data_6<7>
+                                                       u_cordic_tdm/mux171291
+    SLICE_X5Y17.A5       net (fanout=2)        0.235   u_cordic_tdm/mux17129
+    SLICE_X5Y17.A        Tilo                  0.259   u_pci/Data_6<7>
+                                                       u_cordic_tdm/mux171292
+    SLICE_X4Y20.AX       net (fanout=1)        1.233   u_cordic_tdm/Mmux__n0382_rs_A<8>
+    SLICE_X4Y20.COUT     Taxcy                 0.281   u_cordic_tdm/Mmux__n0382_rs_cy<11>
+                                                       u_cordic_tdm/Mmux__n0382_rs_cy<11>
+    SLICE_X4Y21.CIN      net (fanout=1)        0.003   u_cordic_tdm/Mmux__n0382_rs_cy<11>
+    SLICE_X4Y21.COUT     Tbyp                  0.091   u_cordic_tdm/Mmux__n0382_rs_cy<15>
+                                                       u_cordic_tdm/Mmux__n0382_rs_cy<15>
+    SLICE_X4Y22.CIN      net (fanout=1)        0.003   u_cordic_tdm/Mmux__n0382_rs_cy<15>
+    SLICE_X4Y22.AMUX     Tcina                 0.210   u_pci/Data_12<3>
+                                                       u_cordic_tdm/Mmux__n0382_rs_xor<16>
+    SLICE_X5Y21.C5       net (fanout=1)        0.409   u_cordic_tdm/_n0382<16>
+    SLICE_X5Y21.CLK      Tas                   0.373   u_cordic_tdm/ang17_r<13>
+                                                       u_cordic_tdm/Mmux_frame_cnt[4]_GND_33_o_mux_31_OUT81
+                                                       u_cordic_tdm/ang17_r_16
+    -------------------------------------------------  ---------------------------
+    Total                                      5.075ns (1.903ns logic, 3.172ns route)
+                                                       (37.5% logic, 62.5% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     0.354ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               u_cordic_tdm/frame_cnt_2 (FF)
+  Destination:          u_cordic_tdm/ang17_r_16 (FF)
+  Requirement:          5.555ns
+  Data Path Delay:      5.051ns (Levels of Logic = 5)
+  Clock Path Skew:      -0.031ns (0.604 - 0.635)
+  Source Clock:         clk_180mhz rising at 0.000ns
+  Destination Clock:    clk_180mhz rising at 5.555ns
+  Clock Uncertainty:    0.119ns
+
+  Clock Uncertainty:          0.119ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.226ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: u_cordic_tdm/frame_cnt_2 to u_cordic_tdm/ang17_r_16
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X5Y11.CMUX     Tshcko                0.518   u_cordic_tdm/frame_cnt<3>
+                                                       u_cordic_tdm/frame_cnt_2
+    SLICE_X3Y18.B6       net (fanout=54)       1.564   u_cordic_tdm/frame_cnt<2>
+    SLICE_X3Y18.B        Tilo                  0.259   u_cordic_tdm/theta_snap<13>
+                                                       u_cordic_tdm/mux17181
+    SLICE_X3Y18.A5       net (fanout=2)        0.239   u_cordic_tdm/mux1718
+    SLICE_X3Y18.A        Tilo                  0.259   u_cordic_tdm/theta_snap<13>
+                                                       u_cordic_tdm/mux17182
+    SLICE_X4Y21.BX       net (fanout=1)        1.020   u_cordic_tdm/Mmux__n0382_rs_A<13>
+    SLICE_X4Y21.COUT     Tbxcy                 0.197   u_cordic_tdm/Mmux__n0382_rs_cy<15>
+                                                       u_cordic_tdm/Mmux__n0382_rs_cy<15>
+    SLICE_X4Y22.CIN      net (fanout=1)        0.003   u_cordic_tdm/Mmux__n0382_rs_cy<15>
+    SLICE_X4Y22.AMUX     Tcina                 0.210   u_pci/Data_12<3>
+                                                       u_cordic_tdm/Mmux__n0382_rs_xor<16>
+    SLICE_X5Y21.C5       net (fanout=1)        0.409   u_cordic_tdm/_n0382<16>
+    SLICE_X5Y21.CLK      Tas                   0.373   u_cordic_tdm/ang17_r<13>
+                                                       u_cordic_tdm/Mmux_frame_cnt[4]_GND_33_o_mux_31_OUT81
+                                                       u_cordic_tdm/ang17_r_16
+    -------------------------------------------------  ---------------------------
+    Total                                      5.051ns (1.816ns logic, 3.235ns route)
+                                                       (36.0% logic, 64.0% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     0.368ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               u_cordic_tdm/theta_snap_9 (FF)
+  Destination:          u_cordic_tdm/ang17_r_16 (FF)
+  Requirement:          5.555ns
+  Data Path Delay:      5.031ns (Levels of Logic = 6)
+  Clock Path Skew:      -0.037ns (0.604 - 0.641)
+  Source Clock:         clk_180mhz rising at 0.000ns
+  Destination Clock:    clk_180mhz rising at 5.555ns
+  Clock Uncertainty:    0.119ns
+
+  Clock Uncertainty:          0.119ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.226ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: u_cordic_tdm/theta_snap_9 to u_cordic_tdm/ang17_r_16
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X5Y15.DMUX     Tshcko                0.518   u_cordic_tdm/theta_snap<8>
+                                                       u_cordic_tdm/theta_snap_9
+    SLICE_X5Y15.B2       net (fanout=5)        1.529   u_cordic_tdm/theta_snap<9>
+    SLICE_X5Y15.B        Tilo                  0.259   u_cordic_tdm/theta_snap<8>
+                                                       u_cordic_tdm/mux171311
+    SLICE_X5Y15.A5       net (fanout=2)        0.239   u_cordic_tdm/mux17131
+    SLICE_X5Y15.A        Tilo                  0.259   u_cordic_tdm/theta_snap<8>
+                                                       u_cordic_tdm/mux171312
+    SLICE_X4Y20.BX       net (fanout=1)        0.941   u_cordic_tdm/Mmux__n0382_rs_A<9>
+    SLICE_X4Y20.COUT     Tbxcy                 0.197   u_cordic_tdm/Mmux__n0382_rs_cy<11>
+                                                       u_cordic_tdm/Mmux__n0382_rs_cy<11>
+    SLICE_X4Y21.CIN      net (fanout=1)        0.003   u_cordic_tdm/Mmux__n0382_rs_cy<11>
+    SLICE_X4Y21.COUT     Tbyp                  0.091   u_cordic_tdm/Mmux__n0382_rs_cy<15>
+                                                       u_cordic_tdm/Mmux__n0382_rs_cy<15>
+    SLICE_X4Y22.CIN      net (fanout=1)        0.003   u_cordic_tdm/Mmux__n0382_rs_cy<15>
+    SLICE_X4Y22.AMUX     Tcina                 0.210   u_pci/Data_12<3>
+                                                       u_cordic_tdm/Mmux__n0382_rs_xor<16>
+    SLICE_X5Y21.C5       net (fanout=1)        0.409   u_cordic_tdm/_n0382<16>
+    SLICE_X5Y21.CLK      Tas                   0.373   u_cordic_tdm/ang17_r<13>
+                                                       u_cordic_tdm/Mmux_frame_cnt[4]_GND_33_o_mux_31_OUT81
+                                                       u_cordic_tdm/ang17_r_16
+    -------------------------------------------------  ---------------------------
+    Total                                      5.031ns (1.907ns logic, 3.124ns route)
+                                                       (37.9% logic, 62.1% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point u_cordic_tdm/sin_Cx3_q17_16 (SLICE_X2Y58.CE), 6 paths
+--------------------------------------------------------------------------------
+Slack (setup path):     0.331ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               u_cordic_tdm/u_cordic_ip/blk00001684 (FF)
+  Destination:          u_cordic_tdm/sin_Cx3_q17_16 (FF)
+  Requirement:          5.555ns
+  Data Path Delay:      5.076ns (Levels of Logic = 1)
+  Clock Path Skew:      -0.029ns (0.694 - 0.723)
+  Source Clock:         clk_180mhz rising at 0.000ns
+  Destination Clock:    clk_180mhz rising at 5.555ns
+  Clock Uncertainty:    0.119ns
+
+  Clock Uncertainty:          0.119ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.226ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: u_cordic_tdm/u_cordic_ip/blk00001684 to u_cordic_tdm/sin_Cx3_q17_16
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X6Y35.AQ       Tcko                  0.525   u_cordic_tdm/cordic_rdy
+                                                       u_cordic_tdm/u_cordic_ip/blk00001684
+    SLICE_X5Y49.C3       net (fanout=15)       2.483   u_cordic_tdm/cordic_rdy
+    SLICE_X5Y49.C        Tilo                  0.259   u_cordic_tdm/sin_Bx3_q17<3>
+                                                       u_cordic_tdm/out_idx[3]_GND_33_o_MUX_2094_o1
+    SLICE_X2Y58.CE       net (fanout=18)       1.496   u_cordic_tdm/out_idx[3]_GND_33_o_MUX_2094_o
+    SLICE_X2Y58.CLK      Tceck                 0.313   u_cordic_tdm/sin_Cx3_q17<17>
+                                                       u_cordic_tdm/sin_Cx3_q17_16
+    -------------------------------------------------  ---------------------------
+    Total                                      5.076ns (1.097ns logic, 3.979ns route)
+                                                       (21.6% logic, 78.4% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     0.853ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               u_cordic_tdm/rst_sync2 (FF)
+  Destination:          u_cordic_tdm/sin_Cx3_q17_16 (FF)
+  Requirement:          5.555ns
+  Data Path Delay:      4.562ns (Levels of Logic = 1)
+  Clock Path Skew:      -0.021ns (0.694 - 0.715)
+  Source Clock:         clk_180mhz rising at 0.000ns
+  Destination Clock:    clk_180mhz rising at 5.555ns
+  Clock Uncertainty:    0.119ns
+
+  Clock Uncertainty:          0.119ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.226ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: u_cordic_tdm/rst_sync2 to u_cordic_tdm/sin_Cx3_q17_16
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X5Y23.BQ       Tcko                  0.430   u_cordic_tdm/rst_sync2
+                                                       u_cordic_tdm/rst_sync2
+    SLICE_X5Y49.C6       net (fanout=50)       2.064   u_cordic_tdm/rst_sync2
+    SLICE_X5Y49.C        Tilo                  0.259   u_cordic_tdm/sin_Bx3_q17<3>
+                                                       u_cordic_tdm/out_idx[3]_GND_33_o_MUX_2094_o1
+    SLICE_X2Y58.CE       net (fanout=18)       1.496   u_cordic_tdm/out_idx[3]_GND_33_o_MUX_2094_o
+    SLICE_X2Y58.CLK      Tceck                 0.313   u_cordic_tdm/sin_Cx3_q17<17>
+                                                       u_cordic_tdm/sin_Cx3_q17_16
+    -------------------------------------------------  ---------------------------
+    Total                                      4.562ns (1.002ns logic, 3.560ns route)
+                                                       (22.0% logic, 78.0% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     1.591ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               u_cordic_tdm/out_idx_2 (FF)
+  Destination:          u_cordic_tdm/sin_Cx3_q17_16 (FF)
+  Requirement:          5.555ns
+  Data Path Delay:      3.852ns (Levels of Logic = 1)
+  Clock Path Skew:      0.007ns (0.488 - 0.481)
+  Source Clock:         clk_180mhz rising at 0.000ns
+  Destination Clock:    clk_180mhz rising at 5.555ns
+  Clock Uncertainty:    0.119ns
+
+  Clock Uncertainty:          0.119ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.226ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: u_cordic_tdm/out_idx_2 to u_cordic_tdm/sin_Cx3_q17_16
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X6Y54.CQ       Tcko                  0.525   u_cordic_tdm/out_idx<3>
+                                                       u_cordic_tdm/out_idx_2
+    SLICE_X5Y49.C2       net (fanout=15)       1.259   u_cordic_tdm/out_idx<2>
+    SLICE_X5Y49.C        Tilo                  0.259   u_cordic_tdm/sin_Bx3_q17<3>
+                                                       u_cordic_tdm/out_idx[3]_GND_33_o_MUX_2094_o1
+    SLICE_X2Y58.CE       net (fanout=18)       1.496   u_cordic_tdm/out_idx[3]_GND_33_o_MUX_2094_o
+    SLICE_X2Y58.CLK      Tceck                 0.313   u_cordic_tdm/sin_Cx3_q17<17>
+                                                       u_cordic_tdm/sin_Cx3_q17_16
+    -------------------------------------------------  ---------------------------
+    Total                                      3.852ns (1.097ns logic, 2.755ns route)
+                                                       (28.5% logic, 71.5% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point emf_sum<1>_171 (SLICE_X25Y28.D5), 53 paths
+--------------------------------------------------------------------------------
+Slack (setup path):     0.332ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               emf_new<1>_271 (FF)
+  Destination:          emf_sum<1>_171 (FF)
+  Requirement:          5.555ns
+  Data Path Delay:      5.115ns (Levels of Logic = 5)
+  Clock Path Skew:      0.011ns (0.451 - 0.440)
+  Source Clock:         clk_180mhz rising at 0.000ns
+  Destination Clock:    clk_180mhz rising at 5.555ns
+  Clock Uncertainty:    0.119ns
+
+  Clock Uncertainty:          0.119ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.226ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: emf_new<1>_271 to emf_sum<1>_171
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X30Y31.DQ      Tcko                  0.525   emf_new<1>_271
+                                                       emf_new<1>_271
+    SLICE_X36Y25.D5      net (fanout=3)        1.821   emf_new<1>_271
+    SLICE_X36Y25.COUT    Topcyd                0.290   u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<7>
+                                                       u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_lut<7>
+                                                       u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<7>
+    SLICE_X36Y26.CIN     net (fanout=1)        0.003   u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<7>
+    SLICE_X36Y26.COUT    Tbyp                  0.091   div5/rst_n_inv_shift9
+                                                       u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<11>
+    SLICE_X36Y27.CIN     net (fanout=1)        0.003   u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<11>
+    SLICE_X36Y27.COUT    Tbyp                  0.091   div5/U3_S35_Q17<11>
+                                                       u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<15>
+    SLICE_X36Y28.CIN     net (fanout=1)        0.003   u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<15>
+    SLICE_X36Y28.BMUX    Tcinb                 0.277   div5/U2_S35_Q17<3>
+                                                       u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<19>
+    SLICE_X25Y28.D5      net (fanout=1)        1.638   u_inductor/emf_new[1][34]_emf_previous[1][34]_add_45_OUT<17>
+    SLICE_X25Y28.CLK     Tas                   0.373   emf_sum<1>_171
+                                                       emf_sum<1>_171_dpot
+                                                       emf_sum<1>_171
+    -------------------------------------------------  ---------------------------
+    Total                                      5.115ns (1.647ns logic, 3.468ns route)
+                                                       (32.2% logic, 67.8% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     0.587ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               emf_new<1>_261 (FF)
+  Destination:          emf_sum<1>_171 (FF)
+  Requirement:          5.555ns
+  Data Path Delay:      4.855ns (Levels of Logic = 4)
+  Clock Path Skew:      0.006ns (0.451 - 0.445)
+  Source Clock:         clk_180mhz rising at 0.000ns
+  Destination Clock:    clk_180mhz rising at 5.555ns
+  Clock Uncertainty:    0.119ns
+
+  Clock Uncertainty:          0.119ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.226ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: emf_new<1>_261 to emf_sum<1>_171
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X30Y32.AQ      Tcko                  0.525   emf_new<1>_231
+                                                       emf_new<1>_261
+    SLICE_X36Y26.A5      net (fanout=3)        1.473   emf_new<1>_261
+    SLICE_X36Y26.COUT    Topcya                0.472   div5/rst_n_inv_shift9
+                                                       u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_lut<8>
+                                                       u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<11>
+    SLICE_X36Y27.CIN     net (fanout=1)        0.003   u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<11>
+    SLICE_X36Y27.COUT    Tbyp                  0.091   div5/U3_S35_Q17<11>
+                                                       u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<15>
+    SLICE_X36Y28.CIN     net (fanout=1)        0.003   u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<15>
+    SLICE_X36Y28.BMUX    Tcinb                 0.277   div5/U2_S35_Q17<3>
+                                                       u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<19>
+    SLICE_X25Y28.D5      net (fanout=1)        1.638   u_inductor/emf_new[1][34]_emf_previous[1][34]_add_45_OUT<17>
+    SLICE_X25Y28.CLK     Tas                   0.373   emf_sum<1>_171
+                                                       emf_sum<1>_171_dpot
+                                                       emf_sum<1>_171
+    -------------------------------------------------  ---------------------------
+    Total                                      4.855ns (1.738ns logic, 3.117ns route)
+                                                       (35.8% logic, 64.2% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     0.630ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               emf_new<1>_311 (FF)
+  Destination:          emf_sum<1>_171 (FF)
+  Requirement:          5.555ns
+  Data Path Delay:      4.818ns (Levels of Logic = 6)
+  Clock Path Skew:      0.012ns (0.451 - 0.439)
+  Source Clock:         clk_180mhz rising at 0.000ns
+  Destination Clock:    clk_180mhz rising at 5.555ns
+  Clock Uncertainty:    0.119ns
+
+  Clock Uncertainty:          0.119ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.226ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: emf_new<1>_311 to emf_sum<1>_171
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X30Y30.DQ      Tcko                  0.525   emf_new<1>_311
+                                                       emf_new<1>_311
+    SLICE_X36Y24.D5      net (fanout=3)        1.430   emf_new<1>_311
+    SLICE_X36Y24.COUT    Topcyd                0.290   u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<3>
+                                                       u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_lut<3>
+                                                       u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<3>
+    SLICE_X36Y25.CIN     net (fanout=1)        0.003   u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<3>
+    SLICE_X36Y25.COUT    Tbyp                  0.091   u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<7>
+                                                       u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<7>
+    SLICE_X36Y26.CIN     net (fanout=1)        0.003   u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<7>
+    SLICE_X36Y26.COUT    Tbyp                  0.091   div5/rst_n_inv_shift9
+                                                       u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<11>
+    SLICE_X36Y27.CIN     net (fanout=1)        0.003   u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<11>
+    SLICE_X36Y27.COUT    Tbyp                  0.091   div5/U3_S35_Q17<11>
+                                                       u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<15>
+    SLICE_X36Y28.CIN     net (fanout=1)        0.003   u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<15>
+    SLICE_X36Y28.BMUX    Tcinb                 0.277   div5/U2_S35_Q17<3>
+                                                       u_inductor/Madd_emf_new[1][34]_emf_previous[1][34]_add_45_OUT_cy<19>
+    SLICE_X25Y28.D5      net (fanout=1)        1.638   u_inductor/emf_new[1][34]_emf_previous[1][34]_add_45_OUT<17>
+    SLICE_X25Y28.CLK     Tas                   0.373   emf_sum<1>_171
+                                                       emf_sum<1>_171_dpot
+                                                       emf_sum<1>_171
+    -------------------------------------------------  ---------------------------
+    Total                                      4.818ns (1.738ns logic, 3.080ns route)
+                                                       (36.1% logic, 63.9% route)
+
+--------------------------------------------------------------------------------
+
+Hold Paths: TS_u_clock_CLOCK_clkout2 = PERIOD TIMEGRP "u_clock_CLOCK_clkout2" TS_SYS_CLK20
+        / 9 HIGH 50% INPUT_JITTER 0.5 ns;
+--------------------------------------------------------------------------------
+
+Paths for end point div5/division5/blk00000001/blk00000005 (DSP48_X1Y6.A10), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.308ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               div5/mul_b_10 (FF)
+  Destination:          div5/division5/blk00000001/blk00000005 (DSP)
+  Requirement:          0.000ns
+  Data Path Delay:      0.316ns (Levels of Logic = 0)
+  Clock Path Skew:      0.008ns (0.144 - 0.136)
+  Source Clock:         clk_180mhz rising at 0.000ns
+  Destination Clock:    clk_180mhz rising at 0.000ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path at Fast Process Corner: div5/mul_b_10 to div5/division5/blk00000001/blk00000005
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X44Y28.CQ      Tcko                  0.200   div5/mul_b<11>
+                                                       div5/mul_b_10
+    DSP48_X1Y6.A10       net (fanout=1)        0.153   div5/mul_b<10>
+    DSP48_X1Y6.CLK       Tdspckd_A_A1REG(-Th)     0.037   div5/division5/blk00000001/blk00000005
+                                                       div5/division5/blk00000001/blk00000005
+    -------------------------------------------------  ---------------------------
+    Total                                      0.316ns (0.163ns logic, 0.153ns route)
+                                                       (51.6% logic, 48.4% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point div5/division5/blk00000001/blk00000005 (DSP48_X1Y6.A9), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.308ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               div5/mul_b_9 (FF)
+  Destination:          div5/division5/blk00000001/blk00000005 (DSP)
+  Requirement:          0.000ns
+  Data Path Delay:      0.316ns (Levels of Logic = 0)
+  Clock Path Skew:      0.008ns (0.144 - 0.136)
+  Source Clock:         clk_180mhz rising at 0.000ns
+  Destination Clock:    clk_180mhz rising at 0.000ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path at Fast Process Corner: div5/mul_b_9 to div5/division5/blk00000001/blk00000005
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X44Y28.BQ      Tcko                  0.200   div5/mul_b<11>
+                                                       div5/mul_b_9
+    DSP48_X1Y6.A9        net (fanout=1)        0.153   div5/mul_b<9>
+    DSP48_X1Y6.CLK       Tdspckd_A_A1REG(-Th)     0.037   div5/division5/blk00000001/blk00000005
+                                                       div5/division5/blk00000001/blk00000005
+    -------------------------------------------------  ---------------------------
+    Total                                      0.316ns (0.163ns logic, 0.153ns route)
+                                                       (51.6% logic, 48.4% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point div5/division5/blk00000001/blk00000004 (DSP48_X1Y7.A1), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.312ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               div5/mul_b_18 (FF)
+  Destination:          div5/division5/blk00000001/blk00000004 (DSP)
+  Requirement:          0.000ns
+  Data Path Delay:      0.323ns (Levels of Logic = 0)
+  Clock Path Skew:      0.011ns (0.151 - 0.140)
+  Source Clock:         clk_180mhz rising at 0.000ns
+  Destination Clock:    clk_180mhz rising at 0.000ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path at Fast Process Corner: div5/mul_b_18 to div5/division5/blk00000001/blk00000004
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X44Y30.CMUX    Tshcko                0.238   div5/pair_sum<18>
+                                                       div5/mul_b_18
+    DSP48_X1Y7.A1        net (fanout=1)        0.130   div5/mul_b<18>
+    DSP48_X1Y7.CLK       Tdspckd_A_A0REG(-Th)     0.045   div5/division5/blk00000001/blk00000004
+                                                       div5/division5/blk00000001/blk00000004
+    -------------------------------------------------  ---------------------------
+    Total                                      0.323ns (0.193ns logic, 0.130ns route)
+                                                       (59.8% logic, 40.2% route)
+
+--------------------------------------------------------------------------------
+
+Component Switching Limit Checks: TS_u_clock_CLOCK_clkout2 = PERIOD TIMEGRP "u_clock_CLOCK_clkout2" TS_SYS_CLK20
+        / 9 HIGH 50% INPUT_JITTER 0.5 ns;
+--------------------------------------------------------------------------------
+Slack: 2.552ns (period - min period limit)
+  Period: 5.555ns
+  Min period limit: 3.003ns (333.000MHz) (Tdspper_AREG_MREG)
+  Physical resource: u_inductor/abc_core.u_mul_VSI_ABC/blk00000001/blk00000004/CLK
+  Logical resource: u_inductor/abc_core.u_mul_VSI_ABC/blk00000001/blk00000004/CLK
+  Location pin: DSP48_X0Y8.CLK
+  Clock network: clk_180mhz
+--------------------------------------------------------------------------------
+Slack: 2.552ns (period - min period limit)
+  Period: 5.555ns
+  Min period limit: 3.003ns (333.000MHz) (Tdspper_AREG_MREG)
+  Physical resource: u_inductor/abc_core.u_mul_VSI_ABC/blk00000001/blk00000005/CLK
+  Logical resource: u_inductor/abc_core.u_mul_VSI_ABC/blk00000001/blk00000005/CLK
+  Location pin: DSP48_X0Y7.CLK
+  Clock network: clk_180mhz
+--------------------------------------------------------------------------------
+Slack: 2.552ns (period - min period limit)
+  Period: 5.555ns
+  Min period limit: 3.003ns (333.000MHz) (Tdspper_AREG_MREG)
+  Physical resource: div5/division5/blk00000001/blk00000004/CLK
+  Logical resource: div5/division5/blk00000001/blk00000004/CLK
+  Location pin: DSP48_X1Y7.CLK
+  Clock network: clk_180mhz
+--------------------------------------------------------------------------------
+
+
+Derived Constraint Report
+Derived Constraints for TS_SYS_CLK20
++-------------------------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+|                               |   Period    |       Actual Period       |      Timing Errors        |      Paths Analyzed       |
+|           Constraint          | Requirement |-------------+-------------|-------------+-------------|-------------+-------------|
+|                               |             |   Direct    | Derivative  |   Direct    | Derivative  |   Direct    | Derivative  |
++-------------------------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+|TS_SYS_CLK20                   |     50.000ns|     20.000ns|     47.025ns|            0|            0|            0|       189313|
+| TS_u_clock_CLOCK_clkout2      |      5.556ns|      5.225ns|          N/A|            0|            0|       189313|            0|
++-------------------------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+
+All constraints were met.
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Clock to Setup on destination clock clk_ex
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+clk_ex         |    5.225|         |         |         |
+---------------+---------+---------+---------+---------+
+
+
+Timing summary:
+---------------
+
+Timing errors: 0  Score: 0  (Setup/Max: 0, Hold: 0)
+
+Constraints cover 189313 paths, 0 nets, and 23875 connections
+
+Design statistics:
+   Minimum period:  20.000ns{1}   (Maximum frequency:  50.000MHz)
+
+
+------------------------------------Footnotes-----------------------------------
+1)  The minimum period statistic assumes all single cycle delays.
+
+Analysis completed Sat Nov 21 15:40:18 2026 
+--------------------------------------------------------------------------------
+
+Trace Settings:
+-------------------------
+Trace Settings 
+
+Peak Memory Usage: 267 MB
+
+
+

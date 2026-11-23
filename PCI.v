@@ -31,7 +31,7 @@
 
 module PCI(   	
     // INPUT
-    input               sub_clk,            // set to 50MHz		
+    input               sub_clk,            // shared 180 MHz system clock
     input      [11:0]   addrbus,			
     inout      [15:0]   STM32_Databus,
     input               STM32_NWE_Low,

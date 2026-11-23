@@ -18,9 +18,10 @@
 //              - All five outputs update together every 18 system clocks.
 // [2026-11-20 14:45 CST] Use shared TDM CORDIC v4.0 IP outputs (sin_a..e_q17).
 // Dependencies: CORDIC_TDM (external), MUL18x18_bEMF (IP core)
-//////////////////////////////////////////////////////////////////////////////////
-// Native five-phase permanent-magnet back EMF, 180 MHz / 18 = 10 MHz.
-// e[k] = -magnitude * sin(theta - k*72 degrees), k = 0..4 (A..E).
+/*
+e[k] = -magnitude * sin(theta - k*72 degrees), k = 0..4 (A..E).
+last tested on NOV 21, the cordic ip core is applied correctly, stastic test output.
+*/
 
 module BackEMF (
     input  wire                 clk,

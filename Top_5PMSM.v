@@ -95,8 +95,6 @@ module Top_5PMSM(
     wire         clk_180mhz; 
     wire         clk_50mhz;
     wire [15:0]  pwm_deadtime_cycles;
-    // wire [15:0]  pwm_deadtime_50mhz;
-    // wire         pwm_deadtime_valid;
     wire A_Hi, A_Lo; // One-bit complementary gate commands per phase.
     wire B_Hi, B_Lo;
     wire C_Hi, C_Lo;
@@ -123,12 +121,12 @@ module Top_5PMSM(
         .FPGAtoSTM32_Signal_3(phase_c_current[34:19]), 
         .FPGAtoSTM32_Signal_4(phase_d_current[34:19]), 
         .FPGAtoSTM32_Signal_5(phase_e_current[34:19]), 
-        .FPGAtoSTM32_Signal_6(bEMF_a_q17[34:15]),
+        .FPGAtoSTM32_Signal_6({bEMF_a_q17[34], bEMF_a_q17[24:9]}),
         .FPGAtoSTM32_Signal_7({mutual_emf_a_q17[34], mutual_emf_a_q17[18:3]}),
-        .FPGAtoSTM32_Signal_8(ePOS_in),
+        .FPGAtoSTM32_Signal_8({bemf3_a_q17[34], bemf3_a_q17[24:9]}),  //observe in Q8 format.
         .FPGAtoSTM32_Signal_9(),
         .FPGAtoSTM32_Signal_10(Vn_stm32),
-        .FPGAtoSTM32_Signal_11(),  //loopback test
+        .FPGAtoSTM32_Signal_11(ePOS_in),  
         .FPGAtoSTM32_Signal_12(),
         .FPGAtoSTM32_Signal_13(),
         .FPGAtoSTM32_Signal_14(V_a_q17[24:9]), 
@@ -136,7 +134,7 @@ module Top_5PMSM(
         .FPGAtoSTM32_Signal_16(FMC_test1), 
         .FPGAtoSTM32_Signal_17(FMC_test2),
         .FPGAtoSTM32_Signal_18(),
-        .FPGAtoSTM32_Signal_19(bemf3_a_q17[30:15]), // A-phase third-harmonic EMF, S16_Q2
+        .FPGAtoSTM32_Signal_19(), 
         .FPGAtoSTM32_Signal_20(FMC_test3),
 
         .STM32_Databus(DATAbus),
@@ -149,7 +147,7 @@ module Top_5PMSM(
         .STM32toFPGA_Signal_6(ePOS_in),
         .STM32toFPGA_Signal_7(eOMG_in),
         .STM32toFPGA_Signal_8(flux_S16_Q15),
-        .STM32toFPGA_Signal_9(pwm_deadtime_cycles), // port9: 
+        .STM32toFPGA_Signal_9(pwm_deadtime_cycles), //decimal 180 = 1us
         .STM32toFPGA_Signal_10(mutual_diff_q12), // word 0x058
         .STM32toFPGA_Signal_11(mutual_avg_q12),  // word 0x1d2
         .STM32toFPGA_Signal_12(mutual_sine_q12), // word 0x0c2
@@ -165,20 +163,11 @@ module Top_5PMSM(
 
     wire signed [15:0]  NEG_half_Vdc_q5 = - half_Vdc_q5; 
 
-    // One reference per phase; external epwm_1B..epwm_5B are no longer used.
-    // Port 9: FPGA word 0x182 / STM32 byte address 0x60000304.
-    // Transfer the complete 16-bit setting atomically from PCI's clock domain.
-    // PWM_Deadzn_Config u_pwm_config (
-    //     .src_clk(clk_180mhz),
-    //     .dst_clk(clk_50mhz),
-    //     .rst_n(rst_n),
-    //     .data_src(pwm_deadtime_cycles),
-    //     .data_dst(pwm_deadtime_50mhz),
-    //     .valid_dst(pwm_deadtime_valid)
-    // );
+///////////////////////////////////5-phase PWM with dead-time////////////////////////////////
+    // Port 9 (FPGA word 0x182) supplies the deadtime in 180 MHz cycles.
     PWM_Deadzn u_pwm_deadzn (
-        .clk_50MHz(clk_180mhz),   //notice: in stm32, the deadtime need to change to 180MHz clk scale.
-        .rst_n(rst_n), // && pwm_deadtime_valid),
+        .clk_180MHz(clk_180mhz),
+        .rst_n(rst_n),
         .deadtime(pwm_deadtime_cycles),
         .A_Ref(epwm_1A),
         .B_Ref(epwm_2A),
@@ -192,7 +181,7 @@ module Top_5PMSM(
         .E_Hi(E_Hi), .E_Lo(E_Lo)
     );
 
-    // Existing three-phase inverter.
+/////////////////////////////////////////////3-phase inverter/////////////////////////////////////////
     VSI_3phase u_inverter (
         .clk_180MHz(clk_180mhz),
         .S1(A_Hi),
@@ -213,8 +202,7 @@ module Top_5PMSM(
         .Udc3N_S16_Q5(NEG_half_Vdc_q5),
         .Rd_S16_Q15(switch_R_q15),
         .Vd_S16_Q15(diode_voltage_q15),
-
-/////////////////output////////////////////////
+/////////////////output///////////////
         .x_1(V_a_q17),
         .x_2(V_b_q17),
         .x_3(V_c_q17),
@@ -224,9 +212,6 @@ module Top_5PMSM(
         .x_7()
     );
  
-    // [2026-11-10 16:00 CST] D/E bridge uses the copied two-leg module; no sixth leg is instantiated.
-    // TIM8 CH1/CH2: D/E complementary switches include programmable deadtime.
-    // extension: EXT_INVERTER_DE
     VSI_phaseDE u_inverter_de (
         .clk_180MHz(clk_180mhz), 
 		.rst_n(rst_n),
@@ -235,8 +220,6 @@ module Top_5PMSM(
 		.S3(E_Hi),
 		.S4(E_Lo),
         // .S5(1'b0), .S6(1'b0), // Third bridge leg disabled in copied module.
-        // [2026-11-10 15:59 CST] Match the original bridge input fixed-point format.
-        // .Id_S35_Q17(phase_d_current), .Ie_S35_Q17(phase_e_current),
         .Id_S35_Q17(phase_d_current_q17), 
         .Ie_S35_Q17(phase_e_current_q17),
         .Udc1P_S16_Q5(half_Vdc_q5), 
@@ -252,11 +235,11 @@ module Top_5PMSM(
     );
 
 /////////////////////////////////////////////////////______Inductor_____//////////////////////////////////////////////
-    // wire signed [34:0] total_emf_a_q17 = bEMF_a_q17 + bemf3_a_q17 + mutual_emf_a_q17;
-    // wire signed [34:0] total_emf_b_q17 = bEMF_b_q17 + bemf3_b_q17 + mutual_emf_b_q17;
-    // wire signed [34:0] total_emf_c_q17 = bEMF_c_q17 + bemf3_c_q17 + mutual_emf_c_q17;
-    // wire signed [34:0] total_emf_d_q17 = bEMF_d_q17 + bemf3_d_q17 + mutual_emf_d_q17;
-    // wire signed [34:0] total_emf_e_q17 = bEMF_e_q17 + bemf3_e_q17 + mutual_emf_e_q17;
+    wire signed [34:0] total_emf_a_q17 = bEMF_a_q17 + bemf3_a_q17; // + mutual_emf_a_q17;
+    wire signed [34:0] total_emf_b_q17 = bEMF_b_q17 + bemf3_b_q17; // + mutual_emf_b_q17;
+    wire signed [34:0] total_emf_c_q17 = bEMF_c_q17 + bemf3_c_q17; // + mutual_emf_c_q17;
+    wire signed [34:0] total_emf_d_q17 = bEMF_d_q17 + bemf3_d_q17; // + mutual_emf_d_q17;
+    wire signed [34:0] total_emf_e_q17 = bEMF_e_q17 + bemf3_e_q17; // + mutual_emf_e_q17;
 
 
     Inductor u_inductor (
@@ -267,9 +250,9 @@ module Top_5PMSM(
         .UBO_N_S35(V_N_q17),
         .UCO_P_S35(V_c_q17), 
         .UCO_N_S35(V_N_q17),
-        .bEMF_A_S35_Q17(bEMF_a_q17),  //when adding bemf3 and mutual, a total EMF should be used.
-        .bEMF_B_S35_Q17(bEMF_b_q17),
-        .bEMF_C_S35_Q17(bEMF_c_q17),
+        .bEMF_A_S35_Q17(total_emf_a_q17),  //when adding bemf3 and mutual, a total EMF should be used.
+        .bEMF_B_S35_Q17(total_emf_b_q17),
+        .bEMF_C_S35_Q17(total_emf_c_q17),
         .I_OV_20LinuH_Q18(I_ov_20L), 
         .Res_S16_Q12(R_idct_q12),
         .x_1(phase_a_current), 
@@ -282,15 +265,15 @@ module Top_5PMSM(
         .clk_180MHz(clk_180mhz), .rst_n(rst_n),
         .UDO_P_S35(V_d_q17), .UEO_P_S35(V_e_q17),
         .UDO_N_S35(V_N_q17), .UEO_N_S35(V_N_q17),
-        .bEMF_D_S35_Q17(bEMF_d_q17),
-        .bEMF_E_S35_Q17(bEMF_e_q17),
+        .bEMF_D_S35_Q17(total_emf_d_q17),
+        .bEMF_E_S35_Q17(total_emf_e_q17),
         .I_OV_20LinuH_Q18(I_ov_20L), 
         .Res_S16_Q12(R_idct_q12),
         .x_4(phase_d_current), 
         .x_5(phase_e_current)
     );
 
-    // Five-phase averages for neutral-point calculation
+///////////////////////////////////////Five-phase averages for neutral-point calculation///////////////////////////////
     add5ov5 div5 (
         .clk_fast(clk_180mhz),
         .rst_n(rst_n),
@@ -304,16 +287,15 @@ module Top_5PMSM(
         .Uc2_S35_Q17(pm_emf_c_q17),
         .Ud2_S35_Q17(pm_emf_d_q17),
         .Ue2_S35_Q17(pm_emf_e_q17),
-        .Ua3_S35_Q17(0),  //(mutual_emf_a_q17),
-        .Ub3_S35_Q17(0),  //(mutual_emf_b_q17),
-        .Uc3_S35_Q17(0),  //(mutual_emf_c_q17),
-        .Ud3_S35_Q17(0),  //(mutual_emf_d_q17),
-        .Ue3_S35_Q17(0),  //(mutual_emf_e_q17),
+        .Ua3_S35_Q17(mutual_emf_a_q17),
+        .Ub3_S35_Q17(mutual_emf_b_q17),
+        .Uc3_S35_Q17(mutual_emf_c_q17),
+        .Ud3_S35_Q17(mutual_emf_d_q17),
+        .Ue3_S35_Q17(mutual_emf_e_q17),
         .U1_S35_Q17(SUM_phase_V_q17),
         .U2_S35_Q17(SUM_bEMF_q17),
         .U3_S35_Q17(SUM_mutEMF_q17)
     );
-
 
     wire [15:0]  Vn_stm32; 
     // Neutral-point voltage.
@@ -327,6 +309,7 @@ module Top_5PMSM(
         .U_N_STM32(Vn_stm32)
     );
 
+//////////////////////////////////////CORDIC/////////////////////////////////////////////
     // [2026-11-20 14:45 CST] Shared TDM CORDIC v4.0 IP core serving both
     // fundamental, third-harmonic, and mutual EMF angle calculations.
     wire signed [17:0] trig_sin_a_q17, trig_sin_b_q17, trig_sin_c_q17;
@@ -354,7 +337,7 @@ module Top_5PMSM(
         .sin_Ex3_q17(trig_sin_e3_q17)
     );
 
-    // [2026-11-16 19:30 CST] BackEMF and PCI parameter registers share 180 MHz.
+////////////////////////////////////////Back EMF///////////////////////////////////////
     BackEMF u_back_EMF (
         .clk(clk_180mhz),
         .rst_n(rst_n),
@@ -372,24 +355,24 @@ module Top_5PMSM(
         .eE_S35_Q17(bEMF_e_q17)
     );
 
-    // backEMF_3_HRMNY u_back_emf_3 (
-    //     .clk(clk_180mhz),
-    //     .rst_n(rst_n),
-    //     .sin_Ax3_q17(trig_sin_a3_q17),
-    //     .sin_Bx3_q17(trig_sin_b3_q17),
-    //     .sin_Cx3_q17(trig_sin_c3_q17),
-    //     .sin_Dx3_q17(trig_sin_d3_q17),
-    //     .sin_Ex3_q17(trig_sin_e3_q17),
-    //     .eOMG_S16_Q2(eOMG_in),
-    //     .flux_S16_Q15(flux_3_S16_Q15),
-    //     .eA_3_S35_Q17(bemf3_a_q17),
-    //     .eB_3_S35_Q17(bemf3_b_q17),
-    //     .eC_3_S35_Q17(bemf3_c_q17),
-    //     .eD_3_S35_Q17(bemf3_d_q17),
-    //     .eE_3_S35_Q17(bemf3_e_q17)
-    // );
+    backEMF_3_HRMNY u_back_emf_3 (
+        .clk(clk_180mhz),
+        .rst_n(rst_n),
+        .sin_Ax3_q17(trig_sin_a3_q17),
+        .sin_Bx3_q17(trig_sin_b3_q17),
+        .sin_Cx3_q17(trig_sin_c3_q17),
+        .sin_Dx3_q17(trig_sin_d3_q17),
+        .sin_Ex3_q17(trig_sin_e3_q17),
+        .eOMG_S16_Q2(eOMG_in),
+        .flux_S16_Q15(flux_3_S16_Q15),
+        .eA_3_S35_Q17(bemf3_a_q17),
+        .eB_3_S35_Q17(bemf3_b_q17),
+        .eC_3_S35_Q17(bemf3_c_q17),
+        .eD_3_S35_Q17(bemf3_d_q17),
+        .eE_3_S35_Q17(bemf3_e_q17)
+    );
 
-
+///////////////////////////////////////mutual EMF/////////////////////////////////////////
     // EMFm_calc u_mutual_emf (
     //     .clk(clk_180mhz),
     //     .rst_n(rst_n),
@@ -397,11 +380,11 @@ module Top_5PMSM(
     //     .LdPlusLq_ov5_S16_Q12(mutual_avg_q12),
     //     .L1PlusL2_ov5_S16_Q12(mutual_sine_q12),
     //     .L1MinusL2_ov5_S16_Q12(mutual_skew_q12),
-    //     .iA_S18_Q9(mutual_current_q9(phase_a_current)),  //need to truncate the 35-bit to 18.
-    //     .iB_S18_Q9(mutual_current_q9(phase_b_current)),  //Q25 to Q9, 35-bit to 18-bit.
-    //     .iC_S18_Q9(mutual_current_q9(phase_c_current)),
-    //     .iD_S18_Q9(mutual_current_q9(phase_d_current)),
-    //     .iE_S18_Q9(mutual_current_q9(phase_e_current)),
+    //     .iA_S18_Q9({phase_a_current[34],phase_a_current[23:8]}),  //need to truncate the 35-bit to 18.
+    //     .iB_S18_Q9({phase_b_current[34],phase_b_current[23:8]}),  //Q25 to Q9, 35-bit to 18-bit.
+    //     .iC_S18_Q9({phase_c_current[34],phase_c_current[23:8]}),
+    //     .iD_S18_Q9({phase_d_current[34],phase_d_current[23:8]}),
+    //     .iE_S18_Q9({phase_e_current[34],phase_e_current[23:8]}),
     //     .cos_2theta_q17(trig_cos_2theta_q17),
     //     .sin_2theta_q17(trig_sin_2theta_q17),
     //     .eA_mutual_S35_Q17(mutual_emf_a_q17),
@@ -411,7 +394,7 @@ module Top_5PMSM(
     //     .eE_mutual_S35_Q17(mutual_emf_e_q17)
     // );
 
-    // Clock wrapper; only the 50 MHz and 180 MHz outputs are connected.
+//////////////////////////////////////Clock generation/////////////////////////////
     clk_Init u_clock (
         .clkin(clk_ex),
         .clk10MHz(), 
