@@ -115,7 +115,7 @@ always @(posedge clk_10MHz) begin
     if (S1 === 0 && S2 === 1) begin         // Upper switch off, lower switch on
         IQ1_S35_Q17 <= 0;
         IQ2_S35_Q17 <= -Ia_S35_Q17;
-        UAO_S35_Q17 <= -Volt_On_Switch12_S35_Q17 - Udc1Over2_S35_Q17;
+        UAO_S35_Q17 <= +Volt_On_Switch12_S35_Q17 - Udc1Over2_S35_Q17;
     end
     if (S1 === 0 && S2 === 0 && Ia_S35_Q17 > 0) begin   // Dead time 
         IQ1_S35_Q17 <= 0;
@@ -144,7 +144,7 @@ always @(posedge clk_10MHz) begin
     if (S3 === 0 && S4 === 1) begin         // Upper switch off, lower switch on
         IQ3_S35_Q17 <= 0;
         IQ4_S35_Q17 <= -Ib_S35_Q17;
-        UBO_S35_Q17 <= -Volt_On_Switch34_S35_Q17 - Udc2Over2_S35_Q17;
+        UBO_S35_Q17 <= +Volt_On_Switch34_S35_Q17 - Udc2Over2_S35_Q17;
     end
     if (S3 === 0 && S4 === 0 && Ib_S35_Q17 > 0) begin   // Dead time
         IQ3_S35_Q17 <= 0;
@@ -173,7 +173,7 @@ always @(posedge clk_10MHz) begin
     if (S5 === 0 && S6 === 1) begin         // Upper switch off, lower switch on
         IQ5_S35_Q17 <= 0;
         IQ6_S35_Q17 <= -Ic_S35_Q17;
-        UCO_S35_Q17 <= -Volt_On_Switch56_S35_Q17 - Udc3Over2_S35_Q17;
+        UCO_S35_Q17 <= +Volt_On_Switch56_S35_Q17 - Udc3Over2_S35_Q17;
     end
     if (S5 === 0 && S6 === 0 && Ic_S35_Q17 > 0) begin   // Dead time
         IQ5_S35_Q17 <= 0;
