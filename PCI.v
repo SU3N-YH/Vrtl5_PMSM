@@ -88,15 +88,9 @@ reg [15:0] Data_out_comb;
 
 // Independent memory-mapped loopback test port (disabled).
 // Word address 0xCBA -> STM32 CPU byte address 0x60001974.
-// A valid write stores all 16 bits; reads return the last stored word.
-// Retains its value across model rst_n; initialized on FPGA configuration.
-// localparam [11:0] LOOPBACK_ADDR     = 12'hcba;
-localparam [11:0] ID_ADDR           = 12'hff0;
-// reg [15:0] Loopback_Data = 16'h0000;
+
 
 // FPGA-to-STM32 read port word addresses
-// [2026-11-10 16:00 CST] Legacy port 1 read decode retained as comment: 12'h120
-// [2026-11-03 16:30 CST] Port 1 read matches STM32 Bank1 address offset 0x000.
 localparam [11:0] READ_PORT1_ADDR   = 12'h000;
 localparam [11:0] READ_PORT2_ADDR   = 12'h132;
 localparam [11:0] READ_PORT3_ADDR   = 12'h162;
@@ -119,8 +113,6 @@ localparam [11:0] READ_PORT19_ADDR  = 12'h991;
 localparam [11:0] READ_PORT20_ADDR  = 12'hb17;
 
 // STM32-to-FPGA write (and parameter readback) port word addresses
-// [2026-11-10 16:00 CST] Legacy port 1 write decode retained as comment: 12'h102
-// [2026-11-03 16:30 CST] Port 1 write matches STM32 Bank1 address offset 0x200.
 localparam [11:0] WRITE_PORT1_ADDR  = 12'h200;
 localparam [11:0] WRITE_PORT2_ADDR  = 12'h114;
 localparam [11:0] WRITE_PORT3_ADDR  = 12'h136;
@@ -166,8 +158,7 @@ reg [15:0] Data_20 = 16'h0000;
 
 // Bundled-data crossing: STM32 holds address/data throughout NWE low.
 // With the supplied FMC timings NWE is low >= 200 ns and inactive >= 40 ns.
-// Wait two synchronizer stages before sampling; do not delay a capture until
-// after the physical strobe has ended. No per-bit synchronization of the bus.
+// Wait two synchronizer stages before sampling; 
 wire write_active = !STM32_NE1_Low && !STM32_NWE_Low && STM32_NOE_Low;
 (* ASYNC_REG = "TRUE" *) reg write_meta = 1'b0;
 (* ASYNC_REG = "TRUE" *) reg write_sync = 1'b0;
@@ -190,9 +181,6 @@ assign STM32_Databus = ((!STM32_NOE_Low) && (!STM32_NE1_Low) && STM32_NWE_Low) ?
 // =======================================================================
 always @(*) begin
     case(addrbus)					
-        // [2026-11-10 16:00 CST] Legacy port 1 decode retained below as a comment.
-        // 12'h120: Data_out_comb = FPGAtoSTM32_Signal_1;
-        // [2026-11-03 16:30 CST] Port 1 read matches STM32 Bank1 address offset 0x000.
         READ_PORT1_ADDR:   Data_out_comb = FPGAtoSTM32_Signal_1;  //left port
         READ_PORT2_ADDR:   Data_out_comb = FPGAtoSTM32_Signal_2;
         READ_PORT3_ADDR:   Data_out_comb = FPGAtoSTM32_Signal_3;
@@ -214,9 +202,6 @@ always @(*) begin
         READ_PORT19_ADDR:  Data_out_comb = FPGAtoSTM32_Signal_19;
         READ_PORT20_ADDR:  Data_out_comb = FPGAtoSTM32_Signal_20;
 
-        ID_ADDR:           Data_out_comb = 16'hf723; // Interface identifier
-
-        // LOOPBACK_ADDR:     Data_out_comb = Loopback_Data;
         WRITE_PORT1_ADDR:  Data_out_comb = Data_1; // Parameter readback
         WRITE_PORT2_ADDR:  Data_out_comb = Data_2;
         WRITE_PORT3_ADDR:  Data_out_comb = Data_3;
@@ -248,10 +233,6 @@ end
 always @(posedge sub_clk) begin
     if (write_sync && !write_seen && write_active) begin
         case(addrbus) 
-            // LOOPBACK_ADDR:     Loopback_Data <= STM32_Databus;
-        // [2026-11-10 16:00 CST] Legacy port 1 decode retained below as a comment.
-            // 12'h102: Data_1  <= STM32_Databus;
-            // [2026-11-03 16:30 CST] Port 1 write matches STM32 Bank1 address offset 0x200.
             WRITE_PORT1_ADDR:  Data_1  <= STM32_Databus;
             WRITE_PORT2_ADDR:  Data_2  <= STM32_Databus;
             WRITE_PORT3_ADDR:  Data_3  <= STM32_Databus;
@@ -273,7 +254,6 @@ always @(posedge sub_clk) begin
             WRITE_PORT19_ADDR: Data_19 <= STM32_Databus;
             WRITE_PORT20_ADDR: Data_20 <= STM32_Databus;
             default: begin
-                // Loopback_Data <= Loopback_Data;
                 Data_1  <= Data_1;
                 Data_2  <= Data_2;
                 Data_3  <= Data_3;
@@ -298,6 +278,7 @@ always @(posedge sub_clk) begin
         endcase
     end		
 end
+
 // Assign internal registers to output ports
 assign STM32toFPGA_Signal_1  = Data_1;
 assign STM32toFPGA_Signal_2  = Data_2;
