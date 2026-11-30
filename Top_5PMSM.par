@@ -1,7 +1,7 @@
 Release 14.7 par P.20131013 (nt)
 Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
 
-WIN10::  Sat Nov 21 15:39:44 2026
+WIN10::  Mon Nov 30 15:28:20 2026
 
 par -w -intstyle ise -ol high -mt off Top_5PMSM_map.ncd Top_5PMSM.ncd
 Top_5PMSM.pcf 
@@ -104,29 +104,29 @@ Finished initial Timing Analysis.  REAL time: 2 secs
 Starting Router
 
 
-Phase  1  : 29365 unrouted;      REAL time: 2 secs 
+Phase  1  : 29365 unrouted;      REAL time: 3 secs 
 
 Phase  2  : 25836 unrouted;      REAL time: 3 secs 
 
-Phase  3  : 7222 unrouted;      REAL time: 11 secs 
+Phase  3  : 7222 unrouted;      REAL time: 12 secs 
 
-Phase  4  : 7254 unrouted; (Setup:223, Hold:0, Component Switching Limit:0)     REAL time: 12 secs 
+Phase  4  : 7254 unrouted; (Setup:223, Hold:0, Component Switching Limit:0)     REAL time: 13 secs 
 
 Updating file: Top_5PMSM.ncd with current fully routed design.
 
-Phase  5  : 0 unrouted; (Setup:109, Hold:0, Component Switching Limit:0)     REAL time: 22 secs 
+Phase  5  : 0 unrouted; (Setup:109, Hold:0, Component Switching Limit:0)     REAL time: 23 secs 
 
-Phase  6  : 0 unrouted; (Setup:109, Hold:0, Component Switching Limit:0)     REAL time: 22 secs 
+Phase  6  : 0 unrouted; (Setup:109, Hold:0, Component Switching Limit:0)     REAL time: 24 secs 
 
-Phase  7  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 27 secs 
+Phase  7  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 30 secs 
 
-Phase  8  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 27 secs 
+Phase  8  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 30 secs 
 
-Phase  9  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 27 secs 
+Phase  9  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 30 secs 
 
-Phase 10  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 27 secs 
-Total REAL time to Router completion: 27 secs 
-Total CPU time to Router completion: 29 secs 
+Phase 10  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 30 secs 
+Total REAL time to Router completion: 30 secs 
+Total CPU time to Router completion: 32 secs 
 
 Partition Implementation Status
 -------------------------------
@@ -199,10 +199,10 @@ Generating Pad Report.
 
 All signals are completely routed.
 
-Total REAL time to PAR completion: 28 secs 
-Total CPU time to PAR completion: 29 secs 
+Total REAL time to PAR completion: 31 secs 
+Total CPU time to PAR completion: 33 secs 
 
-Peak Memory Usage:  418 MB
+Peak Memory Usage:  439 MB
 
 Placer: Placement generated during map.
 Routing: Completed - No errors found.

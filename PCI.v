@@ -86,13 +86,13 @@ module PCI(
 // Combinational logic variable for STM32 Read operation
 reg [15:0] Data_out_comb;
 
-// Empty memory-mapped test port, independent of every model signal.
+// Independent memory-mapped loopback test port (disabled).
 // Word address 0xCBA -> STM32 CPU byte address 0x60001974.
 // A valid write stores all 16 bits; reads return the last stored word.
 // Retains its value across model rst_n; initialized on FPGA configuration.
-localparam [11:0] LOOPBACK_ADDR     = 12'hcba;
+// localparam [11:0] LOOPBACK_ADDR     = 12'hcba;
 localparam [11:0] ID_ADDR           = 12'hff0;
-reg [15:0] Loopback_Data = 16'h0000;
+// reg [15:0] Loopback_Data = 16'h0000;
 
 // FPGA-to-STM32 read port word addresses
 // [2026-11-10 16:00 CST] Legacy port 1 read decode retained as comment: 12'h120
@@ -216,7 +216,7 @@ always @(*) begin
 
         ID_ADDR:           Data_out_comb = 16'hf723; // Interface identifier
 
-        LOOPBACK_ADDR:     Data_out_comb = Loopback_Data;
+        // LOOPBACK_ADDR:     Data_out_comb = Loopback_Data;
         WRITE_PORT1_ADDR:  Data_out_comb = Data_1; // Parameter readback
         WRITE_PORT2_ADDR:  Data_out_comb = Data_2;
         WRITE_PORT3_ADDR:  Data_out_comb = Data_3;
@@ -243,12 +243,12 @@ always @(*) begin
 end
 
 // =======================================================================
-// FSMC WRITE: one capture per qualified strobe using the 50 MHz clock
+// FSMC WRITE: one capture per qualified strobe using the 180 MHz clock
 // =======================================================================
 always @(posedge sub_clk) begin
     if (write_sync && !write_seen && write_active) begin
         case(addrbus) 
-            LOOPBACK_ADDR:     Loopback_Data <= STM32_Databus;
+            // LOOPBACK_ADDR:     Loopback_Data <= STM32_Databus;
         // [2026-11-10 16:00 CST] Legacy port 1 decode retained below as a comment.
             // 12'h102: Data_1  <= STM32_Databus;
             // [2026-11-03 16:30 CST] Port 1 write matches STM32 Bank1 address offset 0x200.
@@ -264,8 +264,6 @@ always @(posedge sub_clk) begin
             WRITE_PORT10_ADDR: Data_10 <= STM32_Databus;
             WRITE_PORT11_ADDR: Data_11 <= STM32_Databus;
             WRITE_PORT12_ADDR: Data_12 <= STM32_Databus;
-            // [2026-11-05 03:06 EST] Keep Data_13 separate from Data_9 and match its readback address.
-            // 12'h182: Data_13 <= STM32_Databus;
             WRITE_PORT13_ADDR: Data_13 <= STM32_Databus;
             WRITE_PORT14_ADDR: Data_14 <= STM32_Databus;
             WRITE_PORT15_ADDR: Data_15 <= STM32_Databus;
@@ -275,7 +273,7 @@ always @(posedge sub_clk) begin
             WRITE_PORT19_ADDR: Data_19 <= STM32_Databus;
             WRITE_PORT20_ADDR: Data_20 <= STM32_Databus;
             default: begin
-                Loopback_Data <= Loopback_Data;
+                // Loopback_Data <= Loopback_Data;
                 Data_1  <= Data_1;
                 Data_2  <= Data_2;
                 Data_3  <= Data_3;

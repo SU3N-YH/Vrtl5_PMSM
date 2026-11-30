@@ -113,58 +113,58 @@
 <msg type="warning" file="Xst" num="2898" delta="old" >Port &apos;<arg fmt="%s" index="1">FPGAtoSTM32_Signal_19</arg>&apos;, unconnected in block instance &apos;<arg fmt="%s" index="2">u_pci</arg>&apos;, is tied to GND.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">112</arg>: Output port &lt;<arg fmt="%s" index="3">STM32toFPGA_Signal_10</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_pci</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">112</arg>: Output port &lt;<arg fmt="%s" index="3">STM32toFPGA_Signal_10</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_pci</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">112</arg>: Output port &lt;<arg fmt="%s" index="3">STM32toFPGA_Signal_11</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_pci</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">112</arg>: Output port &lt;<arg fmt="%s" index="3">STM32toFPGA_Signal_11</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_pci</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">112</arg>: Output port &lt;<arg fmt="%s" index="3">STM32toFPGA_Signal_12</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_pci</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">112</arg>: Output port &lt;<arg fmt="%s" index="3">STM32toFPGA_Signal_12</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_pci</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">112</arg>: Output port &lt;<arg fmt="%s" index="3">STM32toFPGA_Signal_13</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_pci</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">112</arg>: Output port &lt;<arg fmt="%s" index="3">STM32toFPGA_Signal_13</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_pci</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">112</arg>: Output port &lt;<arg fmt="%s" index="3">STM32toFPGA_Signal_16</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_pci</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">112</arg>: Output port &lt;<arg fmt="%s" index="3">STM32toFPGA_Signal_16</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_pci</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">112</arg>: Output port &lt;<arg fmt="%s" index="3">STM32toFPGA_Signal_18</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_pci</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">112</arg>: Output port &lt;<arg fmt="%s" index="3">STM32toFPGA_Signal_18</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_pci</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">112</arg>: Output port &lt;<arg fmt="%s" index="3">STM32toFPGA_Signal_19</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_pci</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">112</arg>: Output port &lt;<arg fmt="%s" index="3">STM32toFPGA_Signal_19</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_pci</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">185</arg>: Output port &lt;<arg fmt="%s" index="3">x_4</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_inverter</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">185</arg>: Output port &lt;<arg fmt="%s" index="3">x_4</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_inverter</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">185</arg>: Output port &lt;<arg fmt="%s" index="3">x_5</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_inverter</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">185</arg>: Output port &lt;<arg fmt="%s" index="3">x_5</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_inverter</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">185</arg>: Output port &lt;<arg fmt="%s" index="3">x_6</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_inverter</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">185</arg>: Output port &lt;<arg fmt="%s" index="3">x_6</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_inverter</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">185</arg>: Output port &lt;<arg fmt="%s" index="3">x_7</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_inverter</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">185</arg>: Output port &lt;<arg fmt="%s" index="3">x_7</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_inverter</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">215</arg>: Output port &lt;<arg fmt="%s" index="3">phase_d_lower_current_stm32</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_inverter_de</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">215</arg>: Output port &lt;<arg fmt="%s" index="3">phase_d_lower_current_stm32</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_inverter_de</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">215</arg>: Output port &lt;<arg fmt="%s" index="3">phase_e_lower_current_stm32</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_inverter_de</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">215</arg>: Output port &lt;<arg fmt="%s" index="3">phase_e_lower_current_stm32</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_inverter_de</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">321</arg>: Output port &lt;<arg fmt="%s" index="3">cos_2theta_q17</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_cordic_tdm</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">321</arg>: Output port &lt;<arg fmt="%s" index="3">cos_2theta_q17</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_cordic_tdm</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">321</arg>: Output port &lt;<arg fmt="%s" index="3">sin_2theta_q17</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_cordic_tdm</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">321</arg>: Output port &lt;<arg fmt="%s" index="3">sin_2theta_q17</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_cordic_tdm</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">321</arg>: Output port &lt;<arg fmt="%s" index="3">batch_valid</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_cordic_tdm</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">321</arg>: Output port &lt;<arg fmt="%s" index="3">batch_valid</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_cordic_tdm</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">398</arg>: Output port &lt;<arg fmt="%s" index="3">clk10MHz</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_clock</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">398</arg>: Output port &lt;<arg fmt="%s" index="3">clk10MHz</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_clock</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">398</arg>: Output port &lt;<arg fmt="%s" index="3">clk50MHz</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_clock</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">398</arg>: Output port &lt;<arg fmt="%s" index="3">clk50MHz</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_clock</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
 <msg type="warning" file="Xst" num="653" delta="old" >Signal &lt;<arg fmt="%s" index="1">mutual_emf_a_q17</arg>&gt; is used but never assigned. This sourceless signal will be automatically connected to value <arg fmt="%s" index="2">GND</arg>.
@@ -728,10 +728,10 @@
 <msg type="warning" file="Xst" num="2404" delta="old" > FFs/Latches &lt;<arg fmt="%s" index="1">inverse_sample</arg>&lt;<arg fmt="%d" index="2">17</arg>:<arg fmt="%d" index="3">16</arg>&gt;&gt; (without init value) have a constant value of <arg fmt="%c" index="4">0</arg> in block &lt;<arg fmt="%s" index="5">Inductor_1</arg>&gt;.
 </msg>
 
-<msg type="info" file="Xst" num="3217" delta="new" >HDL ADVISOR - Register &lt;<arg fmt="%s" index="1">batch_valid</arg>&gt; currently described with an asynchronous reset, could be combined with distributed RAM &lt;<arg fmt="%s" index="2">Mram_out_idx[3]_GND_33_o_Mux_52_o</arg>&gt; for implementation on block RAM resources if you made this reset synchronous instead.
+<msg type="info" file="Xst" num="3217" delta="old" >HDL ADVISOR - Register &lt;<arg fmt="%s" index="1">batch_valid</arg>&gt; currently described with an asynchronous reset, could be combined with distributed RAM &lt;<arg fmt="%s" index="2">Mram_out_idx[3]_GND_33_o_Mux_52_o</arg>&gt; for implementation on block RAM resources if you made this reset synchronous instead.
 </msg>
 
-<msg type="info" file="Xst" num="3217" delta="new" >HDL ADVISOR - Register &lt;<arg fmt="%s" index="1">low_delay_3</arg>&gt; currently described with an asynchronous reset, could be combined with distributed RAM &lt;<arg fmt="%s" index="2">Mram_sum_all[2]_GND_30_o_wide_mux_22_OUT</arg>&gt; for implementation on block RAM resources if you made this reset synchronous instead.
+<msg type="info" file="Xst" num="3217" delta="old" >HDL ADVISOR - Register &lt;<arg fmt="%s" index="1">low_delay_3</arg>&gt; currently described with an asynchronous reset, could be combined with distributed RAM &lt;<arg fmt="%s" index="2">Mram_sum_all[2]_GND_30_o_wide_mux_22_OUT</arg>&gt; for implementation on block RAM resources if you made this reset synchronous instead.
 </msg>
 
 <msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">rounded_product_0</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">add5ov5</arg>&gt;.

@@ -109,5 +109,41 @@
       <CurrentItem></CurrentItem>
    </ItemView>
    <SourceProcessView>000000ff00000000000000020000012d0000011b01000000050100000002</SourceProcessView>
-   <CurrentView>Implementation</CurrentView>
+   <CurrentView>Behavioral Simulation</CurrentView>
+   <ItemView engineview="BehavioralSim" guiview="Source" compilemode="AutoCompile" >
+      <ClosedNodes>
+         <ClosedNodesVersion>2</ClosedNodesVersion>
+         <ClosedNode>/EMFm_calc E:|SUEN27|Vrtl5_PMSM|EMFm_calc.v</ClosedNode>
+         <ClosedNode>/Top_5PMSM E:|SUEN27|Vrtl5_PMSM|Top_5PMSM.v/div5 - add5ov5</ClosedNode>
+         <ClosedNode>/Top_5PMSM E:|SUEN27|Vrtl5_PMSM|Top_5PMSM.v/u_back_EMF - BackEMF</ClosedNode>
+         <ClosedNode>/Top_5PMSM E:|SUEN27|Vrtl5_PMSM|Top_5PMSM.v/u_back_emf_3 - backEMF_3_HRMNY</ClosedNode>
+         <ClosedNode>/Top_5PMSM E:|SUEN27|Vrtl5_PMSM|Top_5PMSM.v/u_clock - clk_Init</ClosedNode>
+         <ClosedNode>/Top_5PMSM E:|SUEN27|Vrtl5_PMSM|Top_5PMSM.v/u_cordic_tdm - CORDIC_TDM</ClosedNode>
+         <ClosedNode>/Top_5PMSM E:|SUEN27|Vrtl5_PMSM|Top_5PMSM.v/u_inductor_de - Inductor_DE</ClosedNode>
+         <ClosedNode>/Top_5PMSM E:|SUEN27|Vrtl5_PMSM|Top_5PMSM.v/u_inverter_de - VSI_phaseDE</ClosedNode>
+         <ClosedNode>/Top_5PMSM E:|SUEN27|Vrtl5_PMSM|Top_5PMSM.v/u_pwm_deadzn - PWM_Deadzn</ClosedNode>
+      </ClosedNodes>
+      <SelectedItems>
+         <SelectedItem>Unassigned User Library Modules</SelectedItem>
+      </SelectedItems>
+      <ScrollbarPosition orientation="vertical" >0</ScrollbarPosition>
+      <ScrollbarPosition orientation="horizontal" >0</ScrollbarPosition>
+      <ViewHeaderState orientation="horizontal" >000000ff000000000000000100000001000000000000000000000000000000000202000000010000000100000064000001a5000000020000000000000000000000000200000064ffffffff000000810000000300000002000001a50000000100000003000000000000000100000003</ViewHeaderState>
+      <UserChangedColumnWidths orientation="horizontal" >false</UserChangedColumnWidths>
+      <CurrentItem>Unassigned User Library Modules</CurrentItem>
+   </ItemView>
+   <ItemView engineview="BehavioralSim" sourcetype="" guiview="Process" >
+      <ClosedNodes>
+         <ClosedNodesVersion>1</ClosedNodesVersion>
+         <ClosedNode>Design Utilities</ClosedNode>
+      </ClosedNodes>
+      <SelectedItems>
+         <SelectedItem></SelectedItem>
+      </SelectedItems>
+      <ScrollbarPosition orientation="vertical" >0</ScrollbarPosition>
+      <ScrollbarPosition orientation="horizontal" >0</ScrollbarPosition>
+      <ViewHeaderState orientation="horizontal" >000000ff000000000000000100000001000000000000000000000000000000000000000000000001cc000000010000000100000000000000000000000064ffffffff000000810000000000000001000001cc0000000100000000</ViewHeaderState>
+      <UserChangedColumnWidths orientation="horizontal" >false</UserChangedColumnWidths>
+      <CurrentItem></CurrentItem>
+   </ItemView>
 </Project>

@@ -81,7 +81,7 @@ module CORDIC_TDM (
                     nd_r <= 1'b1;
                 end
                 5'd1: begin
-                    theta3_snap <= theta_snap + {theta_snap[15:0], 1'b0};
+                    theta3_snap <= theta_snap + {theta_snap[15:0], 1'b0};  // 3*theta_snap
                     ang17_r <= theta_snap - OFF_72;
                     nd_r <= 1'b1;
                 end

@@ -4,13 +4,13 @@ Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
 
 
 Total REAL time to Xst completion: 0.00 secs
-Total CPU time to Xst completion: 0.05 secs
+Total CPU time to Xst completion: 0.35 secs
  
 --> Parameter xsthdpdir set to xst
 
 
 Total REAL time to Xst completion: 0.00 secs
-Total CPU time to Xst completion: 0.05 secs
+Total CPU time to Xst completion: 0.35 secs
  
 --> Reading design: Top_5PMSM.prj
 
@@ -3725,12 +3725,12 @@ u_inverter/clk_10MHz               |    1.280|         |         |         |
 =========================================================================
 
 
-Total REAL time to Xst completion: 16.00 secs
-Total CPU time to Xst completion: 16.06 secs
+Total REAL time to Xst completion: 17.00 secs
+Total CPU time to Xst completion: 17.33 secs
  
 --> 
 
-Total memory usage is 265464 kilobytes
+Total memory usage is 264248 kilobytes
 
 Number of errors   :    0 (   0 filtered)
 Number of warnings :  622 (   0 filtered)
