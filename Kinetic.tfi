@@ -1,0 +1,20 @@
+
+
+
+// Instantiate the module
+Kinetic instance_name (
+    .clk_180MHz(clk_180MHz), 
+    .rst_n(rst_n), 
+    .Freq_Division_S16(Freq_Division_S16), 
+    .TsOverJ_S16_Q27(TsOverJ_S16_Q27), 
+    .TsOver2pi_S16_Q34(TsOver2pi_S16_Q34), 
+    .Te_S35_Q17(Te_S35_Q17), 
+    .TL_S16_Q5(TL_S16_Q5), 
+    .B_S16_Q11(B_S16_Q11), 
+    .p_n_S16_Q0(p_n_S16_Q0), 
+    .OMGm_S18_Q4(OMGm_S18_Q4), 
+    .ePOS_S18_360(ePOS_S18_360), 
+    .eOMG_S18_Q4(eOMG_S18_Q4)
+    );
+
+

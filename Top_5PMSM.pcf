@@ -1,5 +1,5 @@
 //! **************************************************************************
-// Written by: Map P.20131013 on Tue Dec 01 17:48:05 2026
+// Written by: Map P.20131013 on Tue Dec 01 20:04:16 2026
 //! **************************************************************************
 
 SCHEMATIC START;
@@ -1960,11 +1960,15 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "div5/low_delay_3_51" BEL "div5/Mshreg_low_delay_3_4" BEL
         "div5/low_delay_3_41" BEL "div5/Mshreg_low_delay_3_3" BEL
         "div5/low_delay_3_31" BEL "div5/Mshreg_valid_9" BEL "div5/valid_91"
-        BEL "div5/rst_n_inv_shift1" BEL "div5/rst_n_inv_shift2" BEL
-        "div5/rst_n_inv_shift3" BEL "div5/rst_n_inv_shift4" BEL
-        "div5/rst_n_inv_shift5" BEL "div5/rst_n_inv_shift6" BEL
-        "div5/rst_n_inv_shift7" BEL "div5/rst_n_inv_shift8" BEL
-        "div5/rst_n_inv_shift9" BEL "div5/low_delay_3_19" BEL
+        BEL "Kinetic_module/rst_n_inv_shift1" BEL
+        "Kinetic_module/rst_n_inv_shift2" BEL
+        "Kinetic_module/rst_n_inv_shift3" BEL
+        "Kinetic_module/rst_n_inv_shift4" BEL
+        "Kinetic_module/rst_n_inv_shift5" BEL
+        "Kinetic_module/rst_n_inv_shift6" BEL
+        "Kinetic_module/rst_n_inv_shift7" BEL
+        "Kinetic_module/rst_n_inv_shift8" BEL
+        "Kinetic_module/rst_n_inv_shift9" BEL "div5/low_delay_3_19" BEL
         "div5/low_delay_3_3" BEL "div5/low_delay_3_4" BEL "div5/low_delay_3_5"
         BEL "div5/low_delay_3_6" BEL "div5/low_delay_3_7" BEL
         "div5/group_tag_9_0" BEL "div5/group_tag_9_1" BEL "div5/valid_9" PIN

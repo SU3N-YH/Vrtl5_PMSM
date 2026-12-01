@@ -1,0 +1,1 @@
+vhdtdtfi -lang verilog -prj Vrtl5_PMSM -o E:/SUEN27/Vrtl5_PMSM/Kinetic.tfi -lib work E:/SUEN27/Vrtl5_PMSM//Kinetic.v -module Kinetic -template E:/SUEN27/14.7/ISE_DS/ISE//data/tfi.tft -deleteonerror 

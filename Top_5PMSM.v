@@ -19,9 +19,7 @@
 // Additional Comments: 
 //
 //////////////////////////////////////////////////////////////////////////////////
-module Top_5PMSM #(
-    parameter signed [15:0] POLE_PAIRS_S16_Q0 = 16'sd4
-) (
+module Top_5PMSM (
     input  wire         STM32_NE1_Low,
     input  wire         clk_ex,
     inout  wire [15:0]  DATAbus,
@@ -155,14 +153,14 @@ module Top_5PMSM #(
         .STM32toFPGA_Signal_8(flux_S16_Q15),
         .STM32toFPGA_Signal_9(pwm_deadtime_cycles), //decimal 180 = 1us
         .STM32toFPGA_Signal_10(mutual_diff_q12), // (Ld - Lq)/5, word 0x058
-        .STM32toFPGA_Signal_11(mutual_avg_q12),  // word 0x1d2
-        .STM32toFPGA_Signal_12(mutual_sine_q12), // word 0x0c2
-        .STM32toFPGA_Signal_13(mutual_skew_q12), // word 0x1e6
+        .STM32toFPGA_Signal_11(TsOverJ_S16_Q27),  
+        .STM32toFPGA_Signal_12(TsOver2pi_S16_Q34), 
+        .STM32toFPGA_Signal_13(), 
         .STM32toFPGA_Signal_14(FMC_test1),
         .STM32toFPGA_Signal_15(FMC_test2),
-        .STM32toFPGA_Signal_16(),
+        .STM32toFPGA_Signal_16(POLE_PAIRS_S16_Q0),
         .STM32toFPGA_Signal_17(flux_3_S16_Q15), // word 0x385, STM32 0x6000070A
-        .STM32toFPGA_Signal_18(),
+        .STM32toFPGA_Signal_18(B_S16_Q11),
         .STM32toFPGA_Signal_19(),
         .STM32toFPGA_Signal_20(FMC_test3)
     );
@@ -376,6 +374,7 @@ module Top_5PMSM #(
     );
 
 //////////////////////////////////////////Torque Calculation///////////////////////////////////////
+    wire [15:0] POLE_PAIRS_S16_Q0;  // 4 pole pairs for the 5-phase PMSM.
     // FMC port 10 supplies (Ld - Lq)/5. Restore the torque input's S16Q12 range.
     wire signed [18:0] mutual_diff_wide_q12 = {{3{mutual_diff_q12[15]}}, mutual_diff_q12};
     wire signed [18:0] ld_minus_lq_wide_q12 =
@@ -464,6 +463,34 @@ module Top_5PMSM #(
         .clk50MHz(clk_50mhz),
         .clk180MHz(clk_180mhz)
     );
+
+/////////////////////////////////////Kinetic model//////////////////////////////////////
+    wire [15:0] Freq_Division_S16 = 16'd1;
+    wire [34:0] TsOverJ_S16_Q27;
+    wire [34:0] TsOver2pi_S16_Q34;
+    wire [34:0] Te_S35_Q17;
+    wire [15:0] TL_S16_Q5 = 16'd0;
+    wire [15:0] B_S16_Q11;
+    wire signed [18:0] OMGm_S18_Q4;
+    wire signed [17:0] ePOS_S18_360;
+    wire signed [17:0] eOMG_S18_Q4;
+
+    Kinetic Kinetic_module (
+        .clk_180MHz(clk_180mhz), 
+        .rst_n(rst_n), 
+        .Freq_Division_S16(Freq_Division_S16), 
+        .TsOverJ_S16_Q27(TsOverJ_S16_Q27), 
+        .TsOver2pi_S16_Q34(TsOver2pi_S16_Q34), 
+        .Te_S35_Q17(torque_q17), 
+        .TL_S16_Q5(TL_S16_Q5), 
+        .B_S16_Q11(B_S16_Q11), 
+        .p_n_S16_Q0(POLE_PAIRS_S16_Q0), 
+        .OMGm_S18_Q4(OMGm_S18_Q4), 
+        .ePOS_S18_360(ePOS_S18_360), 
+        .eOMG_S18_Q4(eOMG_S18_Q4)
+    );
+
+
 
 
     // Schematic: PE5/TIM9_CH1 -> GPIO61 (T4, IO_L63N_2) -> ePWM_ua_Grid (B16).

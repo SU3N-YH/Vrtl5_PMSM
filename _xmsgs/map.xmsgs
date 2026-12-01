@@ -5,15 +5,15 @@
      behavior or data corruption.  It is strongly advised that
      users do not edit the contents of this file. -->
 <messages>
-<msg type="info" file="LIT" num="243" delta="new" >Logical network <arg fmt="%s" index="1">div5/division5/blk00000001/sig0000006c</arg> has no load.
+<msg type="info" file="LIT" num="243" delta="new" >Logical network <arg fmt="%s" index="1">Kinetic_module/u_MUL_Kinetic/blk00000001/sig0000006c</arg> has no load.
 </msg>
 
-<msg type="info" file="LIT" num="395" delta="new" >The above <arg fmt="%s" index="1">info</arg> message is repeated <arg fmt="%d" index="2">152</arg> more times for the following (max. 5 shown):
-<arg fmt="%s" index="3">div5/division5/blk00000001/sig0000006d,
-div5/division5/blk00000001/sig0000006e,
-div5/division5/blk00000001/sig0000006f,
-div5/division5/blk00000001/sig00000070,
-div5/division5/blk00000001/sig00000071</arg>
+<msg type="info" file="LIT" num="395" delta="new" >The above <arg fmt="%s" index="1">info</arg> message is repeated <arg fmt="%d" index="2">199</arg> more times for the following (max. 5 shown):
+<arg fmt="%s" index="3">Kinetic_module/u_MUL_Kinetic/blk00000001/sig0000006d,
+Kinetic_module/u_MUL_Kinetic/blk00000001/sig0000006e,
+Kinetic_module/u_MUL_Kinetic/blk00000001/sig0000006f,
+Kinetic_module/u_MUL_Kinetic/blk00000001/sig00000070,
+Kinetic_module/u_MUL_Kinetic/blk00000001/sig00000071</arg>
 To see the details of these <arg fmt="%s" index="4">info</arg> messages, please use the -detail switch.
 </msg>
 

@@ -133,6 +133,8 @@ Analyzing Verilog file "E:\SUEN27\Vrtl5_PMSM\PCI.v" into library work
 Parsing module <PCI>.
 Analyzing Verilog file "E:\SUEN27\Vrtl5_PMSM\Park.v" into library work
 Parsing module <Park>.
+Analyzing Verilog file "E:\SUEN27\Vrtl5_PMSM\Kinetic.v" into library work
+Parsing module <Kinetic>.
 Analyzing Verilog file "E:\SUEN27\Vrtl5_PMSM\Inductor_DE.v" into library work
 Parsing module <Inductor_DE>.
 Analyzing Verilog file "E:\SUEN27\Vrtl5_PMSM\CORDIC_TDM.v" into library work
@@ -155,13 +157,12 @@ Parsing module <Top_5PMSM>.
 Elaborating module <Top_5PMSM>.
 
 Elaborating module <PCI>.
-WARNING:HDLCompiler:189 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 130: Size mismatch in connection of port <FPGAtoSTM32_Signal_6>. Formal port size is 16-bit while actual signal size is 17-bit.
-WARNING:HDLCompiler:189 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 131: Size mismatch in connection of port <FPGAtoSTM32_Signal_7>. Formal port size is 16-bit while actual signal size is 17-bit.
-WARNING:HDLCompiler:189 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 132: Size mismatch in connection of port <FPGAtoSTM32_Signal_8>. Formal port size is 16-bit while actual signal size is 17-bit.
-WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 158: Assignment to mutual_avg_q12 ignored, since the identifier is never used
-WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 159: Assignment to mutual_sine_q12 ignored, since the identifier is never used
-WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 160: Assignment to mutual_skew_q12 ignored, since the identifier is never used
-WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 164: Assignment to flux_3_S16_Q15 ignored, since the identifier is never used
+WARNING:HDLCompiler:189 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 128: Size mismatch in connection of port <FPGAtoSTM32_Signal_6>. Formal port size is 16-bit while actual signal size is 17-bit.
+WARNING:HDLCompiler:189 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 129: Size mismatch in connection of port <FPGAtoSTM32_Signal_7>. Formal port size is 16-bit while actual signal size is 17-bit.
+WARNING:HDLCompiler:189 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 130: Size mismatch in connection of port <FPGAtoSTM32_Signal_8>. Formal port size is 16-bit while actual signal size is 17-bit.
+WARNING:HDLCompiler:189 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 156: Size mismatch in connection of port <STM32toFPGA_Signal_11>. Formal port size is 16-bit while actual signal size is 35-bit.
+WARNING:HDLCompiler:189 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 157: Size mismatch in connection of port <STM32toFPGA_Signal_12>. Formal port size is 16-bit while actual signal size is 35-bit.
+WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 162: Assignment to flux_3_S16_Q15 ignored, since the identifier is never used
 
 Elaborating module <PWM_Deadzn>.
 
@@ -193,13 +194,13 @@ WARNING:HDLCompiler:413 - "E:\SUEN27\Vrtl5_PMSM\Volt_N.v" Line 51: Result of 36-
 Elaborating module <CORDIC_TDM>.
 
 Elaborating module <cordic>.
-WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 337: Assignment to trig_cos_2theta_q17 ignored, since the identifier is never used
-WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 338: Assignment to trig_sin_2theta_q17 ignored, since the identifier is never used
-WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 340: Assignment to trig_sin_a3_q17 ignored, since the identifier is never used
-WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 341: Assignment to trig_sin_b3_q17 ignored, since the identifier is never used
-WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 342: Assignment to trig_sin_c3_q17 ignored, since the identifier is never used
-WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 343: Assignment to trig_sin_d3_q17 ignored, since the identifier is never used
-WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 344: Assignment to trig_sin_e3_q17 ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 335: Assignment to trig_cos_2theta_q17 ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 336: Assignment to trig_sin_2theta_q17 ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 338: Assignment to trig_sin_a3_q17 ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 339: Assignment to trig_sin_b3_q17 ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 340: Assignment to trig_sin_c3_q17 ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 341: Assignment to trig_sin_d3_q17 ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 342: Assignment to trig_sin_e3_q17 ignored, since the identifier is never used
 
 Elaborating module <Clarke>.
 
@@ -208,7 +209,6 @@ Elaborating module <MTPL_18x18>.
 Elaborating module <Park>.
 
 Elaborating module <Torque>.
-WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 400: Assignment to torque_q17 ignored, since the identifier is never used
 
 Elaborating module <BackEMF>.
 
@@ -225,9 +225,17 @@ WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\ipcore_dir\InitCLK.v" Line 126:
 WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\ipcore_dir\InitCLK.v" Line 127: Assignment to locked_unused ignored, since the identifier is never used
 
 Elaborating module <BUFG>.
-WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 464: Assignment to clk_50mhz ignored, since the identifier is never used
-WARNING:HDLCompiler:634 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 65: Net <bemf3_a_q17[24]> does not have a driver.
-WARNING:HDLCompiler:552 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 118: Input port FPGAtoSTM32_Signal_9[15] is not connected on this instance
+WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 463: Assignment to clk_50mhz ignored, since the identifier is never used
+
+Elaborating module <Kinetic>.
+WARNING:HDLCompiler:189 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 482: Size mismatch in connection of port <TsOverJ_S16_Q27>. Formal port size is 16-bit while actual signal size is 35-bit.
+WARNING:HDLCompiler:189 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 483: Size mismatch in connection of port <TsOver2pi_S16_Q34>. Formal port size is 16-bit while actual signal size is 35-bit.
+WARNING:HDLCompiler:189 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 488: Size mismatch in connection of port <OMGm_S18_Q4>. Formal port size is 18-bit while actual signal size is 19-bit.
+WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 488: Assignment to OMGm_S18_Q4 ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 489: Assignment to ePOS_S18_360 ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 490: Assignment to eOMG_S18_Q4 ignored, since the identifier is never used
+WARNING:HDLCompiler:634 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 63: Net <bemf3_a_q17[24]> does not have a driver.
+WARNING:HDLCompiler:552 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 116: Input port FPGAtoSTM32_Signal_9[15] is not connected on this instance
 
 =========================================================================
 *                           HDL Synthesis                               *
@@ -235,40 +243,37 @@ WARNING:HDLCompiler:552 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 118: Input por
 
 Synthesizing Unit <Top_5PMSM>.
     Related source file is "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v".
-        POLE_PAIRS_S16_Q0 = 16'sb0000000000000100
 WARNING:Xst:2898 - Port 'FPGAtoSTM32_Signal_9', unconnected in block instance 'u_pci', is tied to GND.
 WARNING:Xst:2898 - Port 'FPGAtoSTM32_Signal_12', unconnected in block instance 'u_pci', is tied to GND.
 WARNING:Xst:2898 - Port 'FPGAtoSTM32_Signal_13', unconnected in block instance 'u_pci', is tied to GND.
 WARNING:Xst:2898 - Port 'FPGAtoSTM32_Signal_15', unconnected in block instance 'u_pci', is tied to GND.
 WARNING:Xst:2898 - Port 'FPGAtoSTM32_Signal_18', unconnected in block instance 'u_pci', is tied to GND.
 WARNING:Xst:2898 - Port 'FPGAtoSTM32_Signal_19', unconnected in block instance 'u_pci', is tied to GND.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 118: Output port <STM32toFPGA_Signal_11> of the instance <u_pci> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 118: Output port <STM32toFPGA_Signal_12> of the instance <u_pci> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 118: Output port <STM32toFPGA_Signal_13> of the instance <u_pci> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 118: Output port <STM32toFPGA_Signal_16> of the instance <u_pci> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 118: Output port <STM32toFPGA_Signal_17> of the instance <u_pci> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 118: Output port <STM32toFPGA_Signal_18> of the instance <u_pci> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 118: Output port <STM32toFPGA_Signal_19> of the instance <u_pci> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 191: Output port <x_4> of the instance <u_inverter> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 191: Output port <x_5> of the instance <u_inverter> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 191: Output port <x_6> of the instance <u_inverter> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 191: Output port <x_7> of the instance <u_inverter> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 221: Output port <phase_d_lower_current_stm32> of the instance <u_inverter_de> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 221: Output port <phase_e_lower_current_stm32> of the instance <u_inverter_de> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 328: Output port <cos_2theta_q17> of the instance <u_cordic_tdm> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 328: Output port <sin_2theta_q17> of the instance <u_cordic_tdm> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 328: Output port <sin_Ax3_q17> of the instance <u_cordic_tdm> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 328: Output port <sin_Bx3_q17> of the instance <u_cordic_tdm> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 328: Output port <sin_Cx3_q17> of the instance <u_cordic_tdm> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 328: Output port <sin_Dx3_q17> of the instance <u_cordic_tdm> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 328: Output port <sin_Ex3_q17> of the instance <u_cordic_tdm> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 391: Output port <Torque_Out_S35_Q17> of the instance <u_torque> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 461: Output port <clk10MHz> of the instance <u_clock> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 461: Output port <clk50MHz> of the instance <u_clock> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 116: Output port <STM32toFPGA_Signal_13> of the instance <u_pci> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 116: Output port <STM32toFPGA_Signal_17> of the instance <u_pci> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 116: Output port <STM32toFPGA_Signal_19> of the instance <u_pci> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 189: Output port <x_4> of the instance <u_inverter> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 189: Output port <x_5> of the instance <u_inverter> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 189: Output port <x_6> of the instance <u_inverter> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 189: Output port <x_7> of the instance <u_inverter> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 219: Output port <phase_d_lower_current_stm32> of the instance <u_inverter_de> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 219: Output port <phase_e_lower_current_stm32> of the instance <u_inverter_de> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 326: Output port <cos_2theta_q17> of the instance <u_cordic_tdm> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 326: Output port <sin_2theta_q17> of the instance <u_cordic_tdm> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 326: Output port <sin_Ax3_q17> of the instance <u_cordic_tdm> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 326: Output port <sin_Bx3_q17> of the instance <u_cordic_tdm> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 326: Output port <sin_Cx3_q17> of the instance <u_cordic_tdm> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 326: Output port <sin_Dx3_q17> of the instance <u_cordic_tdm> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 326: Output port <sin_Ex3_q17> of the instance <u_cordic_tdm> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 460: Output port <clk10MHz> of the instance <u_clock> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 460: Output port <clk50MHz> of the instance <u_clock> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 478: Output port <OMGm_S18_Q4> of the instance <Kinetic_module> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 478: Output port <ePOS_S18_360> of the instance <Kinetic_module> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 478: Output port <eOMG_S18_Q4> of the instance <Kinetic_module> is unconnected or connected to loadless signal.
 WARNING:Xst:653 - Signal <bemf3_a_q17<24:9>> is used but never assigned. This sourceless signal will be automatically connected to value GND.
-    Found 16-bit subtractor for signal <NEG_half_Vdc_q5> created at line 170.
-    Found 19-bit adder for signal <ld_minus_lq_wide_q12> created at line 382.
-    Found 4-bit comparator equal for signal <ld_minus_lq_wide_q12[18]_ld_minus_lq_wide_q12[18]_equal_15_o> created at line 384
+    Found 16-bit subtractor for signal <NEG_half_Vdc_q5> created at line 168.
+    Found 19-bit adder for signal <ld_minus_lq_wide_q12> created at line 381.
+    Found 4-bit comparator equal for signal <ld_minus_lq_wide_q12[18]_ld_minus_lq_wide_q12[18]_equal_15_o> created at line 383
     Summary:
 	inferred   2 Adder/Subtractor(s).
 	inferred   1 Comparator(s).
@@ -346,7 +351,7 @@ Synthesizing Unit <PWM_Deadzn_Phase>.
     Found 1-bit register for signal <gate_hi>.
     Found 1-bit register for signal <gate_lo>.
     Found 1-bit register for signal <pwm_meta>.
-    Found 16-bit subtractor for signal <remaining[15]_GND_21_o_sub_6_OUT> created at line 113.
+    Found 16-bit subtractor for signal <remaining[15]_GND_59_o_sub_6_OUT> created at line 113.
     Found 1-bit comparator not equal for signal <n0006> created at line 105
     Found 16-bit comparator lessequal for signal <n0009> created at line 109
     Summary:
@@ -380,24 +385,24 @@ WARNING:Xst:647 - Input <Rd_S16_Q15> is never used. This port will be preserved 
     Found 35-bit subtractor for signal <Ia_S35_Q17[34]_unary_minus_25_OUT> created at line 117.
     Found 35-bit subtractor for signal <Ib_S35_Q17[34]_unary_minus_62_OUT> created at line 146.
     Found 35-bit subtractor for signal <Ic_S35_Q17[34]_unary_minus_99_OUT> created at line 175.
-    Found 5-bit adder for signal <Time_cnt[4]_GND_23_o_add_12_OUT> created at line 101.
+    Found 5-bit adder for signal <Time_cnt[4]_GND_61_o_add_12_OUT> created at line 101.
     Found 35-bit adder for signal <Udc1Over2_S35_Q17[34]_Vd_S35_Q17[34]_add_41_OUT> created at line 128.
     Found 35-bit adder for signal <Udc2Over2_S35_Q17[34]_Vd_S35_Q17[34]_add_78_OUT> created at line 157.
     Found 35-bit adder for signal <Udc3Over2_S35_Q17[34]_Vd_S35_Q17[34]_add_115_OUT> created at line 186.
     Found 16-bit adder for signal <n0261> created at line 212.
     Found 16-bit adder for signal <x_4[15]_x_6[15]_add_129_OUT> created at line 212.
-    Found 35-bit subtractor for signal <GND_23_o_Udc1Over2_S35_Q17[34]_sub_26_OUT> created at line 118.
-    Found 35-bit subtractor for signal <GND_23_o_Udc2Over2_S35_Q17[34]_sub_63_OUT> created at line 147.
-    Found 35-bit subtractor for signal <GND_23_o_Udc3Over2_S35_Q17[34]_sub_100_OUT> created at line 176.
+    Found 35-bit subtractor for signal <GND_61_o_Udc1Over2_S35_Q17[34]_sub_26_OUT> created at line 118.
+    Found 35-bit subtractor for signal <GND_61_o_Udc2Over2_S35_Q17[34]_sub_63_OUT> created at line 147.
+    Found 35-bit subtractor for signal <GND_61_o_Udc3Over2_S35_Q17[34]_sub_100_OUT> created at line 176.
     Found 35-bit subtractor for signal <Udc1Over2_S35_Q17[34]_Vd_S35_Q17[34]_sub_35_OUT> created at line 123.
     Found 35-bit subtractor for signal <Udc2Over2_S35_Q17[34]_Vd_S35_Q17[34]_sub_72_OUT> created at line 152.
     Found 35-bit subtractor for signal <Udc3Over2_S35_Q17[34]_Vd_S35_Q17[34]_sub_109_OUT> created at line 181.
-    Found 35-bit comparator greater for signal <Ia_S35_Q17[34]_GND_23_o_LessThan_32_o> created at line 120
-    Found 35-bit comparator greater for signal <GND_23_o_Ia_S35_Q17[34]_LessThan_41_o> created at line 125
-    Found 35-bit comparator greater for signal <Ib_S35_Q17[34]_GND_23_o_LessThan_69_o> created at line 149
-    Found 35-bit comparator greater for signal <GND_23_o_Ib_S35_Q17[34]_LessThan_78_o> created at line 154
-    Found 35-bit comparator greater for signal <Ic_S35_Q17[34]_GND_23_o_LessThan_106_o> created at line 178
-    Found 35-bit comparator greater for signal <GND_23_o_Ic_S35_Q17[34]_LessThan_115_o> created at line 183
+    Found 35-bit comparator greater for signal <Ia_S35_Q17[34]_GND_61_o_LessThan_32_o> created at line 120
+    Found 35-bit comparator greater for signal <GND_61_o_Ia_S35_Q17[34]_LessThan_41_o> created at line 125
+    Found 35-bit comparator greater for signal <Ib_S35_Q17[34]_GND_61_o_LessThan_69_o> created at line 149
+    Found 35-bit comparator greater for signal <GND_61_o_Ib_S35_Q17[34]_LessThan_78_o> created at line 154
+    Found 35-bit comparator greater for signal <Ic_S35_Q17[34]_GND_61_o_LessThan_106_o> created at line 178
+    Found 35-bit comparator greater for signal <GND_61_o_Ic_S35_Q17[34]_LessThan_115_o> created at line 183
     Summary:
 	inferred  18 Adder/Subtractor(s).
 	inferred 385 D-type flip-flop(s).
@@ -1222,7 +1227,7 @@ Synthesizing Unit <Inductor>.
     Found 35-bit subtractor for signal <voltage_pair[0][34]_drop_pair[0][34]_sub_40_OUT> created at line 130.
     Found 35-bit subtractor for signal <voltage_pair[1][34]_drop_pair[1][34]_sub_44_OUT> created at line 130.
     Found 35-bit subtractor for signal <voltage_pair[2][34]_drop_pair[2][34]_sub_48_OUT> created at line 130.
-    Found 5-bit adder for signal <Time_cnt[4]_GND_26_o_add_2_OUT> created at line 83.
+    Found 5-bit adder for signal <Time_cnt[4]_GND_64_o_add_2_OUT> created at line 83.
     Found 53-bit adder for signal <accumulator[0][52]_increment[0][52]_add_4_OUT> created at line 98.
     Found 53-bit adder for signal <accumulator[1][52]_increment[1][52]_add_5_OUT> created at line 98.
     Found 53-bit adder for signal <accumulator[2][52]_increment[2][52]_add_6_OUT> created at line 98.
@@ -2052,7 +2057,7 @@ Synthesizing Unit <Inductor_1>.
     Found 35-bit subtractor for signal <voltage_pair[0][34]_drop_pair[0][34]_sub_40_OUT> created at line 130.
     Found 35-bit subtractor for signal <voltage_pair[1][34]_drop_pair[1][34]_sub_44_OUT> created at line 130.
     Found 35-bit subtractor for signal <voltage_pair[2][34]_drop_pair[2][34]_sub_48_OUT> created at line 130.
-    Found 5-bit adder for signal <Time_cnt[4]_GND_29_o_add_2_OUT> created at line 83.
+    Found 5-bit adder for signal <Time_cnt[4]_GND_67_o_add_2_OUT> created at line 83.
     Found 53-bit adder for signal <accumulator[0][52]_increment[0][52]_add_4_OUT> created at line 98.
     Found 53-bit adder for signal <accumulator[1][52]_increment[1][52]_add_5_OUT> created at line 98.
     Found 53-bit adder for signal <accumulator[2][52]_increment[2][52]_add_6_OUT> created at line 98.
@@ -2114,17 +2119,17 @@ Synthesizing Unit <add5ov5>.
     Found 1-bit register for signal <group_tag<9><1>>.
     Found 1-bit register for signal <group_tag<9><0>>.
     Found 1-bit register for signal <mul_a>.
-    Found 4-bit adder for signal <Time_cnt[3]_GND_30_o_add_2_OUT> created at line 86.
+    Found 4-bit adder for signal <Time_cnt[3]_GND_68_o_add_2_OUT> created at line 86.
     Found 36-bit adder for signal <Ua1_S35_Q17[34]_Ub1_S35_Q17[34]_add_4_OUT> created at line 91.
     Found 36-bit adder for signal <Uc1_S35_Q17[34]_Ud1_S35_Q17[34]_add_5_OUT> created at line 92.
     Found 36-bit adder for signal <Ua2_S35_Q17[34]_Ub2_S35_Q17[34]_add_6_OUT> created at line 96.
     Found 36-bit adder for signal <Uc2_S35_Q17[34]_Ud2_S35_Q17[34]_add_7_OUT> created at line 97.
     Found 38-bit adder for signal <pair_ab[37]_pair_cd[37]_add_20_OUT> created at line 106.
     Found 38-bit adder for signal <pair_sum[37]_tail_d[37]_add_21_OUT> created at line 107.
-    Found 56-bit adder for signal <mul_p[52]_GND_30_o_add_23_OUT> created at line 112.
-    Found 56-bit adder for signal <full_product[55]_GND_30_o_add_24_OUT> created at line 113.
-    Found 8x21-bit Read Only RAM for signal <sum_all[2]_GND_30_o_wide_mux_22_OUT>
-    Found 37-bit comparator greater for signal <mean[36]_GND_30_o_LessThan_26_o> created at line 70
+    Found 56-bit adder for signal <mul_p[52]_GND_68_o_add_23_OUT> created at line 112.
+    Found 56-bit adder for signal <full_product[55]_GND_68_o_add_24_OUT> created at line 113.
+    Found 8x21-bit Read Only RAM for signal <sum_all[2]_GND_68_o_wide_mux_22_OUT>
+    Found 37-bit comparator greater for signal <mean[36]_GND_68_o_LessThan_26_o> created at line 70
     Found 37-bit comparator greater for signal <PWR_15_o_mean[36]_LessThan_27_o> created at line 71
     WARNING:Xst:2404 -  FFs/Latches <mul_a<1:1>> (without init value) have a constant value of 0 in block <add5ov5>.
     WARNING:Xst:2404 -  FFs/Latches <mul_a<2:3>> (without init value) have a constant value of 0 in block <add5ov5>.
@@ -2146,7 +2151,7 @@ Synthesizing Unit <Volt_N>.
     Found 36-bit register for signal <diff_stage1_S36_Q17>.
     Found 36-bit subtractor for signal <sum_uX0_ovr5[34]_sum_eX_ovr5[34]_sub_1_OUT> created at line 48.
     Found 35-bit subtractor for signal <diff_stage1_S36_Q17[35]_sum_eMUTUAL_ovr5[34]_sub_2_OUT<34:0>> created at line 51.
-    Found 26-bit comparator greater for signal <shifted_val_Q8[25]_GND_32_o_LessThan_6_o> created at line 62
+    Found 26-bit comparator greater for signal <shifted_val_Q8[25]_GND_70_o_LessThan_6_o> created at line 62
     Found 26-bit comparator greater for signal <PWR_16_o_shifted_val_Q8[25]_LessThan_7_o> created at line 65
     Summary:
 	inferred   2 Adder/Subtractor(s).
@@ -2194,18 +2199,18 @@ WARNING:Xst:647 - Input <epos_S18_360<17:17>> is never used. This port will be p
     Found 18-bit register for signal <sin_Ex3_q17>.
     Found 1-bit register for signal <nd_r>.
     Found 1-bit register for signal <batch_valid>.
-    Found 17-bit subtractor for signal <theta_snap[16]_GND_33_o_sub_5_OUT> created at line 86.
-    Found 17-bit subtractor for signal <theta_snap[16]_GND_33_o_sub_6_OUT> created at line 89.
+    Found 17-bit subtractor for signal <theta_snap[16]_GND_71_o_sub_5_OUT> created at line 86.
+    Found 17-bit subtractor for signal <theta_snap[16]_GND_71_o_sub_6_OUT> created at line 89.
     Found 17-bit subtractor for signal <theta_snap[16]_PWR_18_o_sub_7_OUT> created at line 90.
     Found 17-bit subtractor for signal <theta_snap[16]_PWR_18_o_sub_8_OUT> created at line 91.
     Found 17-bit subtractor for signal <theta3_snap[16]_PWR_18_o_sub_9_OUT> created at line 95.
-    Found 17-bit subtractor for signal <theta3_snap[16]_GND_33_o_sub_10_OUT> created at line 96.
+    Found 17-bit subtractor for signal <theta3_snap[16]_GND_71_o_sub_10_OUT> created at line 96.
     Found 17-bit subtractor for signal <theta3_snap[16]_PWR_18_o_sub_11_OUT> created at line 97.
-    Found 17-bit subtractor for signal <theta3_snap[16]_GND_33_o_sub_12_OUT> created at line 98.
-    Found 5-bit adder for signal <frame_cnt[4]_GND_33_o_add_1_OUT> created at line 76.
+    Found 17-bit subtractor for signal <theta3_snap[16]_GND_71_o_sub_12_OUT> created at line 98.
+    Found 5-bit adder for signal <frame_cnt[4]_GND_71_o_add_1_OUT> created at line 76.
     Found 17-bit adder for signal <theta_snap[16]_theta_snap[15]_add_3_OUT> created at line 85.
-    Found 4-bit adder for signal <out_idx[3]_GND_33_o_add_45_OUT> created at line 173.
-    Found 16x1-bit Read Only RAM for signal <out_idx[3]_GND_33_o_Mux_52_o>
+    Found 4-bit adder for signal <out_idx[3]_GND_71_o_add_45_OUT> created at line 173.
+    Found 16x1-bit Read Only RAM for signal <out_idx[3]_GND_71_o_Mux_52_o>
     Summary:
 	inferred   1 RAM(s).
 	inferred   4 Adder/Subtractor(s).
@@ -2232,12 +2237,12 @@ WARNING:Xst:647 - Input <I_E_S35_Q25<16:0>> is never used. This port will be pre
     Found 38-bit register for signal <alpha_sum_S38_Q25>.
     Found 38-bit register for signal <beta_sum_S38_Q25>.
     Found 5-bit register for signal <cycle>.
-    Found 5-bit adder for signal <cycle[4]_GND_36_o_add_27_OUT> created at line 133.
+    Found 5-bit adder for signal <cycle[4]_GND_74_o_add_27_OUT> created at line 133.
     Found 38-bit adder for signal <alpha_sum_S38_Q25[37]_extended_product_S38_Q25[37]_add_29_OUT> created at line 141.
     Found 38-bit adder for signal <beta_sum_S38_Q25[37]_extended_product_S38_Q25[37]_add_30_OUT> created at line 143.
-    Found 38-bit comparator greater for signal <alpha_sum_S38_Q25[37]_GND_36_o_LessThan_32_o> created at line 116
+    Found 38-bit comparator greater for signal <alpha_sum_S38_Q25[37]_GND_74_o_LessThan_32_o> created at line 116
     Found 38-bit comparator greater for signal <PWR_21_o_alpha_sum_S38_Q25[37]_LessThan_33_o> created at line 118
-    Found 38-bit comparator greater for signal <beta_sum_S38_Q25[37]_GND_36_o_LessThan_36_o> created at line 116
+    Found 38-bit comparator greater for signal <beta_sum_S38_Q25[37]_GND_74_o_LessThan_36_o> created at line 116
     Found 38-bit comparator greater for signal <PWR_21_o_beta_sum_S38_Q25[37]_LessThan_37_o> created at line 118
     Summary:
 	inferred   3 Adder/Subtractor(s).
@@ -2263,12 +2268,12 @@ Synthesizing Unit <Park>.
     Found 4-bit register for signal <step>.
     Found 1-bit register for signal <dq_valid>.
     Found 37-bit subtractor for signal <first_term_q26[36]_second_term_q26[36]_sub_12_OUT> created at line 109.
-    Found 4-bit adder for signal <step[3]_GND_39_o_add_3_OUT> created at line 76.
+    Found 4-bit adder for signal <step[3]_GND_77_o_add_3_OUT> created at line 76.
     Found 37-bit adder for signal <first_term_q26[36]_second_term_q26[36]_add_10_OUT> created at line 105.
-    Found 16x1-bit Read Only RAM for signal <step[3]_GND_39_o_Mux_23_o>
-    Found 37-bit comparator greater for signal <d_sum_q26[36]_GND_39_o_LessThan_13_o> created at line 45
+    Found 16x1-bit Read Only RAM for signal <step[3]_GND_77_o_Mux_23_o>
+    Found 37-bit comparator greater for signal <d_sum_q26[36]_GND_77_o_LessThan_13_o> created at line 45
     Found 37-bit comparator greater for signal <PWR_23_o_d_sum_q26[36]_LessThan_14_o> created at line 47
-    Found 37-bit comparator greater for signal <q_sum_q26[36]_GND_39_o_LessThan_17_o> created at line 45
+    Found 37-bit comparator greater for signal <q_sum_q26[36]_GND_77_o_LessThan_17_o> created at line 45
     Found 37-bit comparator greater for signal <PWR_23_o_q_sum_q26[36]_LessThan_18_o> created at line 47
     Summary:
 	inferred   1 RAM(s).
@@ -2292,7 +2297,7 @@ Synthesizing Unit <Torque>.
     Found 43-bit register for signal <torque_base_q24>.
     Found 4-bit register for signal <step>.
     Found 43-bit adder for signal <torque_times_five_q24> created at line 29.
-    Found 4-bit adder for signal <step[3]_GND_40_o_add_3_OUT> created at line 55.
+    Found 4-bit adder for signal <step[3]_GND_78_o_add_3_OUT> created at line 55.
     Found 18-bit adder for signal <pm_flux_q15[17]_reluctance_flux_q15[17]_add_11_OUT> created at line 70.
     Found 43-bit adder for signal <high_product[42]_low_product[35]_add_12_OUT> created at line 81.
     Summary:
@@ -2413,7 +2418,7 @@ Synthesizing Unit <BackEMF>.
     Found 18-bit subtractor for signal <cordic_sin_S18_Q17[2][17]_unary_minus_22_OUT> created at line 74.
     Found 18-bit subtractor for signal <cordic_sin_S18_Q17[3][17]_unary_minus_26_OUT> created at line 74.
     Found 18-bit subtractor for signal <cordic_sin_S18_Q17[4][17]_unary_minus_30_OUT> created at line 74.
-    Found 5-bit adder for signal <Time_cnt[4]_GND_41_o_add_33_OUT> created at line 132.
+    Found 5-bit adder for signal <Time_cnt[4]_GND_79_o_add_33_OUT> created at line 132.
     Summary:
 	inferred   6 Adder/Subtractor(s).
 	inferred 500 D-type flip-flop(s).
@@ -2432,6 +2437,63 @@ Synthesizing Unit <InitCLK>.
 	no macro.
 Unit <InitCLK> synthesized.
 
+Synthesizing Unit <Kinetic>.
+    Related source file is "E:\SUEN27\Vrtl5_PMSM\Kinetic.v".
+        IDLE = 4'sb0000
+        MUL1 = 4'sb0001
+        MUL2 = 4'sb0010
+        MUL3 = 4'sb0011
+        MUL4 = 4'sb0100
+        MUL5 = 4'sb0101
+        MUL6 = 4'sb0110
+    Found 35-bit register for signal <OMGm_S35_Q17>.
+    Found 35-bit register for signal <Temp1_S35_Q17>.
+    Found 18-bit register for signal <ePos_S35_Q34<34:17>>.
+    Found 53-bit register for signal <Tmp_OMGm_S53_Q44>.
+    Found 53-bit register for signal <Tmp_ePos_S53_Q44>.
+    Found 16-bit register for signal <freq_div_cnt>.
+    Found 4-bit register for signal <Task_No>.
+    Found 1-bit register for signal <clk_1MHz>.
+    Found 18-bit register for signal <mul_a>.
+    Found 35-bit register for signal <mul_b>.
+    Found 53-bit register for signal <Temp1_S53_Q28>.
+    Found 53-bit register for signal <Temp2_S53_Q44>.
+    Found 35-bit register for signal <eOmg_S35_Q17>.
+    Found 53-bit register for signal <Temp3_S53_Q44>.
+    Found 8-bit register for signal <Time_cnt>.
+    Found 35-bit subtractor for signal <Te_dash_TL> created at line 62.
+    Found 35-bit subtractor for signal <Te_dash_TL[34]_Temp1_S35_Q17[34]_sub_25_OUT> created at line 140.
+    Found 8-bit adder for signal <Time_cnt[7]_GND_87_o_add_4_OUT> created at line 101.
+    Found 53-bit adder for signal <Tmp_OMGm_S53_Q44[52]_Temp2_S53_Q44[52]_add_59_OUT> created at line 190.
+    Found 53-bit adder for signal <Tmp_ePos_S53_Q44[52]_Temp3_S53_Q44[52]_add_60_OUT> created at line 191.
+    Found 16-bit adder for signal <freq_div_cnt[15]_GND_87_o_add_61_OUT> created at line 193.
+    Found 8-bit comparator lessequal for signal <n0003> created at line 98
+    Found 8-bit comparator lessequal for signal <n0007> created at line 105
+    Found 8-bit comparator lessequal for signal <n0009> created at line 105
+    Found 8-bit comparator lessequal for signal <n0012> created at line 109
+    Found 8-bit comparator lessequal for signal <n0014> created at line 109
+    Found 8-bit comparator lessequal for signal <n0017> created at line 113
+    Found 8-bit comparator lessequal for signal <n0019> created at line 113
+    Found 8-bit comparator lessequal for signal <n0022> created at line 117
+    Found 8-bit comparator lessequal for signal <n0024> created at line 117
+    Found 8-bit comparator lessequal for signal <n0027> created at line 121
+    Found 8-bit comparator lessequal for signal <n0029> created at line 121
+    Found 8-bit comparator lessequal for signal <n0032> created at line 125
+    Found 8-bit comparator lessequal for signal <n0034> created at line 125
+    Found 16-bit comparator greater for signal <n0085> created at line 188
+    Found 53-bit comparator greater for signal <Tmp_ePos_S53_Q44[52]_GND_87_o_LessThan_66_o> created at line 195
+    Found 53-bit comparator greater for signal <PWR_33_o_Tmp_ePos_S53_Q44[52]_LessThan_68_o> created at line 198
+    Found 35-bit comparator greater for signal <OMGm_shifted[34]_GND_87_o_LessThan_77_o> created at line 216
+    Found 35-bit comparator greater for signal <PWR_33_o_OMGm_shifted[34]_LessThan_78_o> created at line 217
+    Found 35-bit comparator greater for signal <eOMG_shifted[34]_GND_87_o_LessThan_84_o> created at line 229
+    Found 35-bit comparator greater for signal <PWR_33_o_eOMG_shifted[34]_LessThan_85_o> created at line 230
+    Summary:
+	inferred   6 Adder/Subtractor(s).
+	inferred 470 D-type flip-flop(s).
+	inferred  20 Comparator(s).
+	inferred  23 Multiplexer(s).
+Unit <Kinetic> synthesized.
+
 =========================================================================
 HDL Synthesis Report
 
@@ -2439,8 +2501,8 @@ Macro Statistics
 # RAMs                                                 : 3
  16x1-bit single-port Read Only RAM                    : 2
  8x21-bit single-port Read Only RAM                    : 1
-# Adders/Subtractors                                   : 104
- 16-bit adder                                          : 4
+# Adders/Subtractors                                   : 110
+ 16-bit adder                                          : 5
  16-bit subtractor                                     : 6
  17-bit adder                                          : 1
  17-bit subtractor                                     : 1
@@ -2448,7 +2510,7 @@ Macro Statistics
  18-bit subtractor                                     : 5
  19-bit adder                                          : 1
  35-bit adder                                          : 17
- 35-bit subtractor                                     : 36
+ 35-bit subtractor                                     : 38
  36-bit adder                                          : 4
  36-bit subtractor                                     : 1
  37-bit adder                                          : 1
@@ -2457,44 +2519,51 @@ Macro Statistics
  4-bit adder                                           : 4
  43-bit adder                                          : 2
  5-bit adder                                           : 7
- 53-bit adder                                          : 6
+ 53-bit adder                                          : 8
  56-bit adder                                          : 2
-# Registers                                            : 405
- 1-bit register                                        : 192
+ 8-bit adder                                           : 1
+# Registers                                            : 420
+ 1-bit register                                        : 193
  10-bit register                                       : 1
  105-bit register                                      : 4
  159-bit register                                      : 2
- 16-bit register                                       : 33
+ 16-bit register                                       : 34
  17-bit register                                       : 3
- 18-bit register                                       : 57
+ 18-bit register                                       : 59
  2-bit register                                        : 6
  21-bit register                                       : 1
- 35-bit register                                       : 71
+ 35-bit register                                       : 75
  36-bit register                                       : 4
  37-bit register                                       : 2
  38-bit register                                       : 8
- 4-bit register                                        : 4
+ 4-bit register                                        : 5
  43-bit register                                       : 1
  5-bit register                                        : 7
- 53-bit register                                       : 6
+ 53-bit register                                       : 11
  56-bit register                                       : 2
+ 8-bit register                                        : 1
  84-bit register                                       : 1
-# Comparators                                          : 35
+# Comparators                                          : 55
  1-bit comparator not equal                            : 5
+ 16-bit comparator greater                             : 1
  16-bit comparator lessequal                           : 5
  26-bit comparator greater                             : 2
- 35-bit comparator greater                             : 12
+ 35-bit comparator greater                             : 16
  37-bit comparator greater                             : 6
  38-bit comparator greater                             : 4
  4-bit comparator equal                                : 1
-# Multiplexers                                         : 253
- 1-bit 2-to-1 multiplexer                              : 137
- 16-bit 2-to-1 multiplexer                             : 18
+ 53-bit comparator greater                             : 2
+ 8-bit comparator lessequal                            : 13
+# Multiplexers                                         : 276
+ 1-bit 2-to-1 multiplexer                              : 139
+ 16-bit 2-to-1 multiplexer                             : 19
  17-bit 2-to-1 multiplexer                             : 19
- 18-bit 2-to-1 multiplexer                             : 30
- 35-bit 2-to-1 multiplexer                             : 32
- 4-bit 2-to-1 multiplexer                              : 11
+ 18-bit 2-to-1 multiplexer                             : 39
+ 35-bit 2-to-1 multiplexer                             : 37
+ 4-bit 2-to-1 multiplexer                              : 14
  5-bit 2-to-1 multiplexer                              : 6
+ 53-bit 2-to-1 multiplexer                             : 2
+ 8-bit 2-to-1 multiplexer                              : 1
 # Tristates                                            : 16
  1-bit tristate buffer                                 : 16
 
@@ -2520,27 +2589,30 @@ Loading core <MTPL_18x18> for timing and area information for instance <u_clarke
 Loading core <MTPL_18x18> for timing and area information for instance <u_park_mul>.
 Loading core <MTPL_18x18> for timing and area information for instance <u_mul_torque>.
 Loading core <MTPL_18x18> for timing and area information for instance <u_mul_backEMF>.
-INFO:Xst:2261 - The FF/Latch <resistance_sample_16> in Unit <u_inductor> is equivalent to the following 3 FFs/Latches, which will be removed : <resistance_sample_17> <inverse_sample_16> <inverse_sample_17> 
-INFO:Xst:2261 - The FF/Latch <resistance_drop_321> in Unit <u_inductor> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_331> <resistance_drop_341> 
-INFO:Xst:2261 - The FF/Latch <resistance_drop_32> in Unit <u_inductor> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_33> <resistance_drop_34> 
+Loading core <MTPL_18x35> for timing and area information for instance <u_MUL_Kinetic>.
 INFO:Xst:2261 - The FF/Latch <resistance_drop_322> in Unit <u_inductor> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_332> <resistance_drop_342> 
-INFO:Xst:2261 - The FF/Latch <resistance_sample_16> in Unit <phaseDE> is equivalent to the following 3 FFs/Latches, which will be removed : <resistance_sample_17> <inverse_sample_16> <inverse_sample_17> 
+INFO:Xst:2261 - The FF/Latch <resistance_drop_321> in Unit <u_inductor> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_331> <resistance_drop_341> 
+INFO:Xst:2261 - The FF/Latch <resistance_sample_16> in Unit <u_inductor> is equivalent to the following 3 FFs/Latches, which will be removed : <resistance_sample_17> <inverse_sample_16> <inverse_sample_17> 
+INFO:Xst:2261 - The FF/Latch <resistance_drop_32> in Unit <u_inductor> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_33> <resistance_drop_34> 
+INFO:Xst:2261 - The FF/Latch <resistance_drop_32> in Unit <phaseDE> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_33> <resistance_drop_34> 
 INFO:Xst:2261 - The FF/Latch <resistance_drop<2>_34> in Unit <phaseDE> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop<2>_33> <resistance_drop<2>_32> 
 INFO:Xst:2261 - The FF/Latch <resistance_drop_321> in Unit <phaseDE> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_331> <resistance_drop_341> 
-INFO:Xst:2261 - The FF/Latch <resistance_drop_32> in Unit <phaseDE> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_33> <resistance_drop_34> 
+INFO:Xst:2261 - The FF/Latch <resistance_sample_16> in Unit <phaseDE> is equivalent to the following 3 FFs/Latches, which will be removed : <resistance_sample_17> <inverse_sample_16> <inverse_sample_17> 
 INFO:Xst:2261 - The FF/Latch <drop_pair_32> in Unit <phaseDE> is equivalent to the following 2 FFs/Latches, which will be removed : <drop_pair_33> <drop_pair_34> 
-INFO:Xst:2261 - The FF/Latch <pole_pairs_0> in Unit <u_torque> is equivalent to the following 16 FFs/Latches, which will be removed : <pole_pairs_1> <pole_pairs_3> <pole_pairs_4> <pole_pairs_5> <pole_pairs_6> <pole_pairs_7> <pole_pairs_8> <pole_pairs_9> <pole_pairs_10> <pole_pairs_11> <pole_pairs_12> <pole_pairs_13> <pole_pairs_14> <pole_pairs_15> <pole_pairs_16> <pole_pairs_17> 
+INFO:Xst:2261 - The FF/Latch <pole_pairs_15> in Unit <u_torque> is equivalent to the following 2 FFs/Latches, which will be removed : <pole_pairs_16> <pole_pairs_17> 
 INFO:Xst:2261 - The FF/Latch <pm_flux_q15_15> in Unit <u_torque> is equivalent to the following 2 FFs/Latches, which will be removed : <pm_flux_q15_16> <pm_flux_q15_17> 
 INFO:Xst:2261 - The FF/Latch <TMP_eB_S35_Q17_27> in Unit <u_back_EMF> is equivalent to the following 7 FFs/Latches, which will be removed : <TMP_eB_S35_Q17_28> <TMP_eB_S35_Q17_29> <TMP_eB_S35_Q17_30> <TMP_eB_S35_Q17_31> <TMP_eB_S35_Q17_32> <TMP_eB_S35_Q17_33> <TMP_eB_S35_Q17_34> 
-INFO:Xst:2261 - The FF/Latch <TMP_eC_S35_Q17_27> in Unit <u_back_EMF> is equivalent to the following 7 FFs/Latches, which will be removed : <TMP_eC_S35_Q17_28> <TMP_eC_S35_Q17_29> <TMP_eC_S35_Q17_30> <TMP_eC_S35_Q17_31> <TMP_eC_S35_Q17_32> <TMP_eC_S35_Q17_33> <TMP_eC_S35_Q17_34> 
+INFO:Xst:2261 - The FF/Latch <flux_sample_Q17_0> in Unit <u_back_EMF> is equivalent to the following 3 FFs/Latches, which will be removed : <flux_sample_Q17_1> <speed_sample_Q4_0> <speed_sample_Q4_1> 
 INFO:Xst:2261 - The FF/Latch <eE_S35_Q17_27> in Unit <u_back_EMF> is equivalent to the following 7 FFs/Latches, which will be removed : <eE_S35_Q17_28> <eE_S35_Q17_29> <eE_S35_Q17_30> <eE_S35_Q17_31> <eE_S35_Q17_32> <eE_S35_Q17_33> <eE_S35_Q17_34> 
 INFO:Xst:2261 - The FF/Latch <TMP_eD_S35_Q17_27> in Unit <u_back_EMF> is equivalent to the following 7 FFs/Latches, which will be removed : <TMP_eD_S35_Q17_28> <TMP_eD_S35_Q17_29> <TMP_eD_S35_Q17_30> <TMP_eD_S35_Q17_31> <TMP_eD_S35_Q17_32> <TMP_eD_S35_Q17_33> <TMP_eD_S35_Q17_34> 
 INFO:Xst:2261 - The FF/Latch <TMP_eA_S35_Q17_27> in Unit <u_back_EMF> is equivalent to the following 7 FFs/Latches, which will be removed : <TMP_eA_S35_Q17_28> <TMP_eA_S35_Q17_29> <TMP_eA_S35_Q17_30> <TMP_eA_S35_Q17_31> <TMP_eA_S35_Q17_32> <TMP_eA_S35_Q17_33> <TMP_eA_S35_Q17_34> 
-INFO:Xst:2261 - The FF/Latch <flux_sample_Q17_0> in Unit <u_back_EMF> is equivalent to the following 3 FFs/Latches, which will be removed : <flux_sample_Q17_1> <speed_sample_Q4_0> <speed_sample_Q4_1> 
-INFO:Xst:2261 - The FF/Latch <eB_S35_Q17_27> in Unit <u_back_EMF> is equivalent to the following 7 FFs/Latches, which will be removed : <eB_S35_Q17_28> <eB_S35_Q17_29> <eB_S35_Q17_30> <eB_S35_Q17_31> <eB_S35_Q17_32> <eB_S35_Q17_33> <eB_S35_Q17_34> 
+INFO:Xst:2261 - The FF/Latch <TMP_eC_S35_Q17_27> in Unit <u_back_EMF> is equivalent to the following 7 FFs/Latches, which will be removed : <TMP_eC_S35_Q17_28> <TMP_eC_S35_Q17_29> <TMP_eC_S35_Q17_30> <TMP_eC_S35_Q17_31> <TMP_eC_S35_Q17_32> <TMP_eC_S35_Q17_33> <TMP_eC_S35_Q17_34> 
+INFO:Xst:2261 - The FF/Latch <eC_S35_Q17_27> in Unit <u_back_EMF> is equivalent to the following 7 FFs/Latches, which will be removed : <eC_S35_Q17_28> <eC_S35_Q17_29> <eC_S35_Q17_30> <eC_S35_Q17_31> <eC_S35_Q17_32> <eC_S35_Q17_33> <eC_S35_Q17_34> 
 INFO:Xst:2261 - The FF/Latch <eD_S35_Q17_27> in Unit <u_back_EMF> is equivalent to the following 7 FFs/Latches, which will be removed : <eD_S35_Q17_28> <eD_S35_Q17_29> <eD_S35_Q17_30> <eD_S35_Q17_31> <eD_S35_Q17_32> <eD_S35_Q17_33> <eD_S35_Q17_34> 
 INFO:Xst:2261 - The FF/Latch <eA_S35_Q17_27> in Unit <u_back_EMF> is equivalent to the following 7 FFs/Latches, which will be removed : <eA_S35_Q17_28> <eA_S35_Q17_29> <eA_S35_Q17_30> <eA_S35_Q17_31> <eA_S35_Q17_32> <eA_S35_Q17_33> <eA_S35_Q17_34> 
-INFO:Xst:2261 - The FF/Latch <eC_S35_Q17_27> in Unit <u_back_EMF> is equivalent to the following 7 FFs/Latches, which will be removed : <eC_S35_Q17_28> <eC_S35_Q17_29> <eC_S35_Q17_30> <eC_S35_Q17_31> <eC_S35_Q17_32> <eC_S35_Q17_33> <eC_S35_Q17_34> 
+INFO:Xst:2261 - The FF/Latch <eB_S35_Q17_27> in Unit <u_back_EMF> is equivalent to the following 7 FFs/Latches, which will be removed : <eB_S35_Q17_28> <eB_S35_Q17_29> <eB_S35_Q17_30> <eB_S35_Q17_31> <eB_S35_Q17_32> <eB_S35_Q17_33> <eB_S35_Q17_34> 
+INFO:Xst:2261 - The FF/Latch <OMGm_S35_Q17_25> in Unit <Kinetic_module> is equivalent to the following 9 FFs/Latches, which will be removed : <OMGm_S35_Q17_26> <OMGm_S35_Q17_27> <OMGm_S35_Q17_28> <OMGm_S35_Q17_29> <OMGm_S35_Q17_30> <OMGm_S35_Q17_31> <OMGm_S35_Q17_32> <OMGm_S35_Q17_33> <OMGm_S35_Q17_34> 
+WARNING:Xst:1710 - FF/Latch <voltage_pair_17> (without init value) has a constant value of 0 in block <phaseDE>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1710 - FF/Latch <voltage_pair_18> (without init value) has a constant value of 0 in block <phaseDE>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1710 - FF/Latch <voltage_pair_19> (without init value) has a constant value of 0 in block <phaseDE>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1710 - FF/Latch <voltage_pair_20> (without init value) has a constant value of 0 in block <phaseDE>. This FF/Latch will be trimmed during the optimization process.
@@ -2558,7 +2630,6 @@ WARNING:Xst:1710 - FF/Latch <voltage_pair_31> (without init value) has a constan
 WARNING:Xst:1710 - FF/Latch <voltage_pair_32> (without init value) has a constant value of 0 in block <phaseDE>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1710 - FF/Latch <voltage_pair_33> (without init value) has a constant value of 0 in block <phaseDE>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1710 - FF/Latch <voltage_pair_34> (without init value) has a constant value of 0 in block <phaseDE>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1710 - FF/Latch <pole_pairs_0> (without init value) has a constant value of 0 in block <u_torque>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1710 - FF/Latch <flux_sample_Q17_0> (without init value) has a constant value of 0 in block <u_back_EMF>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1710 - FF/Latch <resistance_sample_16> (without init value) has a constant value of 0 in block <u_inductor>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1710 - FF/Latch <resistance_sample_16> (without init value) has a constant value of 0 in block <phaseDE>. This FF/Latch will be trimmed during the optimization process.
@@ -2579,7 +2650,6 @@ WARNING:Xst:1710 - FF/Latch <voltage_pair_13> (without init value) has a constan
 WARNING:Xst:1710 - FF/Latch <voltage_pair_14> (without init value) has a constant value of 0 in block <phaseDE>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1710 - FF/Latch <voltage_pair_15> (without init value) has a constant value of 0 in block <phaseDE>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1710 - FF/Latch <voltage_pair_16> (without init value) has a constant value of 0 in block <phaseDE>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1710 - FF/Latch <voltage_pair_17> (without init value) has a constant value of 0 in block <phaseDE>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:2677 - Node <current_sample_2_70> of sequential type is unconnected in block <u_inductor>.
 WARNING:Xst:2677 - Node <current_sample_2_71> of sequential type is unconnected in block <u_inductor>.
 WARNING:Xst:2677 - Node <current_sample_2_72> of sequential type is unconnected in block <u_inductor>.
@@ -2704,6 +2774,24 @@ WARNING:Xst:2677 - Node <q_sum_q26_13> of sequential type is unconnected in bloc
 WARNING:Xst:2677 - Node <q_sum_q26_14> of sequential type is unconnected in block <u_park>.
 WARNING:Xst:2677 - Node <q_sum_q26_15> of sequential type is unconnected in block <u_park>.
 WARNING:Xst:2677 - Node <q_sum_q26_16> of sequential type is unconnected in block <u_park>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_0> of sequential type is unconnected in block <Kinetic_module>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_1> of sequential type is unconnected in block <Kinetic_module>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_2> of sequential type is unconnected in block <Kinetic_module>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_3> of sequential type is unconnected in block <Kinetic_module>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_4> of sequential type is unconnected in block <Kinetic_module>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_5> of sequential type is unconnected in block <Kinetic_module>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_6> of sequential type is unconnected in block <Kinetic_module>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_7> of sequential type is unconnected in block <Kinetic_module>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_8> of sequential type is unconnected in block <Kinetic_module>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_9> of sequential type is unconnected in block <Kinetic_module>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_10> of sequential type is unconnected in block <Kinetic_module>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_45> of sequential type is unconnected in block <Kinetic_module>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_46> of sequential type is unconnected in block <Kinetic_module>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_47> of sequential type is unconnected in block <Kinetic_module>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_48> of sequential type is unconnected in block <Kinetic_module>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_49> of sequential type is unconnected in block <Kinetic_module>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_50> of sequential type is unconnected in block <Kinetic_module>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_51> of sequential type is unconnected in block <Kinetic_module>.
 WARNING:Xst:1293 - FF/Latch <mul_a1_16> has a constant value of 0 in block <u_inductor>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1293 - FF/Latch <mul_a1_17> has a constant value of 0 in block <u_inductor>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1293 - FF/Latch <mul_a1_16> has a constant value of 0 in block <phaseDE>. This FF/Latch will be trimmed during the optimization process.
@@ -2712,14 +2800,13 @@ WARNING:Xst:2404 -  FFs/Latches <resistance_sample<17:16>> (without init value) 
 WARNING:Xst:2404 -  FFs/Latches <inverse_sample<17:16>> (without init value) have a constant value of 0 in block <Inductor>.
 WARNING:Xst:2404 -  FFs/Latches <resistance_sample<17:16>> (without init value) have a constant value of 0 in block <Inductor_1>.
 WARNING:Xst:2404 -  FFs/Latches <inverse_sample<17:16>> (without init value) have a constant value of 0 in block <Inductor_1>.
-WARNING:Xst:2404 -  FFs/Latches <pole_pairs<17:3>> (without init value) have a constant value of 0 in block <Torque>.
 
 Synthesizing (advanced) Unit <BackEMF>.
 The following registers are absorbed into counter <Time_cnt>: 1 register on signal <Time_cnt>.
 Unit <BackEMF> synthesized (advanced).
 
 Synthesizing (advanced) Unit <CORDIC_TDM>.
-INFO:Xst:3217 - HDL ADVISOR - Register <batch_valid> currently described with an asynchronous reset, could be combined with distributed RAM <Mram_out_idx[3]_GND_33_o_Mux_52_o> for implementation on block RAM resources if you made this reset synchronous instead.
+INFO:Xst:3217 - HDL ADVISOR - Register <batch_valid> currently described with an asynchronous reset, could be combined with distributed RAM <Mram_out_idx[3]_GND_71_o_Mux_52_o> for implementation on block RAM resources if you made this reset synchronous instead.
     -----------------------------------------------------------------------
     | ram_type           | Distributed                         |          |
     -----------------------------------------------------------------------
@@ -2744,8 +2831,13 @@ Synthesizing (advanced) Unit <Inductor_1>.
 The following registers are absorbed into counter <Time_cnt>: 1 register on signal <Time_cnt>.
 Unit <Inductor_1> synthesized (advanced).
 
+Synthesizing (advanced) Unit <Kinetic>.
+The following registers are absorbed into accumulator <Tmp_OMGm_S53_Q44>: 1 register on signal <Tmp_OMGm_S53_Q44>.
+The following registers are absorbed into counter <Time_cnt>: 1 register on signal <Time_cnt>.
+Unit <Kinetic> synthesized (advanced).
+
 Synthesizing (advanced) Unit <Park>.
-INFO:Xst:3217 - HDL ADVISOR - Register <dq_valid> currently described with an asynchronous reset, could be combined with distributed RAM <Mram_step[3]_GND_39_o_Mux_23_o> for implementation on block RAM resources if you made this reset synchronous instead.
+INFO:Xst:3217 - HDL ADVISOR - Register <dq_valid> currently described with an asynchronous reset, could be combined with distributed RAM <Mram_step[3]_GND_77_o_Mux_23_o> for implementation on block RAM resources if you made this reset synchronous instead.
     -----------------------------------------------------------------------
     | ram_type           | Distributed                         |          |
     -----------------------------------------------------------------------
@@ -2764,7 +2856,7 @@ Unit <VSI_3phase> synthesized (advanced).
 
 Synthesizing (advanced) Unit <add5ov5>.
 The following registers are absorbed into counter <Time_cnt>: 1 register on signal <Time_cnt>.
-INFO:Xst:3217 - HDL ADVISOR - Register <low_delay_3> currently described with an asynchronous reset, could be combined with distributed RAM <Mram_sum_all[2]_GND_30_o_wide_mux_22_OUT> for implementation on block RAM resources if you made this reset synchronous instead.
+INFO:Xst:3217 - HDL ADVISOR - Register <low_delay_3> currently described with an asynchronous reset, could be combined with distributed RAM <Mram_sum_all[2]_GND_68_o_wide_mux_22_OUT> for implementation on block RAM resources if you made this reset synchronous instead.
     -----------------------------------------------------------------------
     | ram_type           | Distributed                         |          |
     -----------------------------------------------------------------------
@@ -2829,6 +2921,24 @@ WARNING:Xst:2677 - Node <q_sum_q26_13> of sequential type is unconnected in bloc
 WARNING:Xst:2677 - Node <q_sum_q26_14> of sequential type is unconnected in block <Park>.
 WARNING:Xst:2677 - Node <q_sum_q26_15> of sequential type is unconnected in block <Park>.
 WARNING:Xst:2677 - Node <q_sum_q26_16> of sequential type is unconnected in block <Park>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_0> of sequential type is unconnected in block <Kinetic>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_1> of sequential type is unconnected in block <Kinetic>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_2> of sequential type is unconnected in block <Kinetic>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_3> of sequential type is unconnected in block <Kinetic>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_4> of sequential type is unconnected in block <Kinetic>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_5> of sequential type is unconnected in block <Kinetic>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_6> of sequential type is unconnected in block <Kinetic>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_7> of sequential type is unconnected in block <Kinetic>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_8> of sequential type is unconnected in block <Kinetic>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_9> of sequential type is unconnected in block <Kinetic>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_10> of sequential type is unconnected in block <Kinetic>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_45> of sequential type is unconnected in block <Kinetic>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_46> of sequential type is unconnected in block <Kinetic>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_47> of sequential type is unconnected in block <Kinetic>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_48> of sequential type is unconnected in block <Kinetic>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_49> of sequential type is unconnected in block <Kinetic>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_50> of sequential type is unconnected in block <Kinetic>.
+WARNING:Xst:2677 - Node <Temp1_S53_Q28_51> of sequential type is unconnected in block <Kinetic>.
 WARNING:Xst:2677 - Node <u_inductor/current_sample_2_70> of sequential type is unconnected in block <Top_5PMSM>.
 WARNING:Xst:2677 - Node <u_inductor/current_sample_2_71> of sequential type is unconnected in block <Top_5PMSM>.
 WARNING:Xst:2677 - Node <u_inductor/current_sample_2_72> of sequential type is unconnected in block <Top_5PMSM>.
@@ -2908,7 +3018,8 @@ Macro Statistics
 # RAMs                                                 : 3
  16x1-bit single-port distributed Read Only RAM        : 2
  8x21-bit single-port distributed Read Only RAM        : 1
-# Adders/Subtractors                                   : 83
+# Adders/Subtractors                                   : 87
+ 16-bit adder                                          : 1
  16-bit subtractor                                     : 6
  17-bit adder                                          : 1
  17-bit subtractor                                     : 1
@@ -2916,7 +3027,7 @@ Macro Statistics
  18-bit subtractor                                     : 5
  19-bit adder                                          : 1
  35-bit adder                                          : 16
- 35-bit subtractor                                     : 27
+ 35-bit subtractor                                     : 29
  36-bit adder                                          : 4
  36-bit subtractor                                     : 1
  37-bit adder                                          : 1
@@ -2925,37 +3036,42 @@ Macro Statistics
  4-bit adder                                           : 3
  43-bit adder                                          : 2
  5-bit adder                                           : 1
- 53-bit adder                                          : 6
+ 53-bit adder                                          : 7
  56-bit adder                                          : 2
-# Counters                                             : 7
+# Counters                                             : 8
  4-bit up counter                                      : 1
  5-bit up counter                                      : 6
-# Registers                                            : 5604
- Flip-Flops                                            : 5604
-# Comparators                                          : 33
+ 8-bit up counter                                      : 1
+# Accumulators                                         : 1
+ 53-bit up accumulator                                 : 1
+# Registers                                            : 6010
+ Flip-Flops                                            : 6010
+# Comparators                                          : 53
  1-bit comparator not equal                            : 5
+ 16-bit comparator greater                             : 1
  16-bit comparator lessequal                           : 5
  26-bit comparator greater                             : 2
- 35-bit comparator greater                             : 10
+ 35-bit comparator greater                             : 14
  37-bit comparator greater                             : 6
  38-bit comparator greater                             : 4
  4-bit comparator equal                                : 1
-# Multiplexers                                         : 434
- 1-bit 2-to-1 multiplexer                              : 350
- 16-bit 2-to-1 multiplexer                             : 18
+ 53-bit comparator greater                             : 2
+ 8-bit comparator lessequal                            : 13
+# Multiplexers                                         : 524
+ 1-bit 2-to-1 multiplexer                              : 422
+ 16-bit 2-to-1 multiplexer                             : 19
  17-bit 2-to-1 multiplexer                             : 17
- 18-bit 2-to-1 multiplexer                             : 20
- 35-bit 2-to-1 multiplexer                             : 17
- 4-bit 2-to-1 multiplexer                              : 10
+ 18-bit 2-to-1 multiplexer                             : 29
+ 35-bit 2-to-1 multiplexer                             : 20
+ 4-bit 2-to-1 multiplexer                              : 13
  5-bit 2-to-1 multiplexer                              : 2
+ 53-bit 2-to-1 multiplexer                             : 2
 
 =========================================================================
 
 =========================================================================
 *                         Low Level Synthesis                           *
 =========================================================================
-WARNING:Xst:1710 - FF/Latch <pole_pairs_0> (without init value) has a constant value of 0 in block <Torque>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <pole_pairs_1> (without init value) has a constant value of 0 in block <Torque>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1710 - FF/Latch <flux_sample_Q17_0> (without init value) has a constant value of 0 in block <BackEMF>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <flux_sample_Q17_1> (without init value) has a constant value of 0 in block <BackEMF>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <speed_sample_Q4_0> (without init value) has a constant value of 0 in block <BackEMF>. This FF/Latch will be trimmed during the optimization process.
@@ -2999,22 +3115,24 @@ WARNING:Xst:1710 - FF/Latch <voltage_pair_14> (without init value) has a constan
 WARNING:Xst:1710 - FF/Latch <voltage_pair_15> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1710 - FF/Latch <voltage_pair_16> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1710 - FF/Latch <voltage_pair_17> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+INFO:Xst:2261 - The FF/Latch <pole_pairs_15> in Unit <Torque> is equivalent to the following 2 FFs/Latches, which will be removed : <pole_pairs_16> <pole_pairs_17> 
 INFO:Xst:2261 - The FF/Latch <pm_flux_q15_15> in Unit <Torque> is equivalent to the following 2 FFs/Latches, which will be removed : <pm_flux_q15_16> <pm_flux_q15_17> 
 INFO:Xst:2261 - The FF/Latch <TMP_eB_S35_Q17_27> in Unit <BackEMF> is equivalent to the following 7 FFs/Latches, which will be removed : <TMP_eB_S35_Q17_28> <TMP_eB_S35_Q17_29> <TMP_eB_S35_Q17_30> <TMP_eB_S35_Q17_31> <TMP_eB_S35_Q17_32> <TMP_eB_S35_Q17_33> <TMP_eB_S35_Q17_34> 
-INFO:Xst:2261 - The FF/Latch <TMP_eC_S35_Q17_27> in Unit <BackEMF> is equivalent to the following 7 FFs/Latches, which will be removed : <TMP_eC_S35_Q17_28> <TMP_eC_S35_Q17_29> <TMP_eC_S35_Q17_30> <TMP_eC_S35_Q17_31> <TMP_eC_S35_Q17_32> <TMP_eC_S35_Q17_33> <TMP_eC_S35_Q17_34> 
 INFO:Xst:2261 - The FF/Latch <eE_S35_Q17_27> in Unit <BackEMF> is equivalent to the following 7 FFs/Latches, which will be removed : <eE_S35_Q17_28> <eE_S35_Q17_29> <eE_S35_Q17_30> <eE_S35_Q17_31> <eE_S35_Q17_32> <eE_S35_Q17_33> <eE_S35_Q17_34> 
 INFO:Xst:2261 - The FF/Latch <TMP_eD_S35_Q17_27> in Unit <BackEMF> is equivalent to the following 7 FFs/Latches, which will be removed : <TMP_eD_S35_Q17_28> <TMP_eD_S35_Q17_29> <TMP_eD_S35_Q17_30> <TMP_eD_S35_Q17_31> <TMP_eD_S35_Q17_32> <TMP_eD_S35_Q17_33> <TMP_eD_S35_Q17_34> 
 INFO:Xst:2261 - The FF/Latch <TMP_eA_S35_Q17_27> in Unit <BackEMF> is equivalent to the following 7 FFs/Latches, which will be removed : <TMP_eA_S35_Q17_28> <TMP_eA_S35_Q17_29> <TMP_eA_S35_Q17_30> <TMP_eA_S35_Q17_31> <TMP_eA_S35_Q17_32> <TMP_eA_S35_Q17_33> <TMP_eA_S35_Q17_34> 
-INFO:Xst:2261 - The FF/Latch <eB_S35_Q17_27> in Unit <BackEMF> is equivalent to the following 7 FFs/Latches, which will be removed : <eB_S35_Q17_28> <eB_S35_Q17_29> <eB_S35_Q17_30> <eB_S35_Q17_31> <eB_S35_Q17_32> <eB_S35_Q17_33> <eB_S35_Q17_34> 
+INFO:Xst:2261 - The FF/Latch <TMP_eC_S35_Q17_27> in Unit <BackEMF> is equivalent to the following 7 FFs/Latches, which will be removed : <TMP_eC_S35_Q17_28> <TMP_eC_S35_Q17_29> <TMP_eC_S35_Q17_30> <TMP_eC_S35_Q17_31> <TMP_eC_S35_Q17_32> <TMP_eC_S35_Q17_33> <TMP_eC_S35_Q17_34> 
+INFO:Xst:2261 - The FF/Latch <eC_S35_Q17_27> in Unit <BackEMF> is equivalent to the following 7 FFs/Latches, which will be removed : <eC_S35_Q17_28> <eC_S35_Q17_29> <eC_S35_Q17_30> <eC_S35_Q17_31> <eC_S35_Q17_32> <eC_S35_Q17_33> <eC_S35_Q17_34> 
 INFO:Xst:2261 - The FF/Latch <eD_S35_Q17_27> in Unit <BackEMF> is equivalent to the following 7 FFs/Latches, which will be removed : <eD_S35_Q17_28> <eD_S35_Q17_29> <eD_S35_Q17_30> <eD_S35_Q17_31> <eD_S35_Q17_32> <eD_S35_Q17_33> <eD_S35_Q17_34> 
 INFO:Xst:2261 - The FF/Latch <eA_S35_Q17_27> in Unit <BackEMF> is equivalent to the following 7 FFs/Latches, which will be removed : <eA_S35_Q17_28> <eA_S35_Q17_29> <eA_S35_Q17_30> <eA_S35_Q17_31> <eA_S35_Q17_32> <eA_S35_Q17_33> <eA_S35_Q17_34> 
-INFO:Xst:2261 - The FF/Latch <eC_S35_Q17_27> in Unit <BackEMF> is equivalent to the following 7 FFs/Latches, which will be removed : <eC_S35_Q17_28> <eC_S35_Q17_29> <eC_S35_Q17_30> <eC_S35_Q17_31> <eC_S35_Q17_32> <eC_S35_Q17_33> <eC_S35_Q17_34> 
+INFO:Xst:2261 - The FF/Latch <eB_S35_Q17_27> in Unit <BackEMF> is equivalent to the following 7 FFs/Latches, which will be removed : <eB_S35_Q17_28> <eB_S35_Q17_29> <eB_S35_Q17_30> <eB_S35_Q17_31> <eB_S35_Q17_32> <eB_S35_Q17_33> <eB_S35_Q17_34> 
+INFO:Xst:2261 - The FF/Latch <OMGm_S35_Q17_25> in Unit <Kinetic> is equivalent to the following 9 FFs/Latches, which will be removed : <OMGm_S35_Q17_26> <OMGm_S35_Q17_27> <OMGm_S35_Q17_28> <OMGm_S35_Q17_29> <OMGm_S35_Q17_30> <OMGm_S35_Q17_31> <OMGm_S35_Q17_32> <OMGm_S35_Q17_33> <OMGm_S35_Q17_34> 
+INFO:Xst:2261 - The FF/Latch <resistance_drop_323> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_333> <resistance_drop_343> 
 INFO:Xst:2261 - The FF/Latch <resistance_drop_324> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_334> <resistance_drop_344> 
+INFO:Xst:2261 - The FF/Latch <resistance_drop_322> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_332> <resistance_drop_342> 
+INFO:Xst:2261 - The FF/Latch <resistance_drop_321> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_331> <resistance_drop_341> 
 INFO:Xst:2261 - The FF/Latch <resistance_drop_32> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_33> <resistance_drop_34> 
 INFO:Xst:2261 - The FF/Latch <u_inductor_de/phaseDE/resistance_drop<2>_34> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <u_inductor_de/phaseDE/resistance_drop<2>_32> <u_inductor_de/phaseDE/resistance_drop<2>_33> 
-INFO:Xst:2261 - The FF/Latch <resistance_drop_322> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_332> <resistance_drop_342> 
-INFO:Xst:2261 - The FF/Latch <resistance_drop_323> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_333> <resistance_drop_343> 
-INFO:Xst:2261 - The FF/Latch <resistance_drop_321> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_331> <resistance_drop_341> 
 INFO:Xst:2261 - The FF/Latch <drop_pair_32> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <drop_pair_33> <drop_pair_34> 
 INFO:Xst:2261 - The FF/Latch <u_phase_e/pwm_valid_0> in Unit <PWM_Deadzn> is equivalent to the following 4 FFs/Latches, which will be removed : <u_phase_d/pwm_valid_0> <u_phase_c/pwm_valid_0> <u_phase_b/pwm_valid_0> <u_phase_a/pwm_valid_0> 
 INFO:Xst:2261 - The FF/Latch <u_phase_e/pwm_valid_1> in Unit <PWM_Deadzn> is equivalent to the following 4 FFs/Latches, which will be removed : <u_phase_d/pwm_valid_1> <u_phase_c/pwm_valid_1> <u_phase_b/pwm_valid_1> <u_phase_a/pwm_valid_1> 
@@ -3060,33 +3178,34 @@ WARNING:Xst:1710 - FF/Latch <theta_snap_0> (without init value) has a constant v
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <theta_snap_1> (without init value) has a constant value of 0 in block <CORDIC_TDM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <theta3_snap_0> (without init value) has a constant value of 0 in block <CORDIC_TDM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <theta3_snap_1> (without init value) has a constant value of 0 in block <CORDIC_TDM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <Task_No_3> has a constant value of 0 in block <Kinetic>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <u_inverter/UAO_S35_Q17_0> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <u_inverter/UAO_S35_Q17_1> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1293 - FF/Latch <u_inverter/UCO_S35_Q17_0> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1293 - FF/Latch <u_inverter/UCO_S35_Q17_1> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1293 - FF/Latch <u_inverter/UBO_S35_Q17_0> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1293 - FF/Latch <u_inverter/UBO_S35_Q17_1> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1293 - FF/Latch <u_inverter/UAO_S35_Q17_0> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1293 - FF/Latch <u_inverter/UAO_S35_Q17_1> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1293 - FF/Latch <u_inverter_de/INVERTER_DE/UAO_S35_Q17_0> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1293 - FF/Latch <u_inverter_de/INVERTER_DE/UAO_S35_Q17_1> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1293 - FF/Latch <u_inverter_de/INVERTER_DE/UBO_S35_Q17_0> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1293 - FF/Latch <u_inverter_de/INVERTER_DE/UBO_S35_Q17_1> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter_de/INVERTER_DE/x_1_1> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter_de/INVERTER_DE/x_1_0> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <u_inverter_de/INVERTER_DE/UAO_S35_Q17_0> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <u_inverter_de/INVERTER_DE/UAO_S35_Q17_1> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter_de/INVERTER_DE/x_2_1> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter_de/INVERTER_DE/x_2_0> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_1_1> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_1_0> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter_de/INVERTER_DE/x_1_1> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter_de/INVERTER_DE/x_1_0> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_2_1> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_2_0> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_3_1> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_3_0> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_1_1> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_1_0> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 INFO:Xst:1901 - Instance u_clock/CLOCK/pll_base_inst in unit u_clock/CLOCK/pll_base_inst of type PLL_BASE has been replaced by PLL_ADV
-INFO:Xst:2261 - The FF/Latch <u_inverter_de/INVERTER_DE/UBO_S35_Q17_29> in Unit <Top_5PMSM> is equivalent to the following 5 FFs/Latches, which will be removed : <u_inverter_de/INVERTER_DE/UBO_S35_Q17_30> <u_inverter_de/INVERTER_DE/UBO_S35_Q17_31> <u_inverter_de/INVERTER_DE/UBO_S35_Q17_32> <u_inverter_de/INVERTER_DE/UBO_S35_Q17_33> <u_inverter_de/INVERTER_DE/UBO_S35_Q17_34> 
-INFO:Xst:2261 - The FF/Latch <u_inverter/UBO_S35_Q17_29> in Unit <Top_5PMSM> is equivalent to the following 5 FFs/Latches, which will be removed : <u_inverter/UBO_S35_Q17_30> <u_inverter/UBO_S35_Q17_31> <u_inverter/UBO_S35_Q17_32> <u_inverter/UBO_S35_Q17_33> <u_inverter/UBO_S35_Q17_34> 
-INFO:Xst:2261 - The FF/Latch <u_inverter/UCO_S35_Q17_29> in Unit <Top_5PMSM> is equivalent to the following 5 FFs/Latches, which will be removed : <u_inverter/UCO_S35_Q17_30> <u_inverter/UCO_S35_Q17_31> <u_inverter/UCO_S35_Q17_32> <u_inverter/UCO_S35_Q17_33> <u_inverter/UCO_S35_Q17_34> 
-INFO:Xst:2261 - The FF/Latch <emf_new<2>_1> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <emf_new<2>_0> 
-INFO:Xst:2261 - The FF/Latch <u_inverter/UAO_S35_Q17_29> in Unit <Top_5PMSM> is equivalent to the following 5 FFs/Latches, which will be removed : <u_inverter/UAO_S35_Q17_30> <u_inverter/UAO_S35_Q17_31> <u_inverter/UAO_S35_Q17_32> <u_inverter/UAO_S35_Q17_33> <u_inverter/UAO_S35_Q17_34> 
 INFO:Xst:2261 - The FF/Latch <u_inverter_de/INVERTER_DE/UAO_S35_Q17_29> in Unit <Top_5PMSM> is equivalent to the following 5 FFs/Latches, which will be removed : <u_inverter_de/INVERTER_DE/UAO_S35_Q17_30> <u_inverter_de/INVERTER_DE/UAO_S35_Q17_31> <u_inverter_de/INVERTER_DE/UAO_S35_Q17_32> <u_inverter_de/INVERTER_DE/UAO_S35_Q17_33> <u_inverter_de/INVERTER_DE/UAO_S35_Q17_34> 
+INFO:Xst:2261 - The FF/Latch <u_inverter_de/INVERTER_DE/UBO_S35_Q17_29> in Unit <Top_5PMSM> is equivalent to the following 5 FFs/Latches, which will be removed : <u_inverter_de/INVERTER_DE/UBO_S35_Q17_30> <u_inverter_de/INVERTER_DE/UBO_S35_Q17_31> <u_inverter_de/INVERTER_DE/UBO_S35_Q17_32> <u_inverter_de/INVERTER_DE/UBO_S35_Q17_33> <u_inverter_de/INVERTER_DE/UBO_S35_Q17_34> 
+INFO:Xst:2261 - The FF/Latch <emf_new<2>_1> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <emf_new<2>_0> 
+INFO:Xst:2261 - The FF/Latch <u_inverter/UBO_S35_Q17_29> in Unit <Top_5PMSM> is equivalent to the following 5 FFs/Latches, which will be removed : <u_inverter/UBO_S35_Q17_30> <u_inverter/UBO_S35_Q17_31> <u_inverter/UBO_S35_Q17_32> <u_inverter/UBO_S35_Q17_33> <u_inverter/UBO_S35_Q17_34> 
+INFO:Xst:2261 - The FF/Latch <u_inverter/UAO_S35_Q17_29> in Unit <Top_5PMSM> is equivalent to the following 5 FFs/Latches, which will be removed : <u_inverter/UAO_S35_Q17_30> <u_inverter/UAO_S35_Q17_31> <u_inverter/UAO_S35_Q17_32> <u_inverter/UAO_S35_Q17_33> <u_inverter/UAO_S35_Q17_34> 
+INFO:Xst:2261 - The FF/Latch <u_inverter/UCO_S35_Q17_29> in Unit <Top_5PMSM> is equivalent to the following 5 FFs/Latches, which will be removed : <u_inverter/UCO_S35_Q17_30> <u_inverter/UCO_S35_Q17_31> <u_inverter/UCO_S35_Q17_32> <u_inverter/UCO_S35_Q17_33> <u_inverter/UCO_S35_Q17_34> 
 INFO:Xst:2261 - The FF/Latch <u_inverter/x_2_29> in Unit <Top_5PMSM> is equivalent to the following 5 FFs/Latches, which will be removed : <u_inverter/x_2_30> <u_inverter/x_2_31> <u_inverter/x_2_32> <u_inverter/x_2_33> <u_inverter/x_2_34> 
 INFO:Xst:2261 - The FF/Latch <u_inverter/x_3_29> in Unit <Top_5PMSM> is equivalent to the following 5 FFs/Latches, which will be removed : <u_inverter/x_3_30> <u_inverter/x_3_31> <u_inverter/x_3_32> <u_inverter/x_3_33> <u_inverter/x_3_34> 
 INFO:Xst:2261 - The FF/Latch <u_inverter_de/INVERTER_DE/x_2_29> in Unit <Top_5PMSM> is equivalent to the following 5 FFs/Latches, which will be removed : <u_inverter_de/INVERTER_DE/x_2_30> <u_inverter_de/INVERTER_DE/x_2_31> <u_inverter_de/INVERTER_DE/x_2_32> <u_inverter_de/INVERTER_DE/x_2_33> <u_inverter_de/INVERTER_DE/x_2_34> 
@@ -3104,6 +3223,7 @@ INFO:Xst:2261 - The FF/Latch <low_delay_3_68> in Unit <add5ov5> is equivalent to
 INFO:Xst:2261 - The FF/Latch <mul_coeff_1> in Unit <Clarke> is equivalent to the following 3 FFs/Latches, which will be removed : <mul_coeff_2> <mul_coeff_7> <mul_coeff_15> 
 INFO:Xst:2261 - The FF/Latch <mul_coeff_3> in Unit <Clarke> is equivalent to the following FF/Latch, which will be removed : <mul_coeff_10> 
 INFO:Xst:2261 - The FF/Latch <mul_coeff_4> in Unit <Clarke> is equivalent to the following 2 FFs/Latches, which will be removed : <mul_coeff_16> <mul_coeff_17> 
+INFO:Xst:2261 - The FF/Latch <mul_a_15> in Unit <Kinetic> is equivalent to the following 2 FFs/Latches, which will be removed : <mul_a_16> <mul_a_17> 
 INFO:Xst:2261 - The FF/Latch <low_delay_3_49> in Unit <add5ov5> is equivalent to the following 2 FFs/Latches, which will be removed : <low_delay_3_53> <low_delay_3_57> 
 INFO:Xst:2261 - The FF/Latch <low_delay_3_46> in Unit <add5ov5> is equivalent to the following 3 FFs/Latches, which will be removed : <low_delay_3_50> <low_delay_3_54> <low_delay_3_58> 
 INFO:Xst:2261 - The FF/Latch <low_delay_3_47> in Unit <add5ov5> is equivalent to the following 3 FFs/Latches, which will be removed : <low_delay_3_51> <low_delay_3_55> <low_delay_3_59> 
@@ -3132,6 +3252,8 @@ Optimizing unit <Park> ...
 Optimizing unit <Torque> ...
 
 Optimizing unit <BackEMF> ...
+
+Optimizing unit <Kinetic> ...
 WARNING:Xst:2677 - Node <u_cordic_tdm/sin_Dx3_q17_17> of sequential type is unconnected in block <Top_5PMSM>.
 WARNING:Xst:2677 - Node <u_cordic_tdm/sin_Dx3_q17_16> of sequential type is unconnected in block <Top_5PMSM>.
 WARNING:Xst:2677 - Node <u_cordic_tdm/sin_Dx3_q17_15> of sequential type is unconnected in block <Top_5PMSM>.
@@ -3330,120 +3452,146 @@ WARNING:Xst:2677 - Node <u_cordic_tdm/cos_2theta_q17_3> of sequential type is un
 WARNING:Xst:2677 - Node <u_cordic_tdm/cos_2theta_q17_2> of sequential type is unconnected in block <Top_5PMSM>.
 WARNING:Xst:2677 - Node <u_cordic_tdm/cos_2theta_q17_1> of sequential type is unconnected in block <Top_5PMSM>.
 WARNING:Xst:2677 - Node <u_cordic_tdm/cos_2theta_q17_0> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_34> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_33> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_32> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_31> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_30> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_29> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_28> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_27> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_26> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_25> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_24> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_23> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_22> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_21> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_20> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_19> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_18> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_17> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_16> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_15> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_14> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_13> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_12> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_11> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_10> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_9> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_8> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_7> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_6> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_5> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_4> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_3> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_2> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_1> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/Torque_Out_S35_Q17_0> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_42> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_41> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_40> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_39> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_38> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_37> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_36> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_35> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_34> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_33> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_32> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_31> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_30> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_29> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_28> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_27> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_26> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_25> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_24> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_23> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_22> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_21> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_20> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_19> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_18> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_17> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_16> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_15> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_14> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_13> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_12> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_11> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_10> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_9> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_8> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_7> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_6> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_5> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_4> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_3> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_2> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_1> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/torque_base_q24_0> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_35> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_34> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_33> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_32> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_31> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_30> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_29> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_28> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_27> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_26> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_25> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_24> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_23> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_22> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_21> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_20> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_19> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_18> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_17> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_16> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_15> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_14> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_13> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_12> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_11> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_10> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_9> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_8> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_7> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_6> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_5> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_4> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_3> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_2> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_1> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <u_torque/low_product_0> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_34> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_33> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_32> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_31> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_30> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_29> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_28> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_27> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_26> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_25> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_24> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_23> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_22> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_21> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_20> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_19> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_18> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_17> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_52> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_51> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_50> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_49> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_48> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_47> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_46> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_45> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_44> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_43> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_42> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_41> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_40> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_39> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_38> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_37> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_36> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_35> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_34> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_33> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_32> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_31> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_30> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_29> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_28> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_27> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_26> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_25> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_24> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_23> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_22> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_21> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_20> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_19> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_18> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_17> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_16> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_15> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_14> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_13> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_12> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_11> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_10> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_9> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_8> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_7> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_6> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_5> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_4> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_3> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_2> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_1> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Tmp_ePos_S53_Q44_0> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_52> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_51> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_50> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_49> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_48> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_47> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_46> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_45> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_44> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_43> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_42> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_41> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_40> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_39> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_38> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_37> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_36> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_35> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_34> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_33> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_32> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_31> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_30> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_29> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_28> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_27> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_26> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_25> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_24> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_23> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_22> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_21> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_20> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_19> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_18> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_17> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_16> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_15> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_14> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_13> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_12> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_11> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_10> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_9> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_8> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_7> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_6> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_5> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_4> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_3> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_2> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_1> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:2677 - Node <Kinetic_module/Temp3_S53_Q44_0> of sequential type is unconnected in block <Top_5PMSM>.
+WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_15> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_14> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_13> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_12> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_11> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_10> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_9> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_8> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_7> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_6> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_5> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_4> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_3> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_2> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_1> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_0> has a constant value of 1 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 INFO:Xst:2261 - The FF/Latch <u_inverter/x_3_28> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <u_inverter/x_3_29> 
 INFO:Xst:2261 - The FF/Latch <u_inverter/UCO_S35_Q17_28> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <u_inverter/UCO_S35_Q17_29> 
 INFO:Xst:2261 - The FF/Latch <u_inverter/Time_cnt_0> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <u_inverter_de/INVERTER_DE/Time_cnt_0> 
@@ -3529,12 +3677,13 @@ INFO:Xst:2261 - The FF/Latch <u_inductor/mul_a1_12> in Unit <Top_5PMSM> is equiv
 INFO:Xst:2261 - The FF/Latch <u_inductor/mul_a1_13> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <u_inductor_de/phaseDE/mul_a1_13> 
 INFO:Xst:2261 - The FF/Latch <u_inductor/mul_a1_14> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <u_inductor_de/phaseDE/mul_a1_14> 
 INFO:Xst:2261 - The FF/Latch <u_inductor/mul_a1_15> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <u_inductor_de/phaseDE/mul_a1_15> 
+INFO:Xst:3203 - The FF/Latch <Kinetic_module/Task_No_2> in Unit <Top_5PMSM> is the opposite to the following FF/Latch, which will be removed : <Kinetic_module/clk_1MHz> 
 
 Mapping all equations...
 Building and optimizing final netlist ...
 INFO:Xst:2261 - The FF/Latch <div5/tail_d_37> in Unit <Top_5PMSM> is equivalent to the following 7 FFs/Latches, which will be removed : <div5/tail_d_35> <div5/tail_d_34> <div5/tail_d_33> <div5/tail_d_32> <div5/tail_d_31> <div5/tail_d_30> <div5/tail_d_29> 
 INFO:Xst:2261 - The FF/Latch <div5/mul_b_34> in Unit <Top_5PMSM> is equivalent to the following 5 FFs/Latches, which will be removed : <div5/mul_b_33> <div5/mul_b_32> <div5/mul_b_31> <div5/mul_b_30> <div5/mul_b_29> 
-Found area constraint ratio of 100 (+ 5) on block Top_5PMSM, actual ratio is 54.
+Found area constraint ratio of 100 (+ 5) on block Top_5PMSM, actual ratio is 58.
 
 Final Macro Processing ...
 
@@ -3554,8 +3703,8 @@ Unit <Top_5PMSM> processed.
 Final Register Report
 
 Macro Statistics
-# Registers                                            : 4856
- Flip-Flops                                            : 4856
+# Registers                                            : 5284
+ Flip-Flops                                            : 5284
 # Shift Registers                                      : 9
  10-bit shift register                                 : 1
  4-bit shift register                                  : 6
@@ -3582,38 +3731,38 @@ Top Level Output File Name         : Top_5PMSM.ngc
 
 Primitive and Black Box Usage:
 ------------------------------
-# BELS                             : 13049
-#      GND                         : 10
-#      INV                         : 583
+# BELS                             : 13693
+#      GND                         : 11
+#      INV                         : 584
 #      LUT1                        : 120
-#      LUT2                        : 2401
-#      LUT3                        : 954
-#      LUT4                        : 476
-#      LUT5                        : 431
-#      LUT6                        : 755
-#      MUXCY                       : 3631
+#      LUT2                        : 2558
+#      LUT3                        : 1015
+#      LUT4                        : 486
+#      LUT5                        : 458
+#      LUT6                        : 826
+#      MUXCY                       : 3789
 #      MUXF7                       : 2
-#      VCC                         : 9
-#      XORCY                       : 3677
-# FlipFlops/Latches                : 6423
-#      FD                          : 55
-#      FDC                         : 641
-#      FDCE                        : 1314
+#      VCC                         : 10
+#      XORCY                       : 3834
+# FlipFlops/Latches                : 6868
+#      FD                          : 72
+#      FDC                         : 755
+#      FDCE                        : 1443
 #      FDE                         : 331
 #      FDP                         : 11
-#      FDR                         : 1547
-#      FDRE                        : 2522
-#      FDS                         : 2
+#      FDR                         : 1557
+#      FDRE                        : 2696
+#      FDS                         : 3
 # Shift Registers                  : 11
 #      SRLC16E                     : 11
-# Clock Buffers                    : 5
-#      BUFG                        : 5
+# Clock Buffers                    : 6
+#      BUFG                        : 6
 # IO Buffers                       : 38
 #      IBUF                        : 21
 #      IBUFG                       : 1
 #      IOBUF                       : 16
-# DSPs                             : 10
-#      DSP48A1                     : 10
+# DSPs                             : 12
+#      DSP48A1                     : 12
 # Others                           : 1
 #      PLL_ADV                     : 1
 
@@ -3624,26 +3773,26 @@ Selected Device : 6slx25ftg256-2
 
 
 Slice Logic Utilization: 
- Number of Slice Registers:            6423  out of  30064    21%  
- Number of Slice LUTs:                 5731  out of  15032    38%  
-    Number used as Logic:              5720  out of  15032    38%  
+ Number of Slice Registers:            6868  out of  30064    22%  
+ Number of Slice LUTs:                 6058  out of  15032    40%  
+    Number used as Logic:              6047  out of  15032    40%  
     Number used as Memory:               11  out of   3664     0%  
        Number used as SRL:               11
 
 Slice Logic Distribution: 
- Number of LUT Flip Flop pairs used:   9552
-   Number with an unused Flip Flop:    3129  out of   9552    32%  
-   Number with an unused LUT:          3821  out of   9552    40%  
-   Number of fully used LUT-FF pairs:  2602  out of   9552    27%  
-   Number of unique control sets:        85
+ Number of LUT Flip Flop pairs used:  10146
+   Number with an unused Flip Flop:    3278  out of  10146    32%  
+   Number with an unused LUT:          4088  out of  10146    40%  
+   Number of fully used LUT-FF pairs:  2780  out of  10146    27%  
+   Number of unique control sets:        94
 
 IO Utilization: 
  Number of IOs:                          38
  Number of bonded IOBs:                  38  out of    186    20%  
 
 Specific Feature Utilization:
- Number of BUFG/BUFGCTRLs:                5  out of     16    31%  
- Number of DSP48A1s:                     10  out of     38    26%  
+ Number of BUFG/BUFGCTRLs:                6  out of     16    37%  
+ Number of DSP48A1s:                     12  out of     38    31%  
  Number of PLL_ADVs:                      1  out of      2    50%  
 
 ---------------------------
@@ -3667,8 +3816,9 @@ Clock Information:
 -----------------------------------+------------------------+-------+
 Clock Signal                       | Clock buffer(FF name)  | Load  |
 -----------------------------------+------------------------+-------+
-u_clock/CLOCK/pll_base_inst/CLKOUT2| BUFG                   | 6174  |
+u_clock/CLOCK/pll_base_inst/CLKOUT2| BUFG                   | 6507  |
 u_inverter/clk_10MHz               | BUFG                   | 270   |
+Kinetic_module/Task_No_2           | BUFG                   | 114   |
 -----------------------------------+------------------------+-------+
 
 Asynchronous Control Signals Information:
@@ -3679,7 +3829,7 @@ Timing Summary:
 ---------------
 Speed Grade: -2
 
-   Minimum period: 8.268ns (Maximum Frequency: 120.953MHz)
+   Minimum period: 8.143ns (Maximum Frequency: 122.806MHz)
    Minimum input arrival time before clock: 8.584ns
    Maximum output required time after clock: 10.185ns
    Maximum combinational path delay: 15.135ns
@@ -3690,10 +3840,10 @@ All values displayed in nanoseconds (ns)
 
 =========================================================================
 Timing constraint: Default period analysis for Clock 'u_clock/CLOCK/pll_base_inst/CLKOUT2'
-  Clock period: 8.268ns (frequency: 120.953MHz)
-  Total number of paths / destination ports: 183430 / 11939
+  Clock period: 8.143ns (frequency: 122.806MHz)
+  Total number of paths / destination ports: 193083 / 12743
 -------------------------------------------------------------------------
-Delay:               8.268ns (Levels of Logic = 3)
+Delay:               8.143ns (Levels of Logic = 3)
   Source:            u_inductor/Time_cnt_3 (FF)
   Destination:       u_inductor/mul_b1_0 (FF)
   Source Clock:      u_clock/CLOCK/pll_base_inst/CLKOUT2 rising
@@ -3703,14 +3853,14 @@ Delay:               8.268ns (Levels of Logic = 3)
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
-     FDR:C->Q             91   0.525   2.247  u_inductor/Time_cnt_3 (u_inductor/Time_cnt_3)
-     LUT5:I3->O           87   0.250   2.563  u_inductor/Time_cnt[4]_PWR_11_o_equal_13_o<4>1 (u_inductor/Time_cnt[4]_PWR_11_o_equal_13_o)
-     LUT6:I0->O           86   0.254   2.100  u_inductor/out1 (u_inductor/n0012)
+     FDR:C->Q             93   0.525   2.263  u_inductor/Time_cnt_3 (u_inductor/Time_cnt_3)
+     LUT5:I3->O          223   0.250   2.423  u_inductor/Time_cnt[4]_GND_64_o_equal_10_o<4>1 (u_inductor/Time_cnt[4]_GND_64_o_equal_10_o)
+     LUT6:I5->O           86   0.254   2.100  u_inductor/out1 (u_inductor/n0012)
      LUT6:I5->O            1   0.254   0.000  u_inductor/Time_cnt[4]_x_1[34]_select_18_OUT<0>3 (u_inductor/Time_cnt[4]_x_1[34]_select_18_OUT<0>)
      FDR:D                     0.074          u_inductor/mul_b1_0
     ----------------------------------------
-    Total                      8.268ns (1.357ns logic, 6.911ns route)
-                                       (16.4% logic, 83.6% route)
+    Total                      8.143ns (1.357ns logic, 6.786ns route)
+                                       (16.7% logic, 83.3% route)
 
 =========================================================================
 Timing constraint: Default period analysis for Clock 'u_inverter/clk_10MHz'
@@ -3718,24 +3868,99 @@ Timing constraint: Default period analysis for Clock 'u_inverter/clk_10MHz'
   Total number of paths / destination ports: 135 / 135
 -------------------------------------------------------------------------
 Delay:               1.280ns (Levels of Logic = 0)
-  Source:            u_inverter/UCO_S35_Q17_2 (FF)
-  Destination:       u_inverter/x_3_2 (FF)
+  Source:            u_inverter/UAO_S35_Q17_2 (FF)
+  Destination:       u_inverter/x_1_2 (FF)
   Source Clock:      u_inverter/clk_10MHz rising
   Destination Clock: u_inverter/clk_10MHz rising
 
-  Data Path: u_inverter/UCO_S35_Q17_2 to u_inverter/x_3_2
+  Data Path: u_inverter/UAO_S35_Q17_2 to u_inverter/x_1_2
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
-     FDRE:C->Q             1   0.525   0.681  u_inverter/UCO_S35_Q17_2 (u_inverter/UCO_S35_Q17_2)
-     FDR:D                     0.074          u_inverter/x_3_2
+     FDRE:C->Q             1   0.525   0.681  u_inverter/UAO_S35_Q17_2 (u_inverter/UAO_S35_Q17_2)
+     FDR:D                     0.074          u_inverter/x_1_2
     ----------------------------------------
     Total                      1.280ns (0.599ns logic, 0.681ns route)
                                        (46.8% logic, 53.2% route)
 
 =========================================================================
+Timing constraint: Default period analysis for Clock 'Kinetic_module/Task_No_2'
+  Clock period: 3.246ns (frequency: 308.095MHz)
+  Total number of paths / destination ports: 2835 / 79
+-------------------------------------------------------------------------
+Delay:               3.246ns (Levels of Logic = 54)
+  Source:            Kinetic_module/Tmp_OMGm_S53_Q44_0 (FF)
+  Destination:       Kinetic_module/Tmp_OMGm_S53_Q44_52 (FF)
+  Source Clock:      Kinetic_module/Task_No_2 falling
+  Destination Clock: Kinetic_module/Task_No_2 falling
+
+  Data Path: Kinetic_module/Tmp_OMGm_S53_Q44_0 to Kinetic_module/Tmp_OMGm_S53_Q44_52
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              1   0.525   0.790  Kinetic_module/Tmp_OMGm_S53_Q44_0 (Kinetic_module/Tmp_OMGm_S53_Q44_0)
+     LUT2:I0->O            1   0.250   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_lut<0> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_lut<0>)
+     MUXCY:S->O            1   0.215   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<0> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<0>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<1> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<1>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<2> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<2>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<3> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<3>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<4> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<4>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<5> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<5>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<6> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<6>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<7> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<7>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<8> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<8>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<9> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<9>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<10> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<10>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<11> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<11>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<12> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<12>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<13> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<13>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<14> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<14>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<15> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<15>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<16> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<16>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<17> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<17>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<18> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<18>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<19> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<19>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<20> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<20>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<21> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<21>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<22> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<22>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<23> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<23>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<24> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<24>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<25> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<25>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<26> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<26>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<27> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<27>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<28> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<28>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<29> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<29>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<30> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<30>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<31> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<31>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<32> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<32>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<33> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<33>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<34> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<34>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<35> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<35>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<36> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<36>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<37> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<37>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<38> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<38>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<39> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<39>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<40> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<40>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<41> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<41>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<42> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<42>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<43> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<43>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<44> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<44>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<45> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<45>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<46> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<46>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<47> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<47>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<48> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<48>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<49> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<49>)
+     MUXCY:CI->O           1   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<50> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<50>)
+     MUXCY:CI->O           0   0.023   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<51> (Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_cy<51>)
+     XORCY:CI->O           1   0.206   0.000  Kinetic_module/Maccum_Tmp_OMGm_S53_Q44_xor<52> (Kinetic_module/Result<52>)
+     FDC:D                     0.074          Kinetic_module/Tmp_OMGm_S53_Q44_52
+    ----------------------------------------
+    Total                      3.246ns (2.456ns logic, 0.790ns route)
+                                       (75.7% logic, 24.3% route)
+
+=========================================================================
 Timing constraint: Default OFFSET IN BEFORE for Clock 'u_clock/CLOCK/pll_base_inst/CLKOUT2'
-  Total number of paths / destination ports: 9293 / 4809
+  Total number of paths / destination ports: 9607 / 5123
 -------------------------------------------------------------------------
 Offset:              8.584ns (Levels of Logic = 5)
   Source:            ADDRbus<9> (PAD)
@@ -3760,21 +3985,41 @@ Offset:              8.584ns (Levels of Logic = 5)
 Timing constraint: Default OFFSET IN BEFORE for Clock 'u_inverter/clk_10MHz'
   Total number of paths / destination ports: 135 / 135
 -------------------------------------------------------------------------
-Offset:              6.250ns (Levels of Logic = 2)
+Offset:              6.414ns (Levels of Logic = 2)
   Source:            rst_n (PAD)
-  Destination:       u_inverter/x_3_2 (FF)
+  Destination:       u_inverter/x_1_2 (FF)
   Destination Clock: u_inverter/clk_10MHz rising
 
-  Data Path: rst_n to u_inverter/x_3_2
+  Data Path: rst_n to u_inverter/x_1_2
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
-     IBUF:I->O             1   1.328   0.681  rst_n_IBUF (rst_n_IBUF)
-     INV:I->O           4297   0.255   3.527  rst_n_inv991_INV_0 (div5/rst_n_inv)
-     FDR:R                     0.459          u_inverter_de/INVERTER_DE/x_1_2
+     IBUF:I->O             2   1.328   0.725  rst_n_IBUF (rst_n_IBUF)
+     INV:I->O           4723   0.255   3.647  rst_n_inv991_INV_0 (Kinetic_module/rst_n_inv)
+     FDR:R                     0.459          u_inverter_de/INVERTER_DE/x_2_2
     ----------------------------------------
-    Total                      6.250ns (2.042ns logic, 4.208ns route)
-                                       (32.7% logic, 67.3% route)
+    Total                      6.414ns (2.042ns logic, 4.372ns route)
+                                       (31.8% logic, 68.2% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'Kinetic_module/Task_No_2'
+  Total number of paths / destination ports: 114 / 114
+-------------------------------------------------------------------------
+Offset:              6.414ns (Levels of Logic = 2)
+  Source:            rst_n (PAD)
+  Destination:       Kinetic_module/OMGm_S35_Q17_25 (FF)
+  Destination Clock: Kinetic_module/Task_No_2 falling
+
+  Data Path: rst_n to Kinetic_module/OMGm_S35_Q17_25
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O             2   1.328   0.725  rst_n_IBUF (rst_n_IBUF)
+     INV:I->O           4723   0.255   3.647  rst_n_inv991_INV_0 (Kinetic_module/rst_n_inv)
+     FDC:CLR                   0.459          Kinetic_module/OMGm_S35_Q17_0
+    ----------------------------------------
+    Total                      6.414ns (2.042ns logic, 4.372ns route)
+                                       (31.8% logic, 68.2% route)
 
 =========================================================================
 Timing constraint: Default OFFSET OUT AFTER for Clock 'u_clock/CLOCK/pll_base_inst/CLKOUT2'
@@ -3791,9 +4036,9 @@ Offset:              10.185ns (Levels of Logic = 6)
     ----------------------------------------  ------------
      FDRE:C->Q             4   0.525   1.259  x_1_191 (x_1_191)
      LUT6:I0->O            1   0.254   0.682  u_pci/Data_out_comb<0>16 (u_pci/Data_out_comb<0>16)
-     LUT3:I2->O            1   0.254   1.112  u_pci/Data_out_comb<0>18_SW0 (N408)
+     LUT3:I2->O            1   0.254   1.112  u_pci/Data_out_comb<0>18_SW0 (N490)
      LUT6:I1->O            1   0.254   0.958  u_pci/Data_out_comb<0>18 (u_pci/Data_out_comb<0>18)
-     LUT6:I2->O            1   0.254   0.790  u_pci/Data_out_comb<0>19_SW0 (N410)
+     LUT6:I2->O            1   0.254   0.790  u_pci/Data_out_comb<0>19_SW0 (N492)
      LUT6:I4->O            1   0.250   0.681  u_pci/Data_out_comb<0>19 (u_pci/Data_out_comb<0>)
      IOBUF:I->IO               2.912          DATAbus_0_IOBUF (DATAbus<0>)
     ----------------------------------------
@@ -3815,9 +4060,9 @@ Offset:              9.901ns (Levels of Logic = 6)
     ----------------------------------------  ------------
      FDR:C->Q              3   0.525   0.994  u_inverter/x_1_9 (u_inverter/x_1_9)
      LUT6:I3->O            1   0.235   0.682  u_pci/Data_out_comb<0>16 (u_pci/Data_out_comb<0>16)
-     LUT3:I2->O            1   0.254   1.112  u_pci/Data_out_comb<0>18_SW0 (N408)
+     LUT3:I2->O            1   0.254   1.112  u_pci/Data_out_comb<0>18_SW0 (N490)
      LUT6:I1->O            1   0.254   0.958  u_pci/Data_out_comb<0>18 (u_pci/Data_out_comb<0>18)
-     LUT6:I2->O            1   0.254   0.790  u_pci/Data_out_comb<0>19_SW0 (N410)
+     LUT6:I2->O            1   0.254   0.790  u_pci/Data_out_comb<0>19_SW0 (N492)
      LUT6:I4->O            1   0.250   0.681  u_pci/Data_out_comb<0>19 (u_pci/Data_out_comb<0>)
      IOBUF:I->IO               2.912          DATAbus_0_IOBUF (DATAbus<0>)
     ----------------------------------------
@@ -3839,11 +4084,11 @@ Delay:               15.135ns (Levels of Logic = 10)
      IBUF:I->O            10   1.328   1.284  ADDRbus_9_IBUF (ADDRbus_9_IBUF)
      LUT4:I0->O           10   0.254   1.008  u_pci/addrbus[11]_GND_2_o_equal_12_o<11>11 (u_pci/addrbus[11]_GND_2_o_equal_12_o<11>1)
      LUT4:I3->O           11   0.254   1.039  u_pci/addrbus[11]_GND_2_o_equal_18_o<11>11 (u_pci/addrbus[11]_GND_2_o_equal_18_o<11>1)
-     LUT6:I5->O           17   0.254   1.317  u_pci/addrbus[11]_GND_2_o_equal_61_o<11>1 (u_pci/addrbus[11]_GND_2_o_equal_61_o)
+     LUT6:I5->O           17   0.254   1.317  u_pci/addrbus[11]_GND_2_o_equal_50_o<11>1 (u_pci/addrbus[11]_GND_2_o_equal_50_o)
      LUT6:I4->O            1   0.250   0.682  u_pci/Data_out_comb<0>16 (u_pci/Data_out_comb<0>16)
-     LUT3:I2->O            1   0.254   1.112  u_pci/Data_out_comb<0>18_SW0 (N408)
+     LUT3:I2->O            1   0.254   1.112  u_pci/Data_out_comb<0>18_SW0 (N490)
      LUT6:I1->O            1   0.254   0.958  u_pci/Data_out_comb<0>18 (u_pci/Data_out_comb<0>18)
-     LUT6:I2->O            1   0.254   0.790  u_pci/Data_out_comb<0>19_SW0 (N410)
+     LUT6:I2->O            1   0.254   0.790  u_pci/Data_out_comb<0>19_SW0 (N492)
      LUT6:I4->O            1   0.250   0.681  u_pci/Data_out_comb<0>19 (u_pci/Data_out_comb<0>)
      IOBUF:I->IO               2.912          DATAbus_0_IOBUF (DATAbus<0>)
     ----------------------------------------
@@ -3855,12 +4100,22 @@ Delay:               15.135ns (Levels of Logic = 10)
 Cross Clock Domains Report:
 --------------------------
 
+Clock to Setup on destination clock Kinetic_module/Task_No_2
+-----------------------------------+---------+---------+---------+---------+
+                                   | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock                       |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+-----------------------------------+---------+---------+---------+---------+
+Kinetic_module/Task_No_2           |         |         |    3.246|         |
+u_clock/CLOCK/pll_base_inst/CLKOUT2|         |         |    3.142|         |
+-----------------------------------+---------+---------+---------+---------+
+
 Clock to Setup on destination clock u_clock/CLOCK/pll_base_inst/CLKOUT2
 -----------------------------------+---------+---------+---------+---------+
                                    | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
 Source Clock                       |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
 -----------------------------------+---------+---------+---------+---------+
-u_clock/CLOCK/pll_base_inst/CLKOUT2|    8.268|         |         |         |
+Kinetic_module/Task_No_2           |         |    4.720|         |         |
+u_clock/CLOCK/pll_base_inst/CLKOUT2|    8.143|         |         |         |
 u_inverter/clk_10MHz               |    4.283|         |         |         |
 -----------------------------------+---------+---------+---------+---------+
 
@@ -3876,14 +4131,14 @@ u_inverter/clk_10MHz               |    1.280|         |         |         |
 =========================================================================
 
 
-Total REAL time to Xst completion: 17.00 secs
-Total CPU time to Xst completion: 17.54 secs
+Total REAL time to Xst completion: 18.00 secs
+Total CPU time to Xst completion: 17.61 secs
  
 --> 
 
-Total memory usage is 266296 kilobytes
+Total memory usage is 275512 kilobytes
 
 Number of errors   :    0 (   0 filtered)
-Number of warnings :  765 (   0 filtered)
-Number of infos    :  196 (   0 filtered)
+Number of warnings :  828 (   0 filtered)
+Number of infos    :  199 (   0 filtered)
 

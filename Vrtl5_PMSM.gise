@@ -22,6 +22,7 @@
   <sourceproject xmlns="http://www.xilinx.com/XMLSchema" xil_pn:fileType="FILE_XISE" xil_pn:name="Vrtl5_PMSM.xise"/>
 
   <files xmlns="http://www.xilinx.com/XMLSchema">
+    <file xil_pn:fileType="FILE_VERILOG_INSTTEMPLATE" xil_pn:name="Kinetic.tfi"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NGDBUILD_LOG" xil_pn:name="Top_5PMSM.bld"/>
     <file xil_pn:fileType="FILE_CMD_LOG" xil_pn:name="Top_5PMSM.cmd_log"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_LSO" xil_pn:name="Top_5PMSM.lso"/>
@@ -113,8 +114,9 @@
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
     </transform>
-    <transform xil_pn:end_ts="1796118174" xil_pn:in_ck="1432601530660065129" xil_pn:name="TRANEXT_xstsynthesize_spartan6" xil_pn:prop_ck="-7937135402768388098" xil_pn:start_ts="1796118155">
+    <transform xil_pn:end_ts="1796126542" xil_pn:in_ck="4364769267051639988" xil_pn:name="TRANEXT_xstsynthesize_spartan6" xil_pn:prop_ck="-7937135402768388098" xil_pn:start_ts="1796126522">
       <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="WarningsGenerated"/>
       <status xil_pn:value="ReadyToRun"/>
       <status xil_pn:value="OutOfDateForOutputs"/>
       <status xil_pn:value="OutputChanged"/>
@@ -134,7 +136,7 @@
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
     </transform>
-    <transform xil_pn:end_ts="1796118452" xil_pn:in_ck="-2432940045529998119" xil_pn:name="TRANEXT_ngdbuild_FPGA" xil_pn:prop_ck="4868532540382780432" xil_pn:start_ts="1796118448">
+    <transform xil_pn:end_ts="1796126546" xil_pn:in_ck="-2432940045529998119" xil_pn:name="TRANEXT_ngdbuild_FPGA" xil_pn:prop_ck="4868532540382780432" xil_pn:start_ts="1796126542">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
       <outfile xil_pn:name="Top_5PMSM.bld"/>
@@ -143,7 +145,7 @@
       <outfile xil_pn:name="_ngo"/>
       <outfile xil_pn:name="_xmsgs/ngdbuild.xmsgs"/>
     </transform>
-    <transform xil_pn:end_ts="1796118487" xil_pn:in_ck="4242601492343957596" xil_pn:name="TRANEXT_map_spartan6" xil_pn:prop_ck="325589658960453222" xil_pn:start_ts="1796118452">
+    <transform xil_pn:end_ts="1796126658" xil_pn:in_ck="4242601492343957596" xil_pn:name="TRANEXT_map_spartan6" xil_pn:prop_ck="325589658960453222" xil_pn:start_ts="1796126546">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
       <outfile xil_pn:name="Top_5PMSM.pcf"/>
@@ -156,7 +158,7 @@
       <outfile xil_pn:name="Top_5PMSM_usage.xml"/>
       <outfile xil_pn:name="_xmsgs/map.xmsgs"/>
     </transform>
-    <transform xil_pn:end_ts="1796118521" xil_pn:in_ck="5488463204632223221" xil_pn:name="TRANEXT_par_spartan6" xil_pn:prop_ck="-6937897011652631087" xil_pn:start_ts="1796118487">
+    <transform xil_pn:end_ts="1796126694" xil_pn:in_ck="5488463204632223221" xil_pn:name="TRANEXT_par_spartan6" xil_pn:prop_ck="-6937897011652631087" xil_pn:start_ts="1796126658">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
       <outfile xil_pn:name="Top_5PMSM.ncd"/>
@@ -170,23 +172,26 @@
       <outfile xil_pn:name="Top_5PMSM_par.xrpt"/>
       <outfile xil_pn:name="_xmsgs/par.xmsgs"/>
     </transform>
-    <transform xil_pn:end_ts="1796023747" xil_pn:in_ck="-1685035521317627353" xil_pn:name="TRANEXT_bitFile_spartan6" xil_pn:prop_ck="5341574683187206424" xil_pn:start_ts="1796023739">
+    <transform xil_pn:end_ts="1796126702" xil_pn:in_ck="-1685035521317627353" xil_pn:name="TRANEXT_bitFile_spartan6" xil_pn:prop_ck="5341574683187206424" xil_pn:start_ts="1796126694">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
-      <status xil_pn:value="OutOfDateForInputs"/>
-      <status xil_pn:value="OutOfDateForOutputs"/>
-      <status xil_pn:value="InputChanged"/>
-      <status xil_pn:value="InputRemoved"/>
-      <status xil_pn:value="OutputRemoved"/>
+      <outfile xil_pn:name="Top_5PMSM.ut"/>
+      <outfile xil_pn:name="_xmsgs/bitgen.xmsgs"/>
+      <outfile xil_pn:name="top_5pmsm.bgn"/>
+      <outfile xil_pn:name="top_5pmsm.bit"/>
+      <outfile xil_pn:name="top_5pmsm.drc"/>
+      <outfile xil_pn:name="usage_statistics_webtalk.html"/>
+      <outfile xil_pn:name="webtalk.log"/>
+      <outfile xil_pn:name="webtalk_pn.xml"/>
     </transform>
     <transform xil_pn:end_ts="1796023747" xil_pn:in_ck="-3652801857543343983" xil_pn:name="TRAN_impactProgrammingTool" xil_pn:prop_ck="2682241697568822907" xil_pn:start_ts="1796023747">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
       <status xil_pn:value="OutOfDateForInputs"/>
-      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="InputChanged"/>
       <status xil_pn:value="InputRemoved"/>
     </transform>
-    <transform xil_pn:end_ts="1796118521" xil_pn:in_ck="4242415846406349784" xil_pn:name="TRAN_postRouteTrce" xil_pn:prop_ck="445577401284416184" xil_pn:start_ts="1796118516">
+    <transform xil_pn:end_ts="1796126694" xil_pn:in_ck="4242415846406349784" xil_pn:name="TRAN_postRouteTrce" xil_pn:prop_ck="445577401284416184" xil_pn:start_ts="1796126690">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
       <outfile xil_pn:name="Top_5PMSM.twr"/>
