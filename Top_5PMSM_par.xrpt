@@ -5,7 +5,7 @@
     The structure and the elements are likely to change over the next few releases.
     This means code written to parse this file will need to be revisited each subsequent release.-->
 
-  <application stringID="par" timeStamp="Mon Nov 30 15:28:22 2026">
+  <application stringID="par" timeStamp="Tue Dec 01 17:48:09 2026">
     <section stringID="User_Env">
       <table stringID="User_EnvVar">
         <column stringID="variable"/>
@@ -59,12 +59,12 @@
     </task>
     <task stringID="PAR_PAR">
       <section stringID="PAR_DESIGN_SUMMARY">
-        <item stringID="PAR_REAL_TIME_COMPLETION_ROUTER" value="30 secs "/>
-        <item stringID="PAR_CPU_TIME_COMPLETION_ROUTER" value="32 secs "/>
+        <item stringID="PAR_REAL_TIME_COMPLETION_ROUTER" value="26 secs "/>
+        <item stringID="PAR_CPU_TIME_COMPLETION_ROUTER" value="27 secs "/>
         <item dataType="int" stringID="PAR_UNROUTES" value="0"/>
         <item dataType="float" stringID="PAR_TIMING_SCORE" value="0.000000"/>
-        <item stringID="PAR_REAL_TIME_COMPLETION_PAR" value="31 secs "/>
-        <item stringID="PAR_CPU_TIME_COMPLETION_PAR" value="33 secs "/>
+        <item stringID="PAR_REAL_TIME_COMPLETION_PAR" value="27 secs "/>
+        <item stringID="PAR_CPU_TIME_COMPLETION_PAR" value="27 secs "/>
       </section>
     </task>
     <task stringID="PAR_par">
@@ -83,18 +83,18 @@
             <item label="Routed" stringID="ROUTED" value="ROUTED"/>
             <item label="Resource" stringID="RESOURCE" value="BUFGMUX_X3Y13"/>
             <item label="Locked" stringID="LOCKED" value="No"/>
-            <item dataType="float" label="Fanout" stringID="FANOUT" value="1577.000000"/>
-            <item dataType="float" label="Net Skew(ns)" stringID="NET_SKEW" value="0.242000"/>
-            <item dataType="float" label="Max Delay(ns)" stringID="MAX_DELAY" value="1.766000"/>
+            <item dataType="float" label="Fanout" stringID="FANOUT" value="1418.000000"/>
+            <item dataType="float" label="Net Skew(ns)" stringID="NET_SKEW" value="0.228000"/>
+            <item dataType="float" label="Max Delay(ns)" stringID="MAX_DELAY" value="1.754000"/>
           </row>
           <row stringID="row" value="2">
             <item label="Clock Net" stringID="CLOCK_NET" value="u_inverter/clk_10MHz_BUFG"/>
             <item label="Routed" stringID="ROUTED" value="ROUTED"/>
             <item label="Resource" stringID="RESOURCE" value="BUFGMUX_X2Y2"/>
             <item label="Locked" stringID="LOCKED" value="No"/>
-            <item dataType="float" label="Fanout" stringID="FANOUT" value="44.000000"/>
-            <item dataType="float" label="Net Skew(ns)" stringID="NET_SKEW" value="0.091000"/>
-            <item dataType="float" label="Max Delay(ns)" stringID="MAX_DELAY" value="1.619000"/>
+            <item dataType="float" label="Fanout" stringID="FANOUT" value="89.000000"/>
+            <item dataType="float" label="Net Skew(ns)" stringID="NET_SKEW" value="0.173000"/>
+            <item dataType="float" label="Max Delay(ns)" stringID="MAX_DELAY" value="1.712000"/>
           </row>
         </table>
       </section>
@@ -2028,7 +2028,7 @@
     </task>
   </application>
 
-  <application stringID="Par" timeStamp="Mon Nov 30 15:28:22 2026">
+  <application stringID="Par" timeStamp="Tue Dec 01 17:48:09 2026">
     <section stringID="User_Env">
       <table stringID="User_EnvVar">
         <column stringID="variable"/>
@@ -2074,16 +2074,16 @@
     </section>
     <task label="Device Utilization Summary" stringID="PAR_DEVICE_UTLIZATION">
       <section stringID="PAR_SLICE_REPORTING">
-        <item AVAILABLE="30064" dataType="int" label="Number of Slice Registers" stringID="PAR_SLICE_REGISTERS" value="6293">
-          <item dataType="int" stringID="PAR_NUM_SLICE_FF" value="6293"/>
+        <item AVAILABLE="30064" dataType="int" label="Number of Slice Registers" stringID="PAR_SLICE_REGISTERS" value="5694">
+          <item dataType="int" stringID="PAR_NUM_SLICE_FF" value="5694"/>
           <item dataType="int" stringID="PAR_NUM_SLICE_LATCH" value="0"/>
           <item dataType="int" stringID="PAR_NUM_SLICE_LATCHTHRU" value="0"/>
           <item dataType="int" stringID="PAR_NUM_SLICE_LATCHLOGIC" value="0"/>
         </item>
-        <item AVAILABLE="15032" dataType="int" label="Number of Slice LUTS" stringID="PAR_SLICE_LUTS" value="5708">
+        <item AVAILABLE="15032" dataType="int" label="Number of Slice LUTS" stringID="PAR_SLICE_LUTS" value="5067">
           <item dataType="int" stringID="PAR_NUM_LOGIC_O5ONLY" value="106"/>
-          <item dataType="int" stringID="PAR_NUM_LOGIC_O6ONLY" value="4358"/>
-          <item dataType="int" stringID="PAR_NUM_LOGIC_O5ANDO6" value="773"/>
+          <item dataType="int" stringID="PAR_NUM_LOGIC_O6ONLY" value="3982"/>
+          <item dataType="int" stringID="PAR_NUM_LOGIC_O5ANDO6" value="705"/>
           <item dataType="int" stringID="PAR_NUM_ROM_O5ONLY" value="0"/>
           <item dataType="int" stringID="PAR_NUM_ROM_O6ONLY" value="0"/>
           <item dataType="int" stringID="PAR_NUM_ROM_O5ANDO6" value="0"/>
@@ -2094,24 +2094,24 @@
           <item dataType="int" stringID="PAR_NUM_SPRAM_O6ONLY" value="0"/>
           <item dataType="int" stringID="PAR_NUM_SPRAM_O5ANDO6" value="0"/>
           <item dataType="int" stringID="PAR_NUM_SRL_O5ONLY" value="0"/>
-          <item dataType="int" stringID="PAR_NUM_SRL_O6ONLY" value="5"/>
-          <item dataType="int" stringID="PAR_NUM_SRL_O5ANDO6" value="0"/>
-          <item dataType="int" stringID="PAR_NUM_LUT_RT_EXO6" value="27"/>
-          <item dataType="int" stringID="PAR_NUM_LUT_RT_EXO5" value="439"/>
+          <item dataType="int" stringID="PAR_NUM_SRL_O6ONLY" value="7"/>
+          <item dataType="int" stringID="PAR_NUM_SRL_O5ANDO6" value="2"/>
+          <item dataType="int" stringID="PAR_NUM_LUT_RT_EXO6" value="24"/>
+          <item dataType="int" stringID="PAR_NUM_LUT_RT_EXO5" value="241"/>
           <item dataType="int" stringID="PAR_NUM_LUT_RT_O5ANDO6" value="0"/>
-          <item dataType="int" stringID="PAR_NUM_LUT_RT_DRIVES_FLOP" value="439"/>
-          <item dataType="int" stringID="PAR_NUM_LUT_RT_DRIVES_CARRY4" value="27"/>
+          <item dataType="int" stringID="PAR_NUM_LUT_RT_DRIVES_FLOP" value="241"/>
+          <item dataType="int" stringID="PAR_NUM_LUT_RT_DRIVES_CARRY4" value="24"/>
           <item dataType="int" stringID="PAR_NUM_LUT_RT_DRIVES_OTHERS" value="0"/>
         </item>
-        <item AVAILABLE="3758" dataType="int" stringID="PAR_OCCUPIED_SLICES" value="1813">
-          <item AVAILABLE="963" dataType="int" stringID="PAR_NUM_SLICEL" value="820"/>
-          <item AVAILABLE="916" dataType="int" stringID="PAR_NUM_SLICEM" value="3"/>
-          <item AVAILABLE="1879" dataType="int" stringID="PAR_NUM_SLICEX" value="990"/>
+        <item AVAILABLE="3758" dataType="int" stringID="PAR_OCCUPIED_SLICES" value="1879">
+          <item AVAILABLE="963" dataType="int" stringID="PAR_NUM_SLICEL" value="901"/>
+          <item AVAILABLE="916" dataType="int" stringID="PAR_NUM_SLICEM" value="4"/>
+          <item AVAILABLE="1879" dataType="int" stringID="PAR_NUM_SLICEX" value="974"/>
         </item>
-        <item dataType="int" stringID="PAR_OCCUPIED_LUT_AND_FF" value="6489">
-          <item dataType="int" stringID="PAR_OCCUPIED_LUT_ONLY" value="876"/>
-          <item dataType="int" stringID="PAR_OCCUPIED_FF_ONLY" value="781"/>
-          <item dataType="int" stringID="PAR_OCCUPIED_FF_AND_LUT" value="4832"/>
+        <item dataType="int" stringID="PAR_OCCUPIED_LUT_AND_FF" value="6501">
+          <item dataType="int" stringID="PAR_OCCUPIED_LUT_ONLY" value="1251"/>
+          <item dataType="int" stringID="PAR_OCCUPIED_FF_ONLY" value="1434"/>
+          <item dataType="int" stringID="PAR_OCCUPIED_FF_AND_LUT" value="3816"/>
         </item>
       </section>
       <section stringID="PAR_IOB_REPORTING">
@@ -2138,7 +2138,7 @@
         <item AVAILABLE="160" dataType="int" stringID="PAR_NUM_BUFH" value="0"/>
         <item AVAILABLE="8" dataType="int" stringID="PAR_NUM_BUFPLL" value="0"/>
         <item AVAILABLE="4" dataType="int" stringID="PAR_NUM_BUFPLL_MCB" value="0"/>
-        <item AVAILABLE="38" dataType="int" stringID="PAR_NUM_DSP48A1" value="8"/>
+        <item AVAILABLE="38" dataType="int" stringID="PAR_NUM_DSP48A1" value="7"/>
         <item AVAILABLE="0" dataType="int" stringID="PAR_NUM_GTPA1_DUAL" value="0"/>
         <item AVAILABLE="1" dataType="int" stringID="PAR_NUM_ICAP" value="0"/>
         <item AVAILABLE="2" dataType="int" stringID="PAR_NUM_MCB" value="0"/>

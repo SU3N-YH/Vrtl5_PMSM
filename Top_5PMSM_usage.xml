@@ -4,8 +4,8 @@
      changes made to this file may result in unpredictable
      behavior or data corruption.  It is strongly advised that
      users do not edit the contents of this file. -->
-<DeviceUsageSummary rev="18">
-<DesignStatistics TimeStamp="Mon Nov 30 15:29:05 2026"><group name="NetStatistics">
+<DeviceUsageSummary rev="21">
+<DesignStatistics TimeStamp="Tue Dec 01 17:48:06 2026"><group name="NetStatistics">
 <item name="NumNets_Active" rev="18">
 <attrib name="value" value="9282"/></item>
 <item name="NumNets_Gnd" rev="18">
@@ -80,80 +80,82 @@
 <attrib name="value" value="4"/></item>
 </group>
 <group name="MiscellaneousStatistics">
-<item name="AGG_BONDED_IO" rev="17">
+<item name="AGG_BONDED_IO" rev="21">
 <attrib name="value" value="38"/></item>
-<item name="AGG_IO" rev="17">
+<item name="AGG_IO" rev="21">
 <attrib name="value" value="38"/></item>
-<item name="AGG_LOCED_IO" rev="17">
+<item name="AGG_LOCED_IO" rev="21">
 <attrib name="value" value="38"/></item>
-<item name="AGG_SLICE" rev="17">
-<attrib name="value" value="1813"/></item>
-<item name="NUM_BONDED_IOB" rev="17">
+<item name="AGG_SLICE" rev="21">
+<attrib name="value" value="1879"/></item>
+<item name="NUM_BONDED_IOB" rev="21">
 <attrib name="value" value="38"/></item>
-<item name="NUM_BSFULL" rev="17">
-<attrib name="value" value="4832"/></item>
-<item name="NUM_BSLUTONLY" rev="17">
-<attrib name="value" value="876"/></item>
-<item name="NUM_BSREGONLY" rev="17">
-<attrib name="value" value="781"/></item>
-<item name="NUM_BSUSED" rev="17">
-<attrib name="value" value="6489"/></item>
-<item name="NUM_BUFG" rev="17">
+<item name="NUM_BSFULL" rev="21">
+<attrib name="value" value="3816"/></item>
+<item name="NUM_BSLUTONLY" rev="21">
+<attrib name="value" value="1251"/></item>
+<item name="NUM_BSREGONLY" rev="21">
+<attrib name="value" value="1434"/></item>
+<item name="NUM_BSUSED" rev="21">
+<attrib name="value" value="6501"/></item>
+<item name="NUM_BUFG" rev="21">
 <attrib name="value" value="3"/></item>
-<item name="NUM_BUFIO2" rev="17">
+<item name="NUM_BUFIO2" rev="21">
 <attrib name="value" value="1"/></item>
-<item name="NUM_BUFIO2FB" rev="17">
+<item name="NUM_BUFIO2FB" rev="21">
 <attrib name="value" value="1"/></item>
-<item name="NUM_DSP48A1" rev="17">
-<attrib name="value" value="8"/></item>
-<item name="NUM_LOCED_IOB" rev="17">
+<item name="NUM_DSP48A1" rev="21">
+<attrib name="value" value="7"/></item>
+<item name="NUM_LOCED_IOB" rev="21">
 <attrib name="value" value="38"/></item>
-<item name="NUM_LOGIC_O5ANDO6" rev="17">
-<attrib name="value" value="773"/></item>
-<item name="NUM_LOGIC_O5ONLY" rev="17">
+<item name="NUM_LOGIC_O5ANDO6" rev="21">
+<attrib name="value" value="705"/></item>
+<item name="NUM_LOGIC_O5ONLY" rev="21">
 <attrib name="value" value="106"/></item>
-<item name="NUM_LOGIC_O6ONLY" rev="17">
-<attrib name="value" value="4358"/></item>
-<item name="NUM_LUT_RT_DRIVES_CARRY4" rev="17">
-<attrib name="value" value="27"/></item>
-<item name="NUM_LUT_RT_DRIVES_FLOP" rev="17">
-<attrib name="value" value="439"/></item>
-<item name="NUM_LUT_RT_EXO5" rev="17">
-<attrib name="value" value="439"/></item>
-<item name="NUM_LUT_RT_EXO6" rev="17">
-<attrib name="value" value="27"/></item>
-<item name="NUM_LUT_RT_O5" rev="17">
-<attrib name="value" value="347"/></item>
-<item name="NUM_LUT_RT_O6" rev="17">
+<item name="NUM_LOGIC_O6ONLY" rev="21">
+<attrib name="value" value="3982"/></item>
+<item name="NUM_LUT_RT_DRIVES_CARRY4" rev="21">
+<attrib name="value" value="24"/></item>
+<item name="NUM_LUT_RT_DRIVES_FLOP" rev="21">
+<attrib name="value" value="241"/></item>
+<item name="NUM_LUT_RT_EXO5" rev="21">
+<attrib name="value" value="241"/></item>
+<item name="NUM_LUT_RT_EXO6" rev="21">
+<attrib name="value" value="24"/></item>
+<item name="NUM_LUT_RT_O5" rev="21">
+<attrib name="value" value="222"/></item>
+<item name="NUM_LUT_RT_O6" rev="21">
 <attrib name="value" value="106"/></item>
-<item name="NUM_PLL_ADV" rev="17">
+<item name="NUM_PLL_ADV" rev="21">
 <attrib name="value" value="1"/></item>
-<item name="NUM_SLICEL" rev="17">
-<attrib name="value" value="820"/></item>
-<item name="NUM_SLICEM" rev="17">
-<attrib name="value" value="3"/></item>
-<item name="NUM_SLICEX" rev="17">
-<attrib name="value" value="990"/></item>
-<item name="NUM_SLICE_CARRY4" rev="17">
-<attrib name="value" value="820"/></item>
-<item name="NUM_SLICE_CONTROLSET" rev="17">
-<attrib name="value" value="88"/></item>
-<item name="NUM_SLICE_CYINIT" rev="17">
-<attrib name="value" value="6996"/></item>
-<item name="NUM_SLICE_F7MUX" rev="17">
+<item name="NUM_SLICEL" rev="21">
+<attrib name="value" value="901"/></item>
+<item name="NUM_SLICEM" rev="21">
+<attrib name="value" value="4"/></item>
+<item name="NUM_SLICEX" rev="21">
+<attrib name="value" value="974"/></item>
+<item name="NUM_SLICE_CARRY4" rev="21">
+<attrib name="value" value="900"/></item>
+<item name="NUM_SLICE_CONTROLSET" rev="21">
+<attrib name="value" value="67"/></item>
+<item name="NUM_SLICE_CYINIT" rev="21">
+<attrib name="value" value="6178"/></item>
+<item name="NUM_SLICE_F7MUX" rev="21">
 <attrib name="value" value="1"/></item>
-<item name="NUM_SLICE_FF" rev="17">
-<attrib name="value" value="6293"/></item>
-<item name="NUM_SLICE_UNUSEDCTRL" rev="17">
-<attrib name="value" value="200"/></item>
-<item name="NUM_SRL_O6ONLY" rev="17">
-<attrib name="value" value="5"/></item>
-<item name="NUM_UNUSABLE_FF_BELS" rev="17">
-<attrib name="value" value="302"/></item>
-<item name="Xilinx Core cordic_v4_0, Xilinx CORE Generator 14.7" rev="17">
+<item name="NUM_SLICE_FF" rev="21">
+<attrib name="value" value="5694"/></item>
+<item name="NUM_SLICE_UNUSEDCTRL" rev="21">
+<attrib name="value" value="379"/></item>
+<item name="NUM_SRL_O5ANDO6" rev="21">
+<attrib name="value" value="2"/></item>
+<item name="NUM_SRL_O6ONLY" rev="21">
+<attrib name="value" value="7"/></item>
+<item name="NUM_UNUSABLE_FF_BELS" rev="21">
+<attrib name="value" value="191"/></item>
+<item name="Xilinx Core cordic_v4_0, Xilinx CORE Generator 14.7" rev="21">
 <attrib name="value" value="1"/></item>
-<item name="Xilinx Core mult_gen_v11_2, Xilinx CORE Generator 14.7" rev="17">
-<attrib name="value" value="5"/></item>
+<item name="Xilinx Core mult_gen_v11_2, Xilinx CORE Generator 14.7" rev="21">
+<attrib name="value" value="7"/></item>
 </group>
 <group name="SiteStatistics">
 <item name="BUFG-BUFGMUX" rev="18">
@@ -170,67 +172,6 @@
 <attrib name="value" value="109"/></item>
 </group>
 </DesignStatistics>
-<DeviceUsage TimeStamp="Mon Nov 30 15:29:05 2026"><group name="SiteSummary">
-<item name="BUFG" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="3"/></item>
-<item name="BUFG_BUFG" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="3"/></item>
-<item name="BUFIO2" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="1"/></item>
-<item name="BUFIO2FB" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="1"/></item>
-<item name="BUFIO2FB_BUFIO2FB" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="1"/></item>
-<item name="BUFIO2_BUFIO2" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="1"/></item>
-<item name="CARRY4" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="820"/></item>
-<item name="DSP48A1" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="8"/></item>
-<item name="DSP48A1_DSP48A1" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="8"/></item>
-<item name="FF_SR" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="683"/></item>
-<item name="HARD0" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="26"/></item>
-<item name="HARD1" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="36"/></item>
-<item name="INVERTER" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="1"/></item>
-<item name="IOB" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="38"/></item>
-<item name="IOB_IMUX" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="38"/></item>
-<item name="IOB_INBUF" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="38"/></item>
-<item name="IOB_OUTBUF" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="16"/></item>
-<item name="LUT5" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="1664"/></item>
-<item name="LUT6" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="5262"/></item>
-<item name="LUT_OR_MEM5" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="1"/></item>
-<item name="LUT_OR_MEM6" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="7"/></item>
-<item name="PAD" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="38"/></item>
-<item name="PLL_ADV" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="1"/></item>
-<item name="PLL_ADV_PLL_ADV" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="1"/></item>
-<item name="REG_SR" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="5610"/></item>
-<item name="SELMUX2_1" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="1"/></item>
-<item name="SLICEL" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="820"/></item>
-<item name="SLICEM" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="3"/></item>
-<item name="SLICEX" rev="18">
-<attrib name="total" value="1000000"/><attrib name="used" value="990"/></item>
-</group>
-</DeviceUsage>
 <ReportConfigData TimeStamp="Mon Nov 30 15:29:05 2026"><group name="DSP48A1">
 <item name="CEA" rev="18">
 <attrib name="CEA_INV" value="0"/><attrib name="CEA" value="8"/></item>

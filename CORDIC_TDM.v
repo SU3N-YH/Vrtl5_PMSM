@@ -3,7 +3,7 @@
 // Xilinx LogiCORE CORDIC v4.0 IP core (Parallel, Maximum Pipelining,
 // 19-bit Scaled Radians 2Q16 -> 19-bit Signed Fraction 1Q17, latency = 23).
 //
-//   Channel 0..4:  sin(theta_e - k*72 deg), k = 0..4
+//   Channel 0..4:  sin(theta_e - k*72 deg), k = 0..4, and cos(theta_e) from channel 0
 //   Channel 5:     cos(2*theta_e), sin(2*theta_e)
 //   Channel 6..10: sin(3*(theta_e - k*72 deg) + THIRD_HARMONIC_PHASE)
 //
@@ -16,16 +16,17 @@ module CORDIC_TDM (
     input  wire                clk,
     input  wire                rst_n,
     input  wire signed [17:0]  epos_S18_360,
-    output reg  signed [17:0]  sin_a_q17,
-    output reg  signed [17:0]  sin_b_q17,
-    output reg  signed [17:0]  sin_c_q17,
-    output reg  signed [17:0]  sin_d_q17,
-    output reg  signed [17:0]  sin_e_q17,
+    output reg  signed [17:0]  sin_a_q17,  //sin_theta
+    output reg  signed [17:0]  sin_b_q17,  //sin(theta - 72 deg)
+    output reg  signed [17:0]  sin_c_q17,  //sin(theta - 144 deg)
+    output reg  signed [17:0]  sin_d_q17,  //sin(theta - 216 deg)
+    output reg  signed [17:0]  sin_e_q17,  //sin(theta - 288 deg)
     output reg  signed [17:0]  cos_2theta_q17,
     output reg  signed [17:0]  sin_2theta_q17,
     output reg                 batch_valid,
     output reg signed [17:0]   sin_Ax3_q17, sin_Bx3_q17, sin_Cx3_q17,
-    output reg signed [17:0]   sin_Dx3_q17, sin_Ex3_q17
+    output reg signed [17:0]   sin_Dx3_q17, sin_Ex3_q17,
+    output reg signed [17:0]   cos_theta_q17
 );
 
     // 17-bit revolution offsets for 0, 72, 144, 216, 288 deg (131072 = 360 deg).
@@ -134,6 +135,7 @@ module CORDIC_TDM (
     // The seven idle clocks between bursts resynchronize the output index.
     reg [3:0]          out_idx;
     reg signed [17:0]  buf_sin_a, buf_sin_b, buf_sin_c, buf_sin_d, buf_sin_e;
+    reg signed [17:0]  buf_cos_theta;
     reg signed [17:0]  buf_sin_a3, buf_sin_b3, buf_sin_c3, buf_sin_d3;
 
     always @(posedge clk or negedge rst_n) begin
@@ -144,11 +146,13 @@ module CORDIC_TDM (
             buf_sin_c      <= 18'sd0;
             buf_sin_d      <= 18'sd0;
             buf_sin_e      <= 18'sd0;
+            buf_cos_theta  <= 18'sd0;
             sin_a_q17      <= 18'sd0;
             sin_b_q17      <= 18'sd0;
             sin_c_q17      <= 18'sd0;
             sin_d_q17      <= 18'sd0;
             sin_e_q17      <= 18'sd0;
+            cos_theta_q17  <= 18'sd0;
             cos_2theta_q17 <= 18'sd0;
             sin_2theta_q17 <= 18'sd0;
             buf_sin_a3     <= 18'sd0;
@@ -168,7 +172,10 @@ module CORDIC_TDM (
             end else begin
                 out_idx <= out_idx + 1'b1;
                 case (out_idx)
-                    4'd0: buf_sin_a <= sin_s18;
+                    4'd0: begin
+                        buf_sin_a     <= sin_s18;
+                        buf_cos_theta <= cos_s18;
+                    end
                     4'd1: buf_sin_b <= sin_s18;
                     4'd2: buf_sin_c <= sin_s18;
                     4'd3: buf_sin_d <= sin_s18;
@@ -179,6 +186,7 @@ module CORDIC_TDM (
                         sin_c_q17      <= buf_sin_c;
                         sin_d_q17      <= buf_sin_d;
                         sin_e_q17      <= buf_sin_e;
+                        cos_theta_q17  <= buf_cos_theta;
                         cos_2theta_q17 <= cos_s18;
                         sin_2theta_q17 <= sin_s18;
                     end

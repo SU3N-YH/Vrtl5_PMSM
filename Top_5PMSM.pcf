@@ -1,5 +1,5 @@
 //! **************************************************************************
-// Written by: Map P.20131013 on Mon Nov 30 15:28:18 2026
+// Written by: Map P.20131013 on Tue Dec 01 17:48:05 2026
 //! **************************************************************************
 
 SCHEMATIC START;
@@ -53,8 +53,6 @@ PIN u_inductor/abc_core.u_mul_VSI_ABC/blk00000001/blk00000005_pins<110> = BEL
         CLK;
 PIN u_back_EMF/u_mul_backEMF/blk00000001/blk00000004_pins<92> = BEL
         "u_back_EMF/u_mul_backEMF/blk00000001/blk00000004" PINNAME CLK;
-PIN u_back_emf_3/u_bEMF3/blk00000001/blk00000004_pins<92> = BEL
-        "u_back_emf_3/u_bEMF3/blk00000001/blk00000004" PINNAME CLK;
 PIN div5/division5/blk00000001/blk00000004_pins<110> = BEL
         "div5/division5/blk00000001/blk00000004" PINNAME CLK;
 PIN u_inductor/abc_core.u_mul_VSI_ABC/blk00000001/blk00000004_pins<110> = BEL
@@ -121,153 +119,7 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "u_inductor_de/phaseDE/mul_b1_31" BEL
         "u_inductor_de/phaseDE/mul_b1_32" BEL
         "u_inductor_de/phaseDE/mul_b1_33" BEL
-        "u_inductor_de/phaseDE/mul_b1_34" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_0" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_1" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_2" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_3" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_4" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_5" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_6" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_7" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_8" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_9" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_10" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_11" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_12" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_13" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_14" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_15" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_16" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_17" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_18" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_19" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_20" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_21" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_22" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_23" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_24" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_25" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_26" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_27" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_28" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_29" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_30" BEL
-        "u_back_emf_3/mag_BackEMF_S32_Q17_31" BEL
-        "u_back_emf_3/flux_sample_Q15_0" BEL "u_back_emf_3/flux_sample_Q15_1"
-        BEL "u_back_emf_3/flux_sample_Q15_2" BEL
-        "u_back_emf_3/flux_sample_Q15_3" BEL "u_back_emf_3/flux_sample_Q15_4"
-        BEL "u_back_emf_3/flux_sample_Q15_5" BEL
-        "u_back_emf_3/flux_sample_Q15_6" BEL "u_back_emf_3/flux_sample_Q15_7"
-        BEL "u_back_emf_3/flux_sample_Q15_8" BEL
-        "u_back_emf_3/flux_sample_Q15_9" BEL "u_back_emf_3/flux_sample_Q15_10"
-        BEL "u_back_emf_3/flux_sample_Q15_11" BEL
-        "u_back_emf_3/flux_sample_Q15_12" BEL
-        "u_back_emf_3/flux_sample_Q15_13" BEL
-        "u_back_emf_3/flux_sample_Q15_14" BEL
-        "u_back_emf_3/flux_sample_Q15_15" BEL "u_back_emf_3/speed_sample_Q2_0"
-        BEL "u_back_emf_3/speed_sample_Q2_1" BEL
-        "u_back_emf_3/speed_sample_Q2_2" BEL "u_back_emf_3/speed_sample_Q2_3"
-        BEL "u_back_emf_3/speed_sample_Q2_4" BEL
-        "u_back_emf_3/speed_sample_Q2_5" BEL "u_back_emf_3/speed_sample_Q2_6"
-        BEL "u_back_emf_3/speed_sample_Q2_7" BEL
-        "u_back_emf_3/speed_sample_Q2_8" BEL "u_back_emf_3/speed_sample_Q2_9"
-        BEL "u_back_emf_3/speed_sample_Q2_10" BEL
-        "u_back_emf_3/speed_sample_Q2_11" BEL
-        "u_back_emf_3/speed_sample_Q2_12" BEL
-        "u_back_emf_3/speed_sample_Q2_13" BEL
-        "u_back_emf_3/speed_sample_Q2_14" BEL
-        "u_back_emf_3/speed_sample_Q2_15" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_0" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_1" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_4" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_2" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_3" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_5" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_6" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_9" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_7" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_8" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_10" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_11" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_14" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_12" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_13" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_15" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_16" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_1" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_4_17" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_0" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_2" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_3" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_6" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_4" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_5" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_7" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_8" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_11" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_9" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_10" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_14" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_12" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_13" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_17" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_15" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_3_16" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_0" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_1" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_4" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_2" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_3" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_5" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_6" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_9" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_7" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_8" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_10" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_11" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_14" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_12" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_13" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_15" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_16" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_1" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_2_17" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_0" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_2" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_3" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_6" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_4" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_5" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_7" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_8" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_11" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_9" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_10" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_12" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_13" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_16" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_14" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_15" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_1" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_1_17" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_0" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_4" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_2" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_3" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_5" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_6" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_9" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_7" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_8" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_10" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_11" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_14" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_12" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_13" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_15" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_16" BEL
-        "u_back_emf_3/sin3_frame_S18_Q17_0_17" BEL "resistance_drop_0" BEL
+        "u_inductor_de/phaseDE/mul_b1_34" BEL "resistance_drop_0" BEL
         "resistance_drop_1" BEL "resistance_drop_2" BEL "resistance_drop_3"
         BEL "resistance_drop_4" BEL "resistance_drop_5" BEL
         "resistance_drop_6" BEL "resistance_drop_7" BEL "resistance_drop_8"
@@ -296,23 +148,7 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "resistance_drop_261" BEL "resistance_drop_271" BEL
         "resistance_drop_281" BEL "resistance_drop_291" BEL
         "resistance_drop_301" BEL "resistance_drop_311" BEL
-        "resistance_drop_321" BEL "resistance_drop_02" BEL
-        "resistance_drop_112" BEL "resistance_drop_212" BEL
-        "resistance_drop_36" BEL "resistance_drop_42" BEL "resistance_drop_52"
-        BEL "resistance_drop_62" BEL "resistance_drop_72" BEL
-        "resistance_drop_82" BEL "resistance_drop_92" BEL
-        "resistance_drop_102" BEL "resistance_drop_113" BEL
-        "resistance_drop_122" BEL "resistance_drop_132" BEL
-        "resistance_drop_142" BEL "resistance_drop_152" BEL
-        "resistance_drop_162" BEL "resistance_drop_172" BEL
-        "resistance_drop_182" BEL "resistance_drop_192" BEL
-        "resistance_drop_202" BEL "resistance_drop_213" BEL
-        "resistance_drop_222" BEL "resistance_drop_232" BEL
-        "resistance_drop_242" BEL "resistance_drop_252" BEL
-        "resistance_drop_262" BEL "resistance_drop_272" BEL
-        "resistance_drop_282" BEL "resistance_drop_292" BEL
-        "resistance_drop_302" BEL "resistance_drop_312" BEL
-        "resistance_drop_322" BEL "increment_0" BEL "increment_1" BEL
+        "resistance_drop_321" BEL "increment_0" BEL "increment_1" BEL
         "increment_2" BEL "increment_3" BEL "increment_4" BEL "increment_5"
         BEL "increment_6" BEL "increment_7" BEL "increment_8" BEL
         "increment_9" BEL "increment_10" BEL "increment_11" BEL "increment_12"
@@ -329,219 +165,219 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "increment_43" BEL "increment_44" BEL "increment_45" BEL
         "increment_46" BEL "increment_47" BEL "increment_48" BEL
         "increment_49" BEL "increment_50" BEL "increment_51" BEL
-        "increment_52" BEL "increment_01" BEL "increment_110" BEL
-        "increment_210" BEL "increment_310" BEL "increment_410" BEL
-        "increment_53" BEL "increment_61" BEL "increment_71" BEL
-        "increment_81" BEL "increment_91" BEL "increment_101" BEL
-        "increment_111" BEL "increment_121" BEL "increment_131" BEL
-        "increment_141" BEL "increment_151" BEL "increment_161" BEL
-        "increment_171" BEL "increment_181" BEL "increment_191" BEL
-        "increment_201" BEL "increment_211" BEL "increment_221" BEL
-        "increment_231" BEL "increment_241" BEL "increment_251" BEL
-        "increment_261" BEL "increment_271" BEL "increment_281" BEL
-        "increment_291" BEL "increment_301" BEL "increment_311" BEL
-        "increment_321" BEL "increment_331" BEL "increment_341" BEL
-        "increment_351" BEL "increment_361" BEL "increment_371" BEL
-        "increment_381" BEL "increment_391" BEL "increment_401" BEL
-        "increment_411" BEL "increment_421" BEL "increment_431" BEL
-        "increment_441" BEL "increment_451" BEL "increment_461" BEL
-        "increment_471" BEL "increment_481" BEL "increment_491" BEL
-        "increment_501" BEL "increment_511" BEL "increment_521" BEL
-        "increment_02" BEL "increment_112" BEL "increment_212" BEL
-        "increment_312" BEL "increment_412" BEL "increment_54" BEL
-        "increment_62" BEL "increment_72" BEL "increment_82" BEL
-        "increment_92" BEL "increment_102" BEL "increment_113" BEL
-        "increment_122" BEL "increment_132" BEL "increment_142" BEL
-        "increment_152" BEL "increment_162" BEL "increment_172" BEL
-        "increment_182" BEL "increment_192" BEL "increment_202" BEL
-        "increment_213" BEL "increment_222" BEL "increment_232" BEL
-        "increment_242" BEL "increment_252" BEL "increment_262" BEL
-        "increment_272" BEL "increment_282" BEL "increment_292" BEL
-        "increment_302" BEL "increment_313" BEL "increment_322" BEL
-        "increment_332" BEL "increment_342" BEL "increment_352" BEL
-        "increment_362" BEL "increment_372" BEL "increment_382" BEL
-        "increment_392" BEL "increment_402" BEL "increment_413" BEL
-        "increment_422" BEL "increment_432" BEL "increment_442" BEL
-        "increment_452" BEL "increment_462" BEL "increment_472" BEL
-        "increment_482" BEL "increment_492" BEL "increment_502" BEL
-        "increment_512" BEL "increment_522" BEL "resistance_drop_03" BEL
-        "resistance_drop_114" BEL "resistance_drop_214" BEL
-        "resistance_drop_37" BEL "resistance_drop_43" BEL "resistance_drop_53"
-        BEL "resistance_drop_63" BEL "resistance_drop_73" BEL
-        "resistance_drop_83" BEL "resistance_drop_93" BEL
-        "resistance_drop_103" BEL "resistance_drop_115" BEL
-        "resistance_drop_123" BEL "resistance_drop_133" BEL
-        "resistance_drop_143" BEL "resistance_drop_153" BEL
-        "resistance_drop_163" BEL "resistance_drop_173" BEL
-        "resistance_drop_183" BEL "resistance_drop_193" BEL
-        "resistance_drop_203" BEL "resistance_drop_215" BEL
-        "resistance_drop_223" BEL "resistance_drop_233" BEL
-        "resistance_drop_243" BEL "resistance_drop_253" BEL
-        "resistance_drop_263" BEL "resistance_drop_273" BEL
-        "resistance_drop_283" BEL "resistance_drop_293" BEL
-        "resistance_drop_303" BEL "resistance_drop_313" BEL
-        "resistance_drop_323" BEL "resistance_drop_04" BEL
-        "resistance_drop_116" BEL "resistance_drop_216" BEL
-        "resistance_drop_38" BEL "resistance_drop_44" BEL "resistance_drop_54"
-        BEL "resistance_drop_64" BEL "resistance_drop_74" BEL
-        "resistance_drop_84" BEL "resistance_drop_94" BEL
-        "resistance_drop_104" BEL "resistance_drop_117" BEL
-        "resistance_drop_124" BEL "resistance_drop_134" BEL
-        "resistance_drop_144" BEL "resistance_drop_154" BEL
-        "resistance_drop_164" BEL "resistance_drop_174" BEL
-        "resistance_drop_184" BEL "resistance_drop_194" BEL
-        "resistance_drop_204" BEL "resistance_drop_217" BEL
-        "resistance_drop_224" BEL "resistance_drop_234" BEL
-        "resistance_drop_244" BEL "resistance_drop_254" BEL
-        "resistance_drop_264" BEL "resistance_drop_274" BEL
-        "resistance_drop_284" BEL "resistance_drop_294" BEL
-        "resistance_drop_304" BEL "resistance_drop_314" BEL
-        "resistance_drop_324" BEL "increment_03" BEL "increment_114" BEL
-        "increment_214" BEL "increment_314" BEL "increment_414" BEL
-        "increment_55" BEL "increment_63" BEL "increment_73" BEL
-        "increment_83" BEL "increment_93" BEL "increment_103" BEL
-        "increment_115" BEL "increment_123" BEL "increment_133" BEL
-        "increment_143" BEL "increment_153" BEL "increment_163" BEL
-        "increment_173" BEL "increment_183" BEL "increment_193" BEL
-        "increment_203" BEL "increment_215" BEL "increment_223" BEL
-        "increment_233" BEL "increment_243" BEL "increment_253" BEL
-        "increment_263" BEL "increment_273" BEL "increment_283" BEL
-        "increment_293" BEL "increment_303" BEL "increment_315" BEL
-        "increment_323" BEL "increment_333" BEL "increment_343" BEL
-        "increment_353" BEL "increment_363" BEL "increment_373" BEL
-        "increment_383" BEL "increment_393" BEL "increment_403" BEL
-        "increment_415" BEL "increment_423" BEL "increment_433" BEL
-        "increment_443" BEL "increment_453" BEL "increment_463" BEL
-        "increment_473" BEL "increment_483" BEL "increment_493" BEL
-        "increment_503" BEL "increment_513" BEL "increment_523" BEL
-        "increment_04" BEL "increment_116" BEL "increment_216" BEL
-        "increment_316" BEL "increment_416" BEL "increment_56" BEL
-        "increment_64" BEL "increment_74" BEL "increment_84" BEL
-        "increment_94" BEL "increment_104" BEL "increment_117" BEL
-        "increment_124" BEL "increment_134" BEL "increment_144" BEL
-        "increment_154" BEL "increment_164" BEL "increment_174" BEL
-        "increment_184" BEL "increment_194" BEL "increment_204" BEL
-        "increment_217" BEL "increment_224" BEL "increment_234" BEL
-        "increment_244" BEL "increment_254" BEL "increment_264" BEL
-        "increment_274" BEL "increment_284" BEL "increment_294" BEL
-        "increment_304" BEL "increment_317" BEL "increment_324" BEL
-        "increment_334" BEL "increment_344" BEL "increment_354" BEL
-        "increment_364" BEL "increment_374" BEL "increment_384" BEL
-        "increment_394" BEL "increment_404" BEL "increment_417" BEL
-        "increment_424" BEL "increment_434" BEL "increment_444" BEL
-        "increment_454" BEL "increment_464" BEL "increment_474" BEL
-        "increment_484" BEL "increment_494" BEL "increment_504" BEL
-        "increment_514" BEL "increment_524" BEL "increment_05" BEL
-        "increment_118" BEL "increment_218" BEL "increment_318" BEL
-        "increment_418" BEL "increment_57" BEL "increment_65" BEL
-        "increment_75" BEL "increment_85" BEL "increment_95" BEL
-        "increment_105" BEL "increment_119" BEL "increment_125" BEL
-        "increment_135" BEL "increment_145" BEL "increment_155" BEL
-        "increment_165" BEL "increment_175" BEL "increment_185" BEL
-        "increment_195" BEL "increment_205" BEL "increment_219" BEL
-        "increment_225" BEL "increment_235" BEL "increment_245" BEL
-        "increment_255" BEL "increment_265" BEL "increment_275" BEL
-        "increment_285" BEL "increment_295" BEL "increment_305" BEL
-        "increment_319" BEL "increment_325" BEL "increment_335" BEL
-        "increment_345" BEL "increment_355" BEL "increment_365" BEL
-        "increment_375" BEL "increment_385" BEL "increment_395" BEL
-        "increment_405" BEL "increment_419" BEL "increment_425" BEL
-        "increment_435" BEL "increment_445" BEL "increment_455" BEL
-        "increment_465" BEL "increment_475" BEL "increment_485" BEL
-        "increment_495" BEL "increment_505" BEL "increment_515" BEL
-        "increment_525" BEL "u_inductor_de/phaseDE/resistance_drop<2>_2" BEL
+        "increment_52" BEL "resistance_drop_02" BEL "resistance_drop_112" BEL
+        "resistance_drop_212" BEL "resistance_drop_36" BEL
+        "resistance_drop_42" BEL "resistance_drop_52" BEL "resistance_drop_62"
+        BEL "resistance_drop_72" BEL "resistance_drop_82" BEL
+        "resistance_drop_92" BEL "resistance_drop_102" BEL
+        "resistance_drop_113" BEL "resistance_drop_122" BEL
+        "resistance_drop_132" BEL "resistance_drop_142" BEL
+        "resistance_drop_152" BEL "resistance_drop_162" BEL
+        "resistance_drop_172" BEL "resistance_drop_182" BEL
+        "resistance_drop_192" BEL "resistance_drop_202" BEL
+        "resistance_drop_213" BEL "resistance_drop_222" BEL
+        "resistance_drop_232" BEL "resistance_drop_242" BEL
+        "resistance_drop_252" BEL "resistance_drop_262" BEL
+        "resistance_drop_272" BEL "resistance_drop_282" BEL
+        "resistance_drop_292" BEL "resistance_drop_302" BEL
+        "resistance_drop_312" BEL "resistance_drop_322" BEL "increment_01" BEL
+        "increment_110" BEL "increment_210" BEL "increment_310" BEL
+        "increment_410" BEL "increment_53" BEL "increment_61" BEL
+        "increment_71" BEL "increment_81" BEL "increment_91" BEL
+        "increment_101" BEL "increment_111" BEL "increment_121" BEL
+        "increment_131" BEL "increment_141" BEL "increment_151" BEL
+        "increment_161" BEL "increment_171" BEL "increment_181" BEL
+        "increment_191" BEL "increment_201" BEL "increment_211" BEL
+        "increment_221" BEL "increment_231" BEL "increment_241" BEL
+        "increment_251" BEL "increment_261" BEL "increment_271" BEL
+        "increment_281" BEL "increment_291" BEL "increment_301" BEL
+        "increment_311" BEL "increment_321" BEL "increment_331" BEL
+        "increment_341" BEL "increment_351" BEL "increment_361" BEL
+        "increment_371" BEL "increment_381" BEL "increment_391" BEL
+        "increment_401" BEL "increment_411" BEL "increment_421" BEL
+        "increment_431" BEL "increment_441" BEL "increment_451" BEL
+        "increment_461" BEL "increment_471" BEL "increment_481" BEL
+        "increment_491" BEL "increment_501" BEL "increment_511" BEL
+        "increment_521" BEL "increment_02" BEL "increment_112" BEL
+        "increment_212" BEL "increment_312" BEL "increment_412" BEL
+        "increment_54" BEL "increment_62" BEL "increment_72" BEL
+        "increment_82" BEL "increment_92" BEL "increment_102" BEL
+        "increment_113" BEL "increment_122" BEL "increment_132" BEL
+        "increment_142" BEL "increment_152" BEL "increment_162" BEL
+        "increment_172" BEL "increment_182" BEL "increment_192" BEL
+        "increment_202" BEL "increment_213" BEL "increment_222" BEL
+        "increment_232" BEL "increment_242" BEL "increment_252" BEL
+        "increment_262" BEL "increment_272" BEL "increment_282" BEL
+        "increment_292" BEL "increment_302" BEL "increment_313" BEL
+        "increment_322" BEL "increment_332" BEL "increment_342" BEL
+        "increment_352" BEL "increment_362" BEL "increment_372" BEL
+        "increment_382" BEL "increment_392" BEL "increment_402" BEL
+        "increment_413" BEL "increment_422" BEL "increment_432" BEL
+        "increment_442" BEL "increment_452" BEL "increment_462" BEL
+        "increment_472" BEL "increment_482" BEL "increment_492" BEL
+        "increment_502" BEL "increment_512" BEL "increment_522" BEL
+        "resistance_drop_03" BEL "resistance_drop_114" BEL
+        "resistance_drop_214" BEL "resistance_drop_37" BEL
+        "resistance_drop_43" BEL "resistance_drop_53" BEL "resistance_drop_63"
+        BEL "resistance_drop_73" BEL "resistance_drop_83" BEL
+        "resistance_drop_93" BEL "resistance_drop_103" BEL
+        "resistance_drop_115" BEL "resistance_drop_123" BEL
+        "resistance_drop_133" BEL "resistance_drop_143" BEL
+        "resistance_drop_153" BEL "resistance_drop_163" BEL
+        "resistance_drop_173" BEL "resistance_drop_183" BEL
+        "resistance_drop_193" BEL "resistance_drop_203" BEL
+        "resistance_drop_215" BEL "resistance_drop_223" BEL
+        "resistance_drop_233" BEL "resistance_drop_243" BEL
+        "resistance_drop_253" BEL "resistance_drop_263" BEL
+        "resistance_drop_273" BEL "resistance_drop_283" BEL
+        "resistance_drop_293" BEL "resistance_drop_303" BEL
+        "resistance_drop_313" BEL "resistance_drop_323" BEL
+        "resistance_drop_04" BEL "resistance_drop_116" BEL
+        "resistance_drop_216" BEL "resistance_drop_38" BEL
+        "resistance_drop_44" BEL "resistance_drop_54" BEL "resistance_drop_64"
+        BEL "resistance_drop_74" BEL "resistance_drop_84" BEL
+        "resistance_drop_94" BEL "resistance_drop_104" BEL
+        "resistance_drop_117" BEL "resistance_drop_124" BEL
+        "resistance_drop_134" BEL "resistance_drop_144" BEL
+        "resistance_drop_154" BEL "resistance_drop_164" BEL
+        "resistance_drop_174" BEL "resistance_drop_184" BEL
+        "resistance_drop_194" BEL "resistance_drop_204" BEL
+        "resistance_drop_217" BEL "resistance_drop_224" BEL
+        "resistance_drop_234" BEL "resistance_drop_244" BEL
+        "resistance_drop_254" BEL "resistance_drop_264" BEL
+        "resistance_drop_274" BEL "resistance_drop_284" BEL
+        "resistance_drop_294" BEL "resistance_drop_304" BEL
+        "resistance_drop_314" BEL "resistance_drop_324" BEL "increment_03" BEL
+        "increment_114" BEL "increment_214" BEL "increment_314" BEL
+        "increment_414" BEL "increment_55" BEL "increment_63" BEL
+        "increment_73" BEL "increment_83" BEL "increment_93" BEL
+        "increment_103" BEL "increment_115" BEL "increment_123" BEL
+        "increment_133" BEL "increment_143" BEL "increment_153" BEL
+        "increment_163" BEL "increment_173" BEL "increment_183" BEL
+        "increment_193" BEL "increment_203" BEL "increment_215" BEL
+        "increment_223" BEL "increment_233" BEL "increment_243" BEL
+        "increment_253" BEL "increment_263" BEL "increment_273" BEL
+        "increment_283" BEL "increment_293" BEL "increment_303" BEL
+        "increment_315" BEL "increment_323" BEL "increment_333" BEL
+        "increment_343" BEL "increment_353" BEL "increment_363" BEL
+        "increment_373" BEL "increment_383" BEL "increment_393" BEL
+        "increment_403" BEL "increment_415" BEL "increment_423" BEL
+        "increment_433" BEL "increment_443" BEL "increment_453" BEL
+        "increment_463" BEL "increment_473" BEL "increment_483" BEL
+        "increment_493" BEL "increment_503" BEL "increment_513" BEL
+        "increment_523" BEL "increment_04" BEL "increment_116" BEL
+        "increment_216" BEL "increment_316" BEL "increment_416" BEL
+        "increment_56" BEL "increment_64" BEL "increment_74" BEL
+        "increment_84" BEL "increment_94" BEL "increment_104" BEL
+        "increment_117" BEL "increment_124" BEL "increment_134" BEL
+        "increment_144" BEL "increment_154" BEL "increment_164" BEL
+        "increment_174" BEL "increment_184" BEL "increment_194" BEL
+        "increment_204" BEL "increment_217" BEL "increment_224" BEL
+        "increment_234" BEL "increment_244" BEL "increment_254" BEL
+        "increment_264" BEL "increment_274" BEL "increment_284" BEL
+        "increment_294" BEL "increment_304" BEL "increment_317" BEL
+        "increment_324" BEL "increment_334" BEL "increment_344" BEL
+        "increment_354" BEL "increment_364" BEL "increment_374" BEL
+        "increment_384" BEL "increment_394" BEL "increment_404" BEL
+        "increment_417" BEL "increment_424" BEL "increment_434" BEL
+        "increment_444" BEL "increment_454" BEL "increment_464" BEL
+        "increment_474" BEL "increment_484" BEL "increment_494" BEL
+        "increment_504" BEL "increment_514" BEL "increment_524" BEL
+        "increment_05" BEL "increment_118" BEL "increment_218" BEL
+        "increment_318" BEL "increment_418" BEL "increment_57" BEL
+        "increment_65" BEL "increment_75" BEL "increment_85" BEL
+        "increment_95" BEL "increment_105" BEL "increment_119" BEL
+        "increment_125" BEL "increment_135" BEL "increment_145" BEL
+        "increment_155" BEL "increment_165" BEL "increment_175" BEL
+        "increment_185" BEL "increment_195" BEL "increment_205" BEL
+        "increment_219" BEL "increment_225" BEL "increment_235" BEL
+        "increment_245" BEL "increment_255" BEL "increment_265" BEL
+        "increment_275" BEL "increment_285" BEL "increment_295" BEL
+        "increment_305" BEL "increment_319" BEL "increment_325" BEL
+        "increment_335" BEL "increment_345" BEL "increment_355" BEL
+        "increment_365" BEL "increment_375" BEL "increment_385" BEL
+        "increment_395" BEL "increment_405" BEL "increment_419" BEL
+        "increment_425" BEL "increment_435" BEL "increment_445" BEL
+        "increment_455" BEL "increment_465" BEL "increment_475" BEL
+        "increment_485" BEL "increment_495" BEL "increment_505" BEL
+        "increment_515" BEL "increment_525" BEL
         "u_inductor_de/phaseDE/resistance_drop<2>_0" BEL
         "u_inductor_de/phaseDE/resistance_drop<2>_1" BEL
-        "u_inductor_de/phaseDE/resistance_drop<2>_5" BEL
+        "u_inductor_de/phaseDE/resistance_drop<2>_2" BEL
         "u_inductor_de/phaseDE/resistance_drop<2>_3" BEL
-        "u_inductor_de/phaseDE/resistance_drop<2>_4" BEL
         "u_inductor_de/phaseDE/resistance_drop<2>_6" BEL
-        "u_inductor_de/phaseDE/resistance_drop<2>_7" BEL
-        "u_inductor_de/phaseDE/resistance_drop<2>_10" BEL
-        "u_inductor_de/phaseDE/resistance_drop<2>_8" BEL
+        "u_inductor_de/phaseDE/resistance_drop<2>_4" BEL
+        "u_inductor_de/phaseDE/resistance_drop<2>_5" BEL
         "u_inductor_de/phaseDE/resistance_drop<2>_9" BEL
-        "u_inductor_de/phaseDE/resistance_drop<2>_11" BEL
+        "u_inductor_de/phaseDE/resistance_drop<2>_7" BEL
+        "u_inductor_de/phaseDE/resistance_drop<2>_8" BEL
         "u_inductor_de/phaseDE/resistance_drop<2>_12" BEL
+        "u_inductor_de/phaseDE/resistance_drop<2>_10" BEL
+        "u_inductor_de/phaseDE/resistance_drop<2>_11" BEL
         "u_inductor_de/phaseDE/resistance_drop<2>_15" BEL
         "u_inductor_de/phaseDE/resistance_drop<2>_13" BEL
         "u_inductor_de/phaseDE/resistance_drop<2>_14" BEL
+        "u_inductor_de/phaseDE/resistance_drop<2>_18" BEL
         "u_inductor_de/phaseDE/resistance_drop<2>_16" BEL
         "u_inductor_de/phaseDE/resistance_drop<2>_17" BEL
-        "u_inductor_de/phaseDE/resistance_drop<2>_20" BEL
-        "u_inductor_de/phaseDE/resistance_drop<2>_18" BEL
-        "u_inductor_de/phaseDE/resistance_drop<2>_19" BEL
         "u_inductor_de/phaseDE/resistance_drop<2>_21" BEL
-        "u_inductor_de/phaseDE/resistance_drop<2>_22" BEL
-        "u_inductor_de/phaseDE/resistance_drop<2>_25" BEL
-        "u_inductor_de/phaseDE/resistance_drop<2>_23" BEL
+        "u_inductor_de/phaseDE/resistance_drop<2>_19" BEL
+        "u_inductor_de/phaseDE/resistance_drop<2>_20" BEL
         "u_inductor_de/phaseDE/resistance_drop<2>_24" BEL
+        "u_inductor_de/phaseDE/resistance_drop<2>_22" BEL
+        "u_inductor_de/phaseDE/resistance_drop<2>_23" BEL
+        "u_inductor_de/phaseDE/resistance_drop<2>_25" BEL
         "u_inductor_de/phaseDE/resistance_drop<2>_26" BEL
         "u_inductor_de/phaseDE/resistance_drop<2>_27" BEL
-        "u_inductor_de/phaseDE/resistance_drop<2>_30" BEL
         "u_inductor_de/phaseDE/resistance_drop<2>_28" BEL
-        "u_inductor_de/phaseDE/resistance_drop<2>_29" BEL
         "u_inductor_de/phaseDE/resistance_drop<2>_31" BEL
-        "u_inductor_de/phaseDE/resistance_drop<2>_32" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_0" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_1" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_2" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_3" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_4" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_5" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_6" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_7" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_8" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_9" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_10" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_11" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_12" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_13" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_14" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_15" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_16" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_17" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_18" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_19" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_20" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_21" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_22" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_23" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_24" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_25" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_26" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_27" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_28" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_29" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_30" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_31" BEL
-        "u_back_emf_3/mag_BackEMF3_S33_Q17_32" BEL
-        "u_back_emf_3/neg_speed_S18_Q2_0" BEL
-        "u_back_emf_3/neg_speed_S18_Q2_1" BEL
-        "u_back_emf_3/neg_speed_S18_Q2_2" BEL
-        "u_back_emf_3/neg_speed_S18_Q2_3" BEL
-        "u_back_emf_3/neg_speed_S18_Q2_4" BEL
-        "u_back_emf_3/neg_speed_S18_Q2_5" BEL
-        "u_back_emf_3/neg_speed_S18_Q2_6" BEL
-        "u_back_emf_3/neg_speed_S18_Q2_7" BEL
-        "u_back_emf_3/neg_speed_S18_Q2_8" BEL
-        "u_back_emf_3/neg_speed_S18_Q2_9" BEL
-        "u_back_emf_3/neg_speed_S18_Q2_10" BEL
-        "u_back_emf_3/neg_speed_S18_Q2_11" BEL
-        "u_back_emf_3/neg_speed_S18_Q2_12" BEL
-        "u_back_emf_3/neg_speed_S18_Q2_13" BEL
-        "u_back_emf_3/neg_speed_S18_Q2_14" BEL
-        "u_back_emf_3/neg_speed_S18_Q2_15" BEL
-        "u_back_emf_3/neg_speed_S18_Q2_16" BEL "drop_pair_0" BEL "drop_pair_1"
-        BEL "drop_pair_2" BEL "drop_pair_3" BEL "drop_pair_4" BEL
-        "drop_pair_5" BEL "drop_pair_6" BEL "drop_pair_7" BEL "drop_pair_8"
-        BEL "drop_pair_9" BEL "drop_pair_10" BEL "drop_pair_11" BEL
-        "drop_pair_12" BEL "drop_pair_13" BEL "drop_pair_14" BEL
+        "u_inductor_de/phaseDE/resistance_drop<2>_29" BEL
+        "u_inductor_de/phaseDE/resistance_drop<2>_30" BEL
+        "u_inductor_de/phaseDE/resistance_drop<2>_34" BEL "drop_pair_0" BEL
+        "drop_pair_1" BEL "drop_pair_2" BEL "drop_pair_3" BEL "drop_pair_4"
+        BEL "drop_pair_5" BEL "drop_pair_6" BEL "drop_pair_7" BEL
+        "drop_pair_8" BEL "drop_pair_9" BEL "drop_pair_10" BEL "drop_pair_11"
+        BEL "drop_pair_12" BEL "drop_pair_13" BEL "drop_pair_14" BEL
         "drop_pair_15" BEL "drop_pair_16" BEL "drop_pair_17" BEL
         "drop_pair_18" BEL "drop_pair_19" BEL "drop_pair_20" BEL
         "drop_pair_21" BEL "drop_pair_22" BEL "drop_pair_23" BEL
         "drop_pair_24" BEL "drop_pair_25" BEL "drop_pair_26" BEL
         "drop_pair_27" BEL "drop_pair_28" BEL "drop_pair_29" BEL
         "drop_pair_30" BEL "drop_pair_31" BEL "drop_pair_32" BEL
+        "drop_pair<2>_34" BEL "drop_pair<2>_33" BEL "drop_pair<2>_32" BEL
+        "drop_pair<2>_31" BEL "drop_pair<2>_30" BEL "drop_pair<2>_29" BEL
+        "drop_pair<2>_28" BEL "drop_pair<2>_27" BEL "drop_pair<2>_26" BEL
+        "drop_pair<2>_25" BEL "drop_pair<2>_24" BEL "drop_pair<2>_23" BEL
+        "drop_pair<2>_22" BEL "drop_pair<2>_21" BEL "drop_pair<2>_20" BEL
+        "drop_pair<2>_19" BEL "drop_pair<2>_18" BEL "drop_pair<2>_17" BEL
+        "drop_pair<2>_16" BEL "drop_pair<2>_15" BEL "drop_pair<2>_14" BEL
+        "drop_pair<2>_13" BEL "drop_pair<2>_12" BEL "drop_pair<2>_11" BEL
+        "drop_pair<2>_10" BEL "drop_pair<2>_9" BEL "drop_pair<2>_8" BEL
+        "drop_pair<2>_7" BEL "drop_pair<2>_6" BEL "drop_pair<2>_5" BEL
+        "drop_pair<2>_4" BEL "drop_pair<2>_3" BEL "drop_pair<2>_2" BEL
+        "drop_pair<2>_1" BEL "drop_pair<1>_34" BEL "drop_pair<1>_33" BEL
+        "drop_pair<1>_32" BEL "drop_pair<1>_31" BEL "drop_pair<1>_30" BEL
+        "drop_pair<1>_29" BEL "drop_pair<1>_28" BEL "drop_pair<1>_27" BEL
+        "drop_pair<1>_26" BEL "drop_pair<1>_25" BEL "drop_pair<1>_24" BEL
+        "drop_pair<1>_23" BEL "drop_pair<1>_22" BEL "drop_pair<1>_21" BEL
+        "drop_pair<1>_20" BEL "drop_pair<1>_19" BEL "drop_pair<1>_18" BEL
+        "drop_pair<1>_17" BEL "drop_pair<1>_16" BEL "drop_pair<1>_15" BEL
+        "drop_pair<1>_14" BEL "drop_pair<1>_13" BEL "drop_pair<1>_12" BEL
+        "drop_pair<1>_11" BEL "drop_pair<1>_10" BEL "drop_pair<1>_9" BEL
+        "drop_pair<1>_8" BEL "drop_pair<1>_7" BEL "drop_pair<1>_6" BEL
+        "drop_pair<1>_5" BEL "drop_pair<1>_4" BEL "drop_pair<1>_3" BEL
+        "drop_pair<1>_2" BEL "drop_pair<1>_1" BEL "drop_pair<0>_34" BEL
+        "drop_pair<0>_33" BEL "drop_pair<0>_32" BEL "drop_pair<0>_31" BEL
+        "drop_pair<0>_30" BEL "drop_pair<0>_29" BEL "drop_pair<0>_28" BEL
+        "drop_pair<0>_27" BEL "drop_pair<0>_26" BEL "drop_pair<0>_25" BEL
+        "drop_pair<0>_24" BEL "drop_pair<0>_23" BEL "drop_pair<0>_22" BEL
+        "drop_pair<0>_21" BEL "drop_pair<0>_20" BEL "drop_pair<0>_19" BEL
+        "drop_pair<0>_18" BEL "drop_pair<0>_17" BEL "drop_pair<0>_16" BEL
+        "drop_pair<0>_15" BEL "drop_pair<0>_14" BEL "drop_pair<0>_13" BEL
+        "drop_pair<0>_12" BEL "drop_pair<0>_11" BEL "drop_pair<0>_10" BEL
+        "drop_pair<0>_9" BEL "drop_pair<0>_8" BEL "drop_pair<0>_7" BEL
+        "drop_pair<0>_6" BEL "drop_pair<0>_5" BEL "drop_pair<0>_4" BEL
+        "drop_pair<0>_3" BEL "drop_pair<0>_2" BEL "drop_pair<0>_1" BEL
         "u_inductor/accumulator_2_0" BEL "u_inductor/accumulator_2_1" BEL
         "u_inductor/accumulator_2_2" BEL "u_inductor/accumulator_2_3" BEL
         "u_inductor/accumulator_2_4" BEL "u_inductor/accumulator_2_5" BEL
@@ -621,8 +457,30 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "u_inductor/accumulator_2_152" BEL "u_inductor/accumulator_2_153" BEL
         "u_inductor/accumulator_2_154" BEL "u_inductor/accumulator_2_155" BEL
         "u_inductor/accumulator_2_156" BEL "u_inductor/accumulator_2_157" BEL
-        "u_inductor/accumulator_2_158" BEL
-        "u_inductor_de/phaseDE/accumulator_2_0" BEL
+        "u_inductor/accumulator_2_158" BEL "drop_pair<1>_341" BEL
+        "drop_pair<1>_331" BEL "drop_pair<1>_321" BEL "drop_pair<1>_311" BEL
+        "drop_pair<1>_301" BEL "drop_pair<1>_291" BEL "drop_pair<1>_281" BEL
+        "drop_pair<1>_271" BEL "drop_pair<1>_261" BEL "drop_pair<1>_251" BEL
+        "drop_pair<1>_241" BEL "drop_pair<1>_231" BEL "drop_pair<1>_221" BEL
+        "drop_pair<1>_211" BEL "drop_pair<1>_201" BEL "drop_pair<1>_191" BEL
+        "drop_pair<1>_181" BEL "drop_pair<1>_171" BEL "drop_pair<1>_161" BEL
+        "drop_pair<1>_151" BEL "drop_pair<1>_141" BEL "drop_pair<1>_131" BEL
+        "drop_pair<1>_121" BEL "drop_pair<1>_111" BEL "drop_pair<1>_101" BEL
+        "drop_pair<1>_91" BEL "drop_pair<1>_81" BEL "drop_pair<1>_71" BEL
+        "drop_pair<1>_61" BEL "drop_pair<1>_51" BEL "drop_pair<1>_41" BEL
+        "drop_pair<1>_35" BEL "drop_pair<1>_210" BEL "drop_pair<1>_110" BEL
+        "drop_pair<0>_341" BEL "drop_pair<0>_331" BEL "drop_pair<0>_321" BEL
+        "drop_pair<0>_311" BEL "drop_pair<0>_301" BEL "drop_pair<0>_291" BEL
+        "drop_pair<0>_281" BEL "drop_pair<0>_271" BEL "drop_pair<0>_261" BEL
+        "drop_pair<0>_251" BEL "drop_pair<0>_241" BEL "drop_pair<0>_231" BEL
+        "drop_pair<0>_221" BEL "drop_pair<0>_211" BEL "drop_pair<0>_201" BEL
+        "drop_pair<0>_191" BEL "drop_pair<0>_181" BEL "drop_pair<0>_171" BEL
+        "drop_pair<0>_161" BEL "drop_pair<0>_151" BEL "drop_pair<0>_141" BEL
+        "drop_pair<0>_131" BEL "drop_pair<0>_121" BEL "drop_pair<0>_111" BEL
+        "drop_pair<0>_101" BEL "drop_pair<0>_91" BEL "drop_pair<0>_81" BEL
+        "drop_pair<0>_71" BEL "drop_pair<0>_61" BEL "drop_pair<0>_51" BEL
+        "drop_pair<0>_41" BEL "drop_pair<0>_35" BEL "drop_pair<0>_210" BEL
+        "drop_pair<0>_110" BEL "u_inductor_de/phaseDE/accumulator_2_0" BEL
         "u_inductor_de/phaseDE/accumulator_2_1" BEL
         "u_inductor_de/phaseDE/accumulator_2_2" BEL
         "u_inductor_de/phaseDE/accumulator_2_3" BEL
@@ -962,38 +820,20 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "u_inductor_de/phaseDE/current_sample_2_66" BEL
         "u_inductor_de/phaseDE/current_sample_2_67" BEL
         "u_inductor_de/phaseDE/current_sample_2_68" BEL
-        "u_inductor_de/phaseDE/current_sample_2_69" BEL
-        "u_back_emf_3/mul_a1_0" BEL "u_back_emf_3/mul_a1_1" BEL
-        "u_back_emf_3/mul_a1_2" BEL "u_back_emf_3/mul_a1_3" BEL
-        "u_back_emf_3/mul_a1_4" BEL "u_back_emf_3/mul_a1_5" BEL
-        "u_back_emf_3/mul_a1_6" BEL "u_back_emf_3/mul_a1_7" BEL
-        "u_back_emf_3/mul_a1_8" BEL "u_back_emf_3/mul_a1_9" BEL
-        "u_back_emf_3/mul_a1_10" BEL "u_back_emf_3/mul_a1_11" BEL
-        "u_back_emf_3/mul_a1_12" BEL "u_back_emf_3/mul_a1_13" BEL
-        "u_back_emf_3/mul_a1_14" BEL "u_back_emf_3/mul_a1_15" BEL
-        "u_back_emf_3/mul_a1_16" BEL "u_back_emf_3/mul_a1_17" BEL
-        "emf_sum<2>_34" BEL "emf_sum<2>_33" BEL "emf_sum<2>_32" BEL
-        "emf_sum<2>_31" BEL "emf_sum<2>_30" BEL "emf_sum<2>_29" BEL
-        "emf_sum<2>_28" BEL "emf_sum<2>_27" BEL "emf_sum<2>_26" BEL
-        "emf_sum<2>_25" BEL "emf_sum<2>_24" BEL "emf_sum<2>_23" BEL
-        "emf_sum<2>_22" BEL "emf_sum<2>_21" BEL "emf_sum<2>_20" BEL
-        "emf_sum<2>_19" BEL "emf_sum<2>_18" BEL "emf_sum<2>_17" BEL
-        "emf_sum<2>_16" BEL "emf_sum<2>_15" BEL "emf_sum<2>_14" BEL
-        "emf_sum<2>_13" BEL "emf_sum<2>_12" BEL "emf_sum<2>_11" BEL
-        "emf_sum<2>_10" BEL "emf_sum<2>_9" BEL "emf_sum<2>_8" BEL
-        "emf_sum<2>_7" BEL "emf_sum<2>_6" BEL "emf_sum<2>_5" BEL
-        "emf_sum<2>_4" BEL "emf_sum<2>_3" BEL "emf_sum<2>_2" BEL
-        "emf_sum<2>_1" BEL "emf_sum<2>_0" BEL "u_back_emf_3/mul_b1_0" BEL
-        "u_back_emf_3/mul_b1_1" BEL "u_back_emf_3/mul_b1_2" BEL
-        "u_back_emf_3/mul_b1_3" BEL "u_back_emf_3/mul_b1_4" BEL
-        "u_back_emf_3/mul_b1_5" BEL "u_back_emf_3/mul_b1_6" BEL
-        "u_back_emf_3/mul_b1_7" BEL "u_back_emf_3/mul_b1_8" BEL
-        "u_back_emf_3/mul_b1_9" BEL "u_back_emf_3/mul_b1_10" BEL
-        "u_back_emf_3/mul_b1_11" BEL "u_back_emf_3/mul_b1_12" BEL
-        "u_back_emf_3/mul_b1_13" BEL "u_back_emf_3/mul_b1_14" BEL
-        "u_back_emf_3/mul_b1_15" BEL "u_back_emf_3/mul_b1_16" BEL
-        "u_back_emf_3/mul_b1_17" BEL "neutral_voltage/diff_stage1_S36_Q17_0"
-        BEL "neutral_voltage/diff_stage1_S36_Q17_1" BEL
+        "u_inductor_de/phaseDE/current_sample_2_69" BEL "emf_sum<2>_34" BEL
+        "emf_sum<2>_33" BEL "emf_sum<2>_32" BEL "emf_sum<2>_31" BEL
+        "emf_sum<2>_30" BEL "emf_sum<2>_29" BEL "emf_sum<2>_28" BEL
+        "emf_sum<2>_27" BEL "emf_sum<2>_26" BEL "emf_sum<2>_25" BEL
+        "emf_sum<2>_24" BEL "emf_sum<2>_23" BEL "emf_sum<2>_22" BEL
+        "emf_sum<2>_21" BEL "emf_sum<2>_20" BEL "emf_sum<2>_19" BEL
+        "emf_sum<2>_18" BEL "emf_sum<2>_17" BEL "emf_sum<2>_16" BEL
+        "emf_sum<2>_15" BEL "emf_sum<2>_14" BEL "emf_sum<2>_13" BEL
+        "emf_sum<2>_12" BEL "emf_sum<2>_11" BEL "emf_sum<2>_10" BEL
+        "emf_sum<2>_9" BEL "emf_sum<2>_8" BEL "emf_sum<2>_7" BEL
+        "emf_sum<2>_6" BEL "emf_sum<2>_5" BEL "emf_sum<2>_4" BEL
+        "emf_sum<2>_3" BEL "emf_sum<2>_2" BEL "emf_sum<2>_1" BEL
+        "emf_sum<2>_0" BEL "neutral_voltage/diff_stage1_S36_Q17_0" BEL
+        "neutral_voltage/diff_stage1_S36_Q17_1" BEL
         "neutral_voltage/diff_stage1_S36_Q17_2" BEL
         "neutral_voltage/diff_stage1_S36_Q17_3" BEL
         "neutral_voltage/diff_stage1_S36_Q17_4" BEL
@@ -1027,281 +867,76 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "neutral_voltage/diff_stage1_S36_Q17_32" BEL
         "neutral_voltage/diff_stage1_S36_Q17_33" BEL
         "neutral_voltage/diff_stage1_S36_Q17_34" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_0" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_1" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_2" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_3" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_4" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_5" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_6" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_7" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_8" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_9" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_10" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_11" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_12" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_13" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_14" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_15" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_16" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_17" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_18" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_19" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_20" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_21" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_22" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_23" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_24" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_25" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_26" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_27" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_28" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_29" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_30" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_31" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_32" BEL
-        "u_back_emf_3/phase_hi_S34_Q17_33" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_0" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_1" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_2" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_3" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_4" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_5" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_6" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_7" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_8" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_9" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_10" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_11" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_12" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_13" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_14" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_15" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_16" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_17" BEL
-        "u_back_emf_3/phase_lo_S19_Q17_18" BEL "neutral_voltage/U_N_S35_Q17_0"
-        BEL "neutral_voltage/U_N_S35_Q17_1" BEL
-        "neutral_voltage/U_N_S35_Q17_2" BEL "neutral_voltage/U_N_S35_Q17_3"
-        BEL "neutral_voltage/U_N_S35_Q17_4" BEL
-        "neutral_voltage/U_N_S35_Q17_5" BEL "neutral_voltage/U_N_S35_Q17_6"
-        BEL "neutral_voltage/U_N_S35_Q17_7" BEL
-        "neutral_voltage/U_N_S35_Q17_8" BEL "neutral_voltage/U_N_S35_Q17_9"
-        BEL "neutral_voltage/U_N_S35_Q17_10" BEL
-        "neutral_voltage/U_N_S35_Q17_11" BEL "neutral_voltage/U_N_S35_Q17_12"
-        BEL "neutral_voltage/U_N_S35_Q17_13" BEL
-        "neutral_voltage/U_N_S35_Q17_14" BEL "neutral_voltage/U_N_S35_Q17_15"
-        BEL "neutral_voltage/U_N_S35_Q17_16" BEL
-        "neutral_voltage/U_N_S35_Q17_17" BEL "neutral_voltage/U_N_S35_Q17_18"
-        BEL "neutral_voltage/U_N_S35_Q17_19" BEL
-        "neutral_voltage/U_N_S35_Q17_20" BEL "neutral_voltage/U_N_S35_Q17_21"
-        BEL "neutral_voltage/U_N_S35_Q17_22" BEL
-        "neutral_voltage/U_N_S35_Q17_23" BEL "neutral_voltage/U_N_S35_Q17_24"
-        BEL "neutral_voltage/U_N_S35_Q17_25" BEL
-        "neutral_voltage/U_N_S35_Q17_26" BEL "neutral_voltage/U_N_S35_Q17_27"
-        BEL "neutral_voltage/U_N_S35_Q17_28" BEL
-        "neutral_voltage/U_N_S35_Q17_29" BEL "neutral_voltage/U_N_S35_Q17_30"
-        BEL "neutral_voltage/U_N_S35_Q17_31" BEL
-        "neutral_voltage/U_N_S35_Q17_32" BEL "neutral_voltage/U_N_S35_Q17_33"
-        BEL "neutral_voltage/U_N_S35_Q17_34" BEL "u_back_emf_3/eE_3_S35_Q17_0"
-        BEL "u_back_emf_3/eE_3_S35_Q17_1" BEL "u_back_emf_3/eE_3_S35_Q17_2"
-        BEL "u_back_emf_3/eE_3_S35_Q17_3" BEL "u_back_emf_3/eE_3_S35_Q17_4"
-        BEL "u_back_emf_3/eE_3_S35_Q17_5" BEL "u_back_emf_3/eE_3_S35_Q17_6"
-        BEL "u_back_emf_3/eE_3_S35_Q17_7" BEL "u_back_emf_3/eE_3_S35_Q17_8"
-        BEL "u_back_emf_3/eE_3_S35_Q17_9" BEL "u_back_emf_3/eE_3_S35_Q17_10"
-        BEL "u_back_emf_3/eE_3_S35_Q17_11" BEL "u_back_emf_3/eE_3_S35_Q17_12"
-        BEL "u_back_emf_3/eE_3_S35_Q17_13" BEL "u_back_emf_3/eE_3_S35_Q17_14"
-        BEL "u_back_emf_3/eE_3_S35_Q17_15" BEL "u_back_emf_3/eE_3_S35_Q17_16"
-        BEL "u_back_emf_3/eE_3_S35_Q17_17" BEL "u_back_emf_3/eE_3_S35_Q17_18"
-        BEL "u_back_emf_3/eE_3_S35_Q17_19" BEL "u_back_emf_3/eE_3_S35_Q17_20"
-        BEL "u_back_emf_3/eE_3_S35_Q17_21" BEL "u_back_emf_3/eE_3_S35_Q17_22"
-        BEL "u_back_emf_3/eE_3_S35_Q17_23" BEL "u_back_emf_3/eE_3_S35_Q17_24"
-        BEL "u_back_emf_3/eE_3_S35_Q17_25" BEL "u_back_emf_3/eE_3_S35_Q17_26"
-        BEL "u_back_emf_3/eE_3_S35_Q17_27" BEL "u_back_emf_3/eE_3_S35_Q17_28"
-        BEL "u_back_emf_3/eE_3_S35_Q17_29" BEL "u_back_emf_3/eE_3_S35_Q17_30"
-        BEL "u_back_emf_3/eE_3_S35_Q17_31" BEL "u_back_emf_3/eE_3_S35_Q17_32"
-        BEL "u_back_emf_3/eE_3_S35_Q17_33" BEL "u_back_emf_3/eE_3_S35_Q17_34"
-        BEL "u_back_emf_3/TMP_eC_3_S35_Q17_0" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_1" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_2" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_3" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_4" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_5" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_6" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_7" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_8" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_9" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_10" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_11" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_12" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_13" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_14" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_15" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_16" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_17" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_18" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_19" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_20" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_21" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_22" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_23" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_24" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_25" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_26" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_27" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_28" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_29" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_30" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_31" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_32" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_33" BEL
-        "u_back_emf_3/TMP_eC_3_S35_Q17_34" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_0" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_1" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_2" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_3" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_4" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_5" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_6" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_7" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_8" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_9" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_10" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_11" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_12" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_13" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_14" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_15" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_16" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_17" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_18" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_19" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_20" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_21" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_22" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_23" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_24" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_25" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_26" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_27" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_28" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_29" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_30" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_31" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_32" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_33" BEL
-        "u_back_emf_3/TMP_eD_3_S35_Q17_34" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_0" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_1" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_2" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_3" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_4" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_5" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_6" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_7" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_8" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_9" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_10" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_11" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_12" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_13" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_14" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_15" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_16" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_17" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_18" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_19" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_20" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_21" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_22" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_23" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_24" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_25" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_26" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_27" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_28" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_29" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_30" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_31" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_32" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_33" BEL
-        "u_back_emf_3/TMP_eB_3_S35_Q17_34" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_0" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_1" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_2" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_3" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_4" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_5" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_6" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_7" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_8" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_9" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_10" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_11" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_12" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_13" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_14" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_15" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_16" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_17" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_18" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_19" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_20" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_21" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_22" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_23" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_24" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_25" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_26" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_27" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_28" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_29" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_30" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_31" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_32" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_33" BEL
-        "u_back_emf_3/TMP_eA_3_S35_Q17_34" BEL "voltage_pair<0>_34" BEL
-        "voltage_pair<0>_33" BEL "voltage_pair<0>_32" BEL "voltage_pair<0>_31"
-        BEL "voltage_pair<0>_30" BEL "voltage_pair<0>_29" BEL
-        "voltage_pair<0>_28" BEL "voltage_pair<0>_27" BEL "voltage_pair<0>_26"
-        BEL "voltage_pair<0>_25" BEL "voltage_pair<0>_24" BEL
-        "voltage_pair<0>_23" BEL "voltage_pair<0>_22" BEL "voltage_pair<0>_21"
-        BEL "voltage_pair<0>_20" BEL "voltage_pair<0>_19" BEL
-        "voltage_pair<0>_18" BEL "voltage_pair<0>_17" BEL "voltage_pair<0>_16"
-        BEL "voltage_pair<0>_15" BEL "voltage_pair<0>_14" BEL
-        "voltage_pair<0>_13" BEL "voltage_pair<0>_12" BEL "voltage_pair<0>_11"
-        BEL "voltage_pair<0>_10" BEL "voltage_pair<0>_9" BEL
-        "voltage_pair<0>_8" BEL "voltage_pair<0>_7" BEL "voltage_pair<0>_6"
-        BEL "voltage_pair<0>_5" BEL "voltage_pair<0>_4" BEL
-        "voltage_pair<0>_3" BEL "voltage_pair<0>_2" BEL "voltage_pair<0>_1"
-        BEL "voltage_pair<0>_0" BEL "voltage_pair<2>_34" BEL
-        "voltage_pair<2>_33" BEL "voltage_pair<2>_32" BEL "voltage_pair<2>_31"
-        BEL "voltage_pair<2>_30" BEL "voltage_pair<2>_29" BEL
-        "voltage_pair<2>_28" BEL "voltage_pair<2>_27" BEL "voltage_pair<2>_26"
-        BEL "voltage_pair<2>_25" BEL "voltage_pair<2>_24" BEL
-        "voltage_pair<2>_23" BEL "voltage_pair<2>_22" BEL "voltage_pair<2>_21"
-        BEL "voltage_pair<2>_20" BEL "voltage_pair<2>_19" BEL
-        "voltage_pair<2>_18" BEL "voltage_pair<2>_17" BEL "voltage_pair<2>_16"
-        BEL "voltage_pair<2>_15" BEL "voltage_pair<2>_14" BEL
-        "voltage_pair<2>_13" BEL "voltage_pair<2>_12" BEL "voltage_pair<2>_11"
-        BEL "voltage_pair<2>_10" BEL "voltage_pair<2>_9" BEL
-        "voltage_pair<2>_8" BEL "voltage_pair<2>_7" BEL "voltage_pair<2>_6"
-        BEL "voltage_pair<2>_5" BEL "voltage_pair<2>_4" BEL
-        "voltage_pair<2>_3" BEL "voltage_pair<2>_2" BEL "voltage_pair<2>_1"
-        BEL "voltage_pair<2>_0" BEL "voltage_pair<1>_34" BEL
-        "voltage_pair<1>_33" BEL "voltage_pair<1>_32" BEL "voltage_pair<1>_31"
-        BEL "voltage_pair<1>_30" BEL "voltage_pair<1>_29" BEL
-        "voltage_pair<1>_28" BEL "voltage_pair<1>_27" BEL "voltage_pair<1>_26"
-        BEL "voltage_pair<1>_25" BEL "voltage_pair<1>_24" BEL
-        "voltage_pair<1>_23" BEL "voltage_pair<1>_22" BEL "voltage_pair<1>_21"
-        BEL "voltage_pair<1>_20" BEL "voltage_pair<1>_19" BEL
-        "voltage_pair<1>_18" BEL "voltage_pair<1>_17" BEL "voltage_pair<1>_16"
-        BEL "voltage_pair<1>_15" BEL "voltage_pair<1>_14" BEL
-        "voltage_pair<1>_13" BEL "voltage_pair<1>_12" BEL "voltage_pair<1>_11"
-        BEL "voltage_pair<1>_10" BEL "voltage_pair<1>_9" BEL
-        "voltage_pair<1>_8" BEL "voltage_pair<1>_7" BEL "voltage_pair<1>_6"
-        BEL "voltage_pair<1>_5" BEL "voltage_pair<1>_4" BEL
-        "voltage_pair<1>_3" BEL "voltage_pair<1>_2" BEL "voltage_pair<1>_1"
-        BEL "voltage_pair<1>_0" BEL "voltage_pair<1>_231" BEL
+        "neutral_voltage/U_N_S35_Q17_0" BEL "neutral_voltage/U_N_S35_Q17_1"
+        BEL "neutral_voltage/U_N_S35_Q17_2" BEL
+        "neutral_voltage/U_N_S35_Q17_3" BEL "neutral_voltage/U_N_S35_Q17_4"
+        BEL "neutral_voltage/U_N_S35_Q17_5" BEL
+        "neutral_voltage/U_N_S35_Q17_6" BEL "neutral_voltage/U_N_S35_Q17_7"
+        BEL "neutral_voltage/U_N_S35_Q17_8" BEL
+        "neutral_voltage/U_N_S35_Q17_9" BEL "neutral_voltage/U_N_S35_Q17_10"
+        BEL "neutral_voltage/U_N_S35_Q17_11" BEL
+        "neutral_voltage/U_N_S35_Q17_12" BEL "neutral_voltage/U_N_S35_Q17_13"
+        BEL "neutral_voltage/U_N_S35_Q17_14" BEL
+        "neutral_voltage/U_N_S35_Q17_15" BEL "neutral_voltage/U_N_S35_Q17_16"
+        BEL "neutral_voltage/U_N_S35_Q17_17" BEL
+        "neutral_voltage/U_N_S35_Q17_18" BEL "neutral_voltage/U_N_S35_Q17_19"
+        BEL "neutral_voltage/U_N_S35_Q17_20" BEL
+        "neutral_voltage/U_N_S35_Q17_21" BEL "neutral_voltage/U_N_S35_Q17_22"
+        BEL "neutral_voltage/U_N_S35_Q17_23" BEL
+        "neutral_voltage/U_N_S35_Q17_24" BEL "neutral_voltage/U_N_S35_Q17_25"
+        BEL "neutral_voltage/U_N_S35_Q17_26" BEL
+        "neutral_voltage/U_N_S35_Q17_27" BEL "neutral_voltage/U_N_S35_Q17_28"
+        BEL "neutral_voltage/U_N_S35_Q17_29" BEL
+        "neutral_voltage/U_N_S35_Q17_30" BEL "neutral_voltage/U_N_S35_Q17_31"
+        BEL "neutral_voltage/U_N_S35_Q17_32" BEL
+        "neutral_voltage/U_N_S35_Q17_33" BEL "neutral_voltage/U_N_S35_Q17_34"
+        BEL "voltage_pair<2>_34" BEL "voltage_pair<2>_33" BEL
+        "voltage_pair<2>_32" BEL "voltage_pair<2>_31" BEL "voltage_pair<2>_30"
+        BEL "voltage_pair<2>_29" BEL "voltage_pair<2>_28" BEL
+        "voltage_pair<2>_27" BEL "voltage_pair<2>_26" BEL "voltage_pair<2>_25"
+        BEL "voltage_pair<2>_24" BEL "voltage_pair<2>_23" BEL
+        "voltage_pair<2>_22" BEL "voltage_pair<2>_21" BEL "voltage_pair<2>_20"
+        BEL "voltage_pair<2>_19" BEL "voltage_pair<2>_18" BEL
+        "voltage_pair<2>_17" BEL "voltage_pair<2>_16" BEL "voltage_pair<2>_15"
+        BEL "voltage_pair<2>_14" BEL "voltage_pair<2>_13" BEL
+        "voltage_pair<2>_12" BEL "voltage_pair<2>_11" BEL "voltage_pair<2>_10"
+        BEL "voltage_pair<2>_9" BEL "voltage_pair<2>_8" BEL
+        "voltage_pair<2>_7" BEL "voltage_pair<2>_6" BEL "voltage_pair<2>_5"
+        BEL "voltage_pair<2>_4" BEL "voltage_pair<2>_3" BEL
+        "voltage_pair<2>_2" BEL "voltage_pair<2>_1" BEL "voltage_pair<2>_0"
+        BEL "voltage_pair<1>_34" BEL "voltage_pair<1>_33" BEL
+        "voltage_pair<1>_32" BEL "voltage_pair<1>_31" BEL "voltage_pair<1>_30"
+        BEL "voltage_pair<1>_29" BEL "voltage_pair<1>_28" BEL
+        "voltage_pair<1>_27" BEL "voltage_pair<1>_26" BEL "voltage_pair<1>_25"
+        BEL "voltage_pair<1>_24" BEL "voltage_pair<1>_23" BEL
+        "voltage_pair<1>_22" BEL "voltage_pair<1>_21" BEL "voltage_pair<1>_20"
+        BEL "voltage_pair<1>_19" BEL "voltage_pair<1>_18" BEL
+        "voltage_pair<1>_17" BEL "voltage_pair<1>_16" BEL "voltage_pair<1>_15"
+        BEL "voltage_pair<1>_14" BEL "voltage_pair<1>_13" BEL
+        "voltage_pair<1>_12" BEL "voltage_pair<1>_11" BEL "voltage_pair<1>_10"
+        BEL "voltage_pair<1>_9" BEL "voltage_pair<1>_8" BEL
+        "voltage_pair<1>_7" BEL "voltage_pair<1>_6" BEL "voltage_pair<1>_5"
+        BEL "voltage_pair<1>_4" BEL "voltage_pair<1>_3" BEL
+        "voltage_pair<1>_2" BEL "voltage_pair<1>_1" BEL "voltage_pair<1>_0"
+        BEL "voltage_pair<0>_34" BEL "voltage_pair<0>_33" BEL
+        "voltage_pair<0>_32" BEL "voltage_pair<0>_31" BEL "voltage_pair<0>_30"
+        BEL "voltage_pair<0>_29" BEL "voltage_pair<0>_28" BEL
+        "voltage_pair<0>_27" BEL "voltage_pair<0>_26" BEL "voltage_pair<0>_25"
+        BEL "voltage_pair<0>_24" BEL "voltage_pair<0>_23" BEL
+        "voltage_pair<0>_22" BEL "voltage_pair<0>_21" BEL "voltage_pair<0>_20"
+        BEL "voltage_pair<0>_19" BEL "voltage_pair<0>_18" BEL
+        "voltage_pair<0>_17" BEL "voltage_pair<0>_16" BEL "voltage_pair<0>_15"
+        BEL "voltage_pair<0>_14" BEL "voltage_pair<0>_13" BEL
+        "voltage_pair<0>_12" BEL "voltage_pair<0>_11" BEL "voltage_pair<0>_10"
+        BEL "voltage_pair<0>_9" BEL "voltage_pair<0>_8" BEL
+        "voltage_pair<0>_7" BEL "voltage_pair<0>_6" BEL "voltage_pair<0>_5"
+        BEL "voltage_pair<0>_4" BEL "voltage_pair<0>_3" BEL
+        "voltage_pair<0>_2" BEL "voltage_pair<0>_1" BEL "voltage_pair<0>_0"
+        BEL "voltage_pair<1>_321" BEL "voltage_pair<1>_311" BEL
+        "voltage_pair<1>_301" BEL "voltage_pair<1>_291" BEL
+        "voltage_pair<1>_281" BEL "voltage_pair<1>_271" BEL
+        "voltage_pair<1>_261" BEL "voltage_pair<1>_251" BEL
+        "voltage_pair<1>_241" BEL "voltage_pair<1>_231" BEL
         "voltage_pair<1>_221" BEL "voltage_pair<1>_211" BEL
         "voltage_pair<1>_201" BEL "voltage_pair<1>_191" BEL
         "voltage_pair<1>_181" BEL "voltage_pair<1>_171" BEL
@@ -1313,167 +948,34 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         BEL "voltage_pair<1>_51" BEL "voltage_pair<1>_41" BEL
         "voltage_pair<1>_35" BEL "voltage_pair<1>_210" BEL
         "voltage_pair<1>_110" BEL "voltage_pair<1>_01" BEL
-        "voltage_pair<0>_231" BEL "voltage_pair<0>_221" BEL
-        "voltage_pair<0>_211" BEL "voltage_pair<0>_201" BEL
-        "voltage_pair<0>_191" BEL "voltage_pair<0>_181" BEL
-        "voltage_pair<0>_171" BEL "voltage_pair<0>_161" BEL
-        "voltage_pair<0>_151" BEL "voltage_pair<0>_141" BEL
-        "voltage_pair<0>_131" BEL "voltage_pair<0>_121" BEL
-        "voltage_pair<0>_111" BEL "voltage_pair<0>_101" BEL
-        "voltage_pair<0>_91" BEL "voltage_pair<0>_81" BEL "voltage_pair<0>_71"
-        BEL "voltage_pair<0>_61" BEL "voltage_pair<0>_51" BEL
-        "voltage_pair<0>_41" BEL "voltage_pair<0>_35" BEL
-        "voltage_pair<0>_210" BEL "voltage_pair<0>_110" BEL
-        "voltage_pair<0>_01" BEL "u_back_emf_3/eD_3_S35_Q17_0" BEL
-        "u_back_emf_3/eD_3_S35_Q17_1" BEL "u_back_emf_3/eD_3_S35_Q17_2" BEL
-        "u_back_emf_3/eD_3_S35_Q17_3" BEL "u_back_emf_3/eD_3_S35_Q17_4" BEL
-        "u_back_emf_3/eD_3_S35_Q17_5" BEL "u_back_emf_3/eD_3_S35_Q17_6" BEL
-        "u_back_emf_3/eD_3_S35_Q17_7" BEL "u_back_emf_3/eD_3_S35_Q17_8" BEL
-        "u_back_emf_3/eD_3_S35_Q17_9" BEL "u_back_emf_3/eD_3_S35_Q17_10" BEL
-        "u_back_emf_3/eD_3_S35_Q17_11" BEL "u_back_emf_3/eD_3_S35_Q17_12" BEL
-        "u_back_emf_3/eD_3_S35_Q17_13" BEL "u_back_emf_3/eD_3_S35_Q17_14" BEL
-        "u_back_emf_3/eD_3_S35_Q17_15" BEL "u_back_emf_3/eD_3_S35_Q17_16" BEL
-        "u_back_emf_3/eD_3_S35_Q17_17" BEL "u_back_emf_3/eD_3_S35_Q17_18" BEL
-        "u_back_emf_3/eD_3_S35_Q17_19" BEL "u_back_emf_3/eD_3_S35_Q17_20" BEL
-        "u_back_emf_3/eD_3_S35_Q17_21" BEL "u_back_emf_3/eD_3_S35_Q17_22" BEL
-        "u_back_emf_3/eD_3_S35_Q17_23" BEL "u_back_emf_3/eD_3_S35_Q17_24" BEL
-        "u_back_emf_3/eD_3_S35_Q17_25" BEL "u_back_emf_3/eD_3_S35_Q17_26" BEL
-        "u_back_emf_3/eD_3_S35_Q17_27" BEL "u_back_emf_3/eD_3_S35_Q17_28" BEL
-        "u_back_emf_3/eD_3_S35_Q17_29" BEL "u_back_emf_3/eD_3_S35_Q17_30" BEL
-        "u_back_emf_3/eD_3_S35_Q17_31" BEL "u_back_emf_3/eD_3_S35_Q17_32" BEL
-        "u_back_emf_3/eD_3_S35_Q17_33" BEL "u_back_emf_3/eD_3_S35_Q17_34" BEL
-        "u_back_emf_3/eC_3_S35_Q17_0" BEL "u_back_emf_3/eC_3_S35_Q17_1" BEL
-        "u_back_emf_3/eC_3_S35_Q17_2" BEL "u_back_emf_3/eC_3_S35_Q17_3" BEL
-        "u_back_emf_3/eC_3_S35_Q17_4" BEL "u_back_emf_3/eC_3_S35_Q17_5" BEL
-        "u_back_emf_3/eC_3_S35_Q17_6" BEL "u_back_emf_3/eC_3_S35_Q17_7" BEL
-        "u_back_emf_3/eC_3_S35_Q17_8" BEL "u_back_emf_3/eC_3_S35_Q17_9" BEL
-        "u_back_emf_3/eC_3_S35_Q17_10" BEL "u_back_emf_3/eC_3_S35_Q17_11" BEL
-        "u_back_emf_3/eC_3_S35_Q17_12" BEL "u_back_emf_3/eC_3_S35_Q17_13" BEL
-        "u_back_emf_3/eC_3_S35_Q17_14" BEL "u_back_emf_3/eC_3_S35_Q17_15" BEL
-        "u_back_emf_3/eC_3_S35_Q17_16" BEL "u_back_emf_3/eC_3_S35_Q17_17" BEL
-        "u_back_emf_3/eC_3_S35_Q17_18" BEL "u_back_emf_3/eC_3_S35_Q17_19" BEL
-        "u_back_emf_3/eC_3_S35_Q17_20" BEL "u_back_emf_3/eC_3_S35_Q17_21" BEL
-        "u_back_emf_3/eC_3_S35_Q17_22" BEL "u_back_emf_3/eC_3_S35_Q17_23" BEL
-        "u_back_emf_3/eC_3_S35_Q17_24" BEL "u_back_emf_3/eC_3_S35_Q17_25" BEL
-        "u_back_emf_3/eC_3_S35_Q17_26" BEL "u_back_emf_3/eC_3_S35_Q17_27" BEL
-        "u_back_emf_3/eC_3_S35_Q17_28" BEL "u_back_emf_3/eC_3_S35_Q17_29" BEL
-        "u_back_emf_3/eC_3_S35_Q17_30" BEL "u_back_emf_3/eC_3_S35_Q17_31" BEL
-        "u_back_emf_3/eC_3_S35_Q17_32" BEL "u_back_emf_3/eC_3_S35_Q17_33" BEL
-        "u_back_emf_3/eC_3_S35_Q17_34" BEL "u_back_emf_3/eB_3_S35_Q17_0" BEL
-        "u_back_emf_3/eB_3_S35_Q17_1" BEL "u_back_emf_3/eB_3_S35_Q17_2" BEL
-        "u_back_emf_3/eB_3_S35_Q17_3" BEL "u_back_emf_3/eB_3_S35_Q17_4" BEL
-        "u_back_emf_3/eB_3_S35_Q17_5" BEL "u_back_emf_3/eB_3_S35_Q17_6" BEL
-        "u_back_emf_3/eB_3_S35_Q17_7" BEL "u_back_emf_3/eB_3_S35_Q17_8" BEL
-        "u_back_emf_3/eB_3_S35_Q17_9" BEL "u_back_emf_3/eB_3_S35_Q17_10" BEL
-        "u_back_emf_3/eB_3_S35_Q17_11" BEL "u_back_emf_3/eB_3_S35_Q17_12" BEL
-        "u_back_emf_3/eB_3_S35_Q17_13" BEL "u_back_emf_3/eB_3_S35_Q17_14" BEL
-        "u_back_emf_3/eB_3_S35_Q17_15" BEL "u_back_emf_3/eB_3_S35_Q17_16" BEL
-        "u_back_emf_3/eB_3_S35_Q17_17" BEL "u_back_emf_3/eB_3_S35_Q17_18" BEL
-        "u_back_emf_3/eB_3_S35_Q17_19" BEL "u_back_emf_3/eB_3_S35_Q17_20" BEL
-        "u_back_emf_3/eB_3_S35_Q17_21" BEL "u_back_emf_3/eB_3_S35_Q17_22" BEL
-        "u_back_emf_3/eB_3_S35_Q17_23" BEL "u_back_emf_3/eB_3_S35_Q17_24" BEL
-        "u_back_emf_3/eB_3_S35_Q17_25" BEL "u_back_emf_3/eB_3_S35_Q17_26" BEL
-        "u_back_emf_3/eB_3_S35_Q17_27" BEL "u_back_emf_3/eB_3_S35_Q17_28" BEL
-        "u_back_emf_3/eB_3_S35_Q17_29" BEL "u_back_emf_3/eB_3_S35_Q17_30" BEL
-        "u_back_emf_3/eB_3_S35_Q17_31" BEL "u_back_emf_3/eB_3_S35_Q17_32" BEL
-        "u_back_emf_3/eB_3_S35_Q17_33" BEL "u_back_emf_3/eB_3_S35_Q17_34" BEL
-        "u_back_emf_3/eA_3_S35_Q17_0" BEL "u_back_emf_3/eA_3_S35_Q17_1" BEL
-        "u_back_emf_3/eA_3_S35_Q17_2" BEL "u_back_emf_3/eA_3_S35_Q17_3" BEL
-        "u_back_emf_3/eA_3_S35_Q17_4" BEL "u_back_emf_3/eA_3_S35_Q17_5" BEL
-        "u_back_emf_3/eA_3_S35_Q17_6" BEL "u_back_emf_3/eA_3_S35_Q17_7" BEL
-        "u_back_emf_3/eA_3_S35_Q17_8" BEL "u_back_emf_3/eA_3_S35_Q17_9" BEL
-        "u_back_emf_3/eA_3_S35_Q17_10" BEL "u_back_emf_3/eA_3_S35_Q17_11" BEL
-        "u_back_emf_3/eA_3_S35_Q17_12" BEL "u_back_emf_3/eA_3_S35_Q17_13" BEL
-        "u_back_emf_3/eA_3_S35_Q17_14" BEL "u_back_emf_3/eA_3_S35_Q17_15" BEL
-        "u_back_emf_3/eA_3_S35_Q17_16" BEL "u_back_emf_3/eA_3_S35_Q17_17" BEL
-        "u_back_emf_3/eA_3_S35_Q17_18" BEL "u_back_emf_3/eA_3_S35_Q17_19" BEL
-        "u_back_emf_3/eA_3_S35_Q17_20" BEL "u_back_emf_3/eA_3_S35_Q17_21" BEL
-        "u_back_emf_3/eA_3_S35_Q17_22" BEL "u_back_emf_3/eA_3_S35_Q17_23" BEL
-        "u_back_emf_3/eA_3_S35_Q17_24" BEL "u_back_emf_3/eA_3_S35_Q17_25" BEL
-        "u_back_emf_3/eA_3_S35_Q17_26" BEL "u_back_emf_3/eA_3_S35_Q17_27" BEL
-        "u_back_emf_3/eA_3_S35_Q17_28" BEL "u_back_emf_3/eA_3_S35_Q17_29" BEL
-        "u_back_emf_3/eA_3_S35_Q17_30" BEL "u_back_emf_3/eA_3_S35_Q17_31" BEL
-        "u_back_emf_3/eA_3_S35_Q17_32" BEL "u_back_emf_3/eA_3_S35_Q17_33" BEL
-        "u_back_emf_3/eA_3_S35_Q17_34" BEL "drop_pair<1>_34" BEL
-        "drop_pair<1>_33" BEL "drop_pair<1>_32" BEL "drop_pair<1>_31" BEL
-        "drop_pair<1>_30" BEL "drop_pair<1>_29" BEL "drop_pair<1>_28" BEL
-        "drop_pair<1>_27" BEL "drop_pair<1>_26" BEL "drop_pair<1>_25" BEL
-        "drop_pair<1>_24" BEL "drop_pair<1>_23" BEL "drop_pair<1>_22" BEL
-        "drop_pair<1>_21" BEL "drop_pair<1>_20" BEL "drop_pair<1>_19" BEL
-        "drop_pair<1>_18" BEL "drop_pair<1>_17" BEL "drop_pair<1>_16" BEL
-        "drop_pair<1>_15" BEL "drop_pair<1>_14" BEL "drop_pair<1>_13" BEL
-        "drop_pair<1>_12" BEL "drop_pair<1>_11" BEL "drop_pair<1>_10" BEL
-        "drop_pair<1>_9" BEL "drop_pair<1>_8" BEL "drop_pair<1>_7" BEL
-        "drop_pair<1>_6" BEL "drop_pair<1>_5" BEL "drop_pair<1>_4" BEL
-        "drop_pair<1>_3" BEL "drop_pair<1>_2" BEL "drop_pair<1>_1" BEL
-        "drop_pair<1>_0" BEL "u_inductor/inverse_sample_0" BEL
-        "u_inductor/inverse_sample_1" BEL "u_inductor/inverse_sample_2" BEL
-        "u_inductor/inverse_sample_3" BEL "u_inductor/inverse_sample_4" BEL
-        "u_inductor/inverse_sample_5" BEL "u_inductor/inverse_sample_6" BEL
-        "u_inductor/inverse_sample_7" BEL "u_inductor/inverse_sample_8" BEL
-        "u_inductor/inverse_sample_9" BEL "u_inductor/inverse_sample_10" BEL
-        "u_inductor/inverse_sample_11" BEL "u_inductor/inverse_sample_12" BEL
-        "u_inductor/inverse_sample_13" BEL "u_inductor/inverse_sample_14" BEL
-        "u_inductor/inverse_sample_15" BEL "u_inductor/resistance_sample_0"
-        BEL "u_inductor/resistance_sample_1" BEL
-        "u_inductor/resistance_sample_2" BEL "u_inductor/resistance_sample_3"
-        BEL "u_inductor/resistance_sample_4" BEL
-        "u_inductor/resistance_sample_5" BEL "u_inductor/resistance_sample_6"
-        BEL "u_inductor/resistance_sample_7" BEL
-        "u_inductor/resistance_sample_8" BEL "u_inductor/resistance_sample_9"
-        BEL "u_inductor/resistance_sample_10" BEL
-        "u_inductor/resistance_sample_11" BEL
-        "u_inductor/resistance_sample_12" BEL
-        "u_inductor/resistance_sample_13" BEL
-        "u_inductor/resistance_sample_14" BEL
-        "u_inductor/resistance_sample_15" BEL "drop_pair<2>_34" BEL
-        "drop_pair<2>_33" BEL "drop_pair<2>_32" BEL "drop_pair<2>_31" BEL
-        "drop_pair<2>_30" BEL "drop_pair<2>_29" BEL "drop_pair<2>_28" BEL
-        "drop_pair<2>_27" BEL "drop_pair<2>_26" BEL "drop_pair<2>_25" BEL
-        "drop_pair<2>_24" BEL "drop_pair<2>_23" BEL "drop_pair<2>_22" BEL
-        "drop_pair<2>_21" BEL "drop_pair<2>_20" BEL "drop_pair<2>_19" BEL
-        "drop_pair<2>_18" BEL "drop_pair<2>_17" BEL "drop_pair<2>_16" BEL
-        "drop_pair<2>_15" BEL "drop_pair<2>_14" BEL "drop_pair<2>_13" BEL
-        "drop_pair<2>_12" BEL "drop_pair<2>_11" BEL "drop_pair<2>_10" BEL
-        "drop_pair<2>_9" BEL "drop_pair<2>_8" BEL "drop_pair<2>_7" BEL
-        "drop_pair<2>_6" BEL "drop_pair<2>_5" BEL "drop_pair<2>_4" BEL
-        "drop_pair<2>_3" BEL "drop_pair<2>_2" BEL "drop_pair<2>_1" BEL
-        "drop_pair<2>_0" BEL "drop_pair<1>_341" BEL "drop_pair<1>_331" BEL
-        "drop_pair<1>_321" BEL "drop_pair<1>_311" BEL "drop_pair<1>_301" BEL
-        "drop_pair<1>_291" BEL "drop_pair<1>_281" BEL "drop_pair<1>_271" BEL
-        "drop_pair<1>_261" BEL "drop_pair<1>_251" BEL "drop_pair<1>_241" BEL
-        "drop_pair<1>_231" BEL "drop_pair<1>_221" BEL "drop_pair<1>_211" BEL
-        "drop_pair<1>_201" BEL "drop_pair<1>_191" BEL "drop_pair<1>_181" BEL
-        "drop_pair<1>_171" BEL "drop_pair<1>_161" BEL "drop_pair<1>_151" BEL
-        "drop_pair<1>_141" BEL "drop_pair<1>_131" BEL "drop_pair<1>_121" BEL
-        "drop_pair<1>_111" BEL "drop_pair<1>_101" BEL "drop_pair<1>_91" BEL
-        "drop_pair<1>_81" BEL "drop_pair<1>_71" BEL "drop_pair<1>_61" BEL
-        "drop_pair<1>_51" BEL "drop_pair<1>_41" BEL "drop_pair<1>_35" BEL
-        "drop_pair<1>_210" BEL "drop_pair<1>_110" BEL "drop_pair<1>_01" BEL
-        "drop_pair<0>_34" BEL "drop_pair<0>_33" BEL "drop_pair<0>_32" BEL
-        "drop_pair<0>_31" BEL "drop_pair<0>_30" BEL "drop_pair<0>_29" BEL
-        "drop_pair<0>_28" BEL "drop_pair<0>_27" BEL "drop_pair<0>_26" BEL
-        "drop_pair<0>_25" BEL "drop_pair<0>_24" BEL "drop_pair<0>_23" BEL
-        "drop_pair<0>_22" BEL "drop_pair<0>_21" BEL "drop_pair<0>_20" BEL
-        "drop_pair<0>_19" BEL "drop_pair<0>_18" BEL "drop_pair<0>_17" BEL
-        "drop_pair<0>_16" BEL "drop_pair<0>_15" BEL "drop_pair<0>_14" BEL
-        "drop_pair<0>_13" BEL "drop_pair<0>_12" BEL "drop_pair<0>_11" BEL
-        "drop_pair<0>_10" BEL "drop_pair<0>_9" BEL "drop_pair<0>_8" BEL
-        "drop_pair<0>_7" BEL "drop_pair<0>_6" BEL "drop_pair<0>_5" BEL
-        "drop_pair<0>_4" BEL "drop_pair<0>_3" BEL "drop_pair<0>_2" BEL
-        "drop_pair<0>_1" BEL "drop_pair<0>_0" BEL "drop_pair<0>_341" BEL
-        "drop_pair<0>_331" BEL "drop_pair<0>_321" BEL "drop_pair<0>_311" BEL
-        "drop_pair<0>_301" BEL "drop_pair<0>_291" BEL "drop_pair<0>_281" BEL
-        "drop_pair<0>_271" BEL "drop_pair<0>_261" BEL "drop_pair<0>_251" BEL
-        "drop_pair<0>_241" BEL "drop_pair<0>_231" BEL "drop_pair<0>_221" BEL
-        "drop_pair<0>_211" BEL "drop_pair<0>_201" BEL "drop_pair<0>_191" BEL
-        "drop_pair<0>_181" BEL "drop_pair<0>_171" BEL "drop_pair<0>_161" BEL
-        "drop_pair<0>_151" BEL "drop_pair<0>_141" BEL "drop_pair<0>_131" BEL
-        "drop_pair<0>_121" BEL "drop_pair<0>_111" BEL "drop_pair<0>_101" BEL
-        "drop_pair<0>_91" BEL "drop_pair<0>_81" BEL "drop_pair<0>_71" BEL
-        "drop_pair<0>_61" BEL "drop_pair<0>_51" BEL "drop_pair<0>_41" BEL
-        "drop_pair<0>_35" BEL "drop_pair<0>_210" BEL "drop_pair<0>_110" BEL
-        "drop_pair<0>_01" BEL "emf_new<1>_34" BEL "emf_new<1>_33" BEL
+        "voltage_pair<0>_321" BEL "voltage_pair<0>_311" BEL
+        "voltage_pair<0>_301" BEL "voltage_pair<0>_291" BEL
+        "voltage_pair<0>_281" BEL "voltage_pair<0>_271" BEL
+        "voltage_pair<0>_261" BEL "voltage_pair<0>_251" BEL
+        "voltage_pair<0>_241" BEL "voltage_pair<0>_231" BEL
+        "voltage_pair<0>_221" BEL "voltage_pair<0>_211" BEL
+        "voltage_pair<0>_201" BEL "voltage_pair<0>_191" BEL
+        "voltage_pair<0>_181" BEL "voltage_pair<0>_171" BEL
+        "voltage_pair<0>_161" BEL "voltage_pair<0>_151" BEL
+        "voltage_pair<0>_141" BEL "voltage_pair<0>_131" BEL
+        "voltage_pair<0>_121" BEL "voltage_pair<0>_111" BEL
+        "voltage_pair<0>_101" BEL "voltage_pair<0>_91" BEL
+        "voltage_pair<0>_81" BEL "voltage_pair<0>_71" BEL "voltage_pair<0>_61"
+        BEL "voltage_pair<0>_51" BEL "voltage_pair<0>_41" BEL
+        "voltage_pair<0>_35" BEL "voltage_pair<0>_210" BEL
+        "voltage_pair<0>_110" BEL "voltage_pair<0>_01" BEL "emf_new<2>_341"
+        BEL "emf_new<2>_331" BEL "emf_new<2>_321" BEL "emf_new<2>_311" BEL
+        "emf_new<2>_301" BEL "emf_new<2>_291" BEL "emf_new<2>_281" BEL
+        "emf_new<2>_271" BEL "emf_new<2>_261" BEL "emf_new<2>_251" BEL
+        "emf_new<2>_241" BEL "emf_new<2>_231" BEL "emf_new<2>_221" BEL
+        "emf_new<2>_211" BEL "emf_new<2>_201" BEL "emf_new<2>_191" BEL
+        "emf_new<2>_181" BEL "emf_new<2>_171" BEL "emf_new<2>_161" BEL
+        "emf_new<2>_151" BEL "emf_new<2>_141" BEL "emf_new<2>_131" BEL
+        "emf_new<2>_121" BEL "emf_new<2>_111" BEL "emf_new<2>_101" BEL
+        "emf_new<2>_91" BEL "emf_new<2>_81" BEL "emf_new<2>_71" BEL
+        "emf_new<2>_61" BEL "emf_new<2>_51" BEL "emf_new<2>_41" BEL
+        "emf_new<2>_35" BEL "emf_new<2>_210" BEL "emf_new<2>_110" BEL
+        "emf_new<2>_01" BEL "emf_new<1>_34" BEL "emf_new<1>_33" BEL
         "emf_new<1>_32" BEL "emf_new<1>_31" BEL "emf_new<1>_30" BEL
         "emf_new<1>_29" BEL "emf_new<1>_28" BEL "emf_new<1>_27" BEL
         "emf_new<1>_26" BEL "emf_new<1>_25" BEL "emf_new<1>_24" BEL
@@ -1485,56 +987,19 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "emf_new<1>_8" BEL "emf_new<1>_7" BEL "emf_new<1>_6" BEL
         "emf_new<1>_5" BEL "emf_new<1>_4" BEL "emf_new<1>_3" BEL
         "emf_new<1>_2" BEL "emf_new<1>_1" BEL "emf_new<1>_0" BEL
-        "emf_new<2>_341" BEL "emf_new<2>_331" BEL "emf_new<2>_321" BEL
-        "emf_new<2>_311" BEL "emf_new<2>_301" BEL "emf_new<2>_291" BEL
-        "emf_new<2>_281" BEL "emf_new<2>_271" BEL "emf_new<2>_261" BEL
-        "emf_new<2>_251" BEL "emf_new<2>_241" BEL "emf_new<2>_231" BEL
-        "emf_new<2>_221" BEL "emf_new<2>_211" BEL "emf_new<2>_201" BEL
-        "emf_new<2>_191" BEL "emf_new<2>_181" BEL "emf_new<2>_171" BEL
-        "emf_new<2>_161" BEL "emf_new<2>_151" BEL "emf_new<2>_141" BEL
-        "emf_new<2>_131" BEL "emf_new<2>_121" BEL "emf_new<2>_111" BEL
-        "emf_new<2>_101" BEL "emf_new<2>_91" BEL "emf_new<2>_81" BEL
-        "emf_new<2>_71" BEL "emf_new<2>_61" BEL "emf_new<2>_51" BEL
-        "emf_new<2>_41" BEL "emf_new<2>_35" BEL "emf_new<2>_210" BEL
-        "emf_new<2>_110" BEL "emf_new<2>_01" BEL "emf_new<1>_341" BEL
-        "emf_new<1>_331" BEL "emf_new<1>_321" BEL "emf_new<1>_311" BEL
-        "emf_new<1>_301" BEL "emf_new<1>_291" BEL "emf_new<1>_281" BEL
-        "emf_new<1>_271" BEL "emf_new<1>_261" BEL "emf_new<1>_251" BEL
-        "emf_new<1>_241" BEL "emf_new<1>_231" BEL "emf_new<1>_221" BEL
-        "emf_new<1>_211" BEL "emf_new<1>_201" BEL "emf_new<1>_191" BEL
-        "emf_new<1>_181" BEL "emf_new<1>_171" BEL "emf_new<1>_161" BEL
-        "emf_new<1>_151" BEL "emf_new<1>_141" BEL "emf_new<1>_131" BEL
-        "emf_new<1>_121" BEL "emf_new<1>_111" BEL "emf_new<1>_101" BEL
-        "emf_new<1>_91" BEL "emf_new<1>_81" BEL "emf_new<1>_71" BEL
-        "emf_new<1>_61" BEL "emf_new<1>_51" BEL "emf_new<1>_41" BEL
-        "emf_new<1>_35" BEL "emf_new<1>_210" BEL "emf_new<1>_110" BEL
-        "emf_new<1>_01" BEL "emf_new<0>_34" BEL "emf_new<0>_33" BEL
-        "emf_new<0>_32" BEL "emf_new<0>_31" BEL "emf_new<0>_30" BEL
-        "emf_new<0>_29" BEL "emf_new<0>_28" BEL "emf_new<0>_27" BEL
-        "emf_new<0>_26" BEL "emf_new<0>_25" BEL "emf_new<0>_24" BEL
-        "emf_new<0>_23" BEL "emf_new<0>_22" BEL "emf_new<0>_21" BEL
-        "emf_new<0>_20" BEL "emf_new<0>_19" BEL "emf_new<0>_18" BEL
-        "emf_new<0>_17" BEL "emf_new<0>_16" BEL "emf_new<0>_15" BEL
-        "emf_new<0>_14" BEL "emf_new<0>_13" BEL "emf_new<0>_12" BEL
-        "emf_new<0>_11" BEL "emf_new<0>_10" BEL "emf_new<0>_9" BEL
-        "emf_new<0>_8" BEL "emf_new<0>_7" BEL "emf_new<0>_6" BEL
-        "emf_new<0>_5" BEL "emf_new<0>_4" BEL "emf_new<0>_3" BEL
-        "emf_new<0>_2" BEL "emf_new<0>_1" BEL "emf_new<0>_0" BEL
-        "emf_previous<1>_34" BEL "emf_previous<1>_33" BEL "emf_previous<1>_32"
-        BEL "emf_previous<1>_31" BEL "emf_previous<1>_30" BEL
-        "emf_previous<1>_29" BEL "emf_previous<1>_28" BEL "emf_previous<1>_27"
-        BEL "emf_previous<1>_26" BEL "emf_previous<1>_25" BEL
-        "emf_previous<1>_24" BEL "emf_previous<1>_23" BEL "emf_previous<1>_22"
-        BEL "emf_previous<1>_21" BEL "emf_previous<1>_20" BEL
-        "emf_previous<1>_19" BEL "emf_previous<1>_18" BEL "emf_previous<1>_17"
-        BEL "emf_previous<1>_16" BEL "emf_previous<1>_15" BEL
-        "emf_previous<1>_14" BEL "emf_previous<1>_13" BEL "emf_previous<1>_12"
-        BEL "emf_previous<1>_11" BEL "emf_previous<1>_10" BEL
-        "emf_previous<1>_9" BEL "emf_previous<1>_8" BEL "emf_previous<1>_7"
-        BEL "emf_previous<1>_6" BEL "emf_previous<1>_5" BEL
-        "emf_previous<1>_4" BEL "emf_previous<1>_3" BEL "emf_previous<1>_2"
-        BEL "emf_previous<1>_1" BEL "emf_previous<1>_0" BEL "emf_new<0>_341"
-        BEL "emf_new<0>_331" BEL "emf_new<0>_321" BEL "emf_new<0>_311" BEL
+        "emf_new<0>_34" BEL "emf_new<0>_33" BEL "emf_new<0>_32" BEL
+        "emf_new<0>_31" BEL "emf_new<0>_30" BEL "emf_new<0>_29" BEL
+        "emf_new<0>_28" BEL "emf_new<0>_27" BEL "emf_new<0>_26" BEL
+        "emf_new<0>_25" BEL "emf_new<0>_24" BEL "emf_new<0>_23" BEL
+        "emf_new<0>_22" BEL "emf_new<0>_21" BEL "emf_new<0>_20" BEL
+        "emf_new<0>_19" BEL "emf_new<0>_18" BEL "emf_new<0>_17" BEL
+        "emf_new<0>_16" BEL "emf_new<0>_15" BEL "emf_new<0>_14" BEL
+        "emf_new<0>_13" BEL "emf_new<0>_12" BEL "emf_new<0>_11" BEL
+        "emf_new<0>_10" BEL "emf_new<0>_9" BEL "emf_new<0>_8" BEL
+        "emf_new<0>_7" BEL "emf_new<0>_6" BEL "emf_new<0>_5" BEL
+        "emf_new<0>_4" BEL "emf_new<0>_3" BEL "emf_new<0>_2" BEL
+        "emf_new<0>_1" BEL "emf_new<0>_0" BEL "emf_new<0>_341" BEL
+        "emf_new<0>_331" BEL "emf_new<0>_321" BEL "emf_new<0>_311" BEL
         "emf_new<0>_301" BEL "emf_new<0>_291" BEL "emf_new<0>_281" BEL
         "emf_new<0>_271" BEL "emf_new<0>_261" BEL "emf_new<0>_251" BEL
         "emf_new<0>_241" BEL "emf_new<0>_231" BEL "emf_new<0>_221" BEL
@@ -1545,83 +1010,117 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "emf_new<0>_91" BEL "emf_new<0>_81" BEL "emf_new<0>_71" BEL
         "emf_new<0>_61" BEL "emf_new<0>_51" BEL "emf_new<0>_41" BEL
         "emf_new<0>_35" BEL "emf_new<0>_210" BEL "emf_new<0>_110" BEL
-        "emf_new<0>_01" BEL "emf_previous<1>_341" BEL "emf_previous<1>_331"
-        BEL "emf_previous<1>_321" BEL "emf_previous<1>_311" BEL
-        "emf_previous<1>_301" BEL "emf_previous<1>_291" BEL
-        "emf_previous<1>_281" BEL "emf_previous<1>_271" BEL
-        "emf_previous<1>_261" BEL "emf_previous<1>_251" BEL
-        "emf_previous<1>_241" BEL "emf_previous<1>_231" BEL
-        "emf_previous<1>_221" BEL "emf_previous<1>_211" BEL
-        "emf_previous<1>_201" BEL "emf_previous<1>_191" BEL
-        "emf_previous<1>_181" BEL "emf_previous<1>_171" BEL
-        "emf_previous<1>_161" BEL "emf_previous<1>_151" BEL
-        "emf_previous<1>_141" BEL "emf_previous<1>_131" BEL
-        "emf_previous<1>_121" BEL "emf_previous<1>_111" BEL
-        "emf_previous<1>_101" BEL "emf_previous<1>_91" BEL
-        "emf_previous<1>_81" BEL "emf_previous<1>_71" BEL "emf_previous<1>_61"
-        BEL "emf_previous<1>_51" BEL "emf_previous<1>_41" BEL
-        "emf_previous<1>_35" BEL "emf_previous<1>_210" BEL
-        "emf_previous<1>_110" BEL "emf_previous<1>_01" BEL
-        "emf_previous<2>_341" BEL "emf_previous<2>_331" BEL
-        "emf_previous<2>_321" BEL "emf_previous<2>_311" BEL
-        "emf_previous<2>_301" BEL "emf_previous<2>_291" BEL
-        "emf_previous<2>_281" BEL "emf_previous<2>_271" BEL
-        "emf_previous<2>_261" BEL "emf_previous<2>_251" BEL
-        "emf_previous<2>_241" BEL "emf_previous<2>_231" BEL
-        "emf_previous<2>_221" BEL "emf_previous<2>_211" BEL
-        "emf_previous<2>_201" BEL "emf_previous<2>_191" BEL
-        "emf_previous<2>_181" BEL "emf_previous<2>_171" BEL
-        "emf_previous<2>_161" BEL "emf_previous<2>_151" BEL
-        "emf_previous<2>_141" BEL "emf_previous<2>_131" BEL
-        "emf_previous<2>_121" BEL "emf_previous<2>_111" BEL
-        "emf_previous<2>_101" BEL "emf_previous<2>_91" BEL
-        "emf_previous<2>_81" BEL "emf_previous<2>_71" BEL "emf_previous<2>_61"
-        BEL "emf_previous<2>_51" BEL "emf_previous<2>_41" BEL
-        "emf_previous<2>_35" BEL "emf_previous<2>_210" BEL
-        "emf_previous<2>_110" BEL "emf_previous<2>_01" BEL
-        "emf_previous<0>_34" BEL "emf_previous<0>_33" BEL "emf_previous<0>_32"
-        BEL "emf_previous<0>_31" BEL "emf_previous<0>_30" BEL
-        "emf_previous<0>_29" BEL "emf_previous<0>_28" BEL "emf_previous<0>_27"
-        BEL "emf_previous<0>_26" BEL "emf_previous<0>_25" BEL
-        "emf_previous<0>_24" BEL "emf_previous<0>_23" BEL "emf_previous<0>_22"
-        BEL "emf_previous<0>_21" BEL "emf_previous<0>_20" BEL
-        "emf_previous<0>_19" BEL "emf_previous<0>_18" BEL "emf_previous<0>_17"
-        BEL "emf_previous<0>_16" BEL "emf_previous<0>_15" BEL
-        "emf_previous<0>_14" BEL "emf_previous<0>_13" BEL "emf_previous<0>_12"
-        BEL "emf_previous<0>_11" BEL "emf_previous<0>_10" BEL
-        "emf_previous<0>_9" BEL "emf_previous<0>_8" BEL "emf_previous<0>_7"
-        BEL "emf_previous<0>_6" BEL "emf_previous<0>_5" BEL
-        "emf_previous<0>_4" BEL "emf_previous<0>_3" BEL "emf_previous<0>_2"
-        BEL "emf_previous<0>_1" BEL "emf_previous<0>_0" BEL
-        "emf_previous<0>_341" BEL "emf_previous<0>_331" BEL
-        "emf_previous<0>_321" BEL "emf_previous<0>_311" BEL
-        "emf_previous<0>_301" BEL "emf_previous<0>_291" BEL
-        "emf_previous<0>_281" BEL "emf_previous<0>_271" BEL
-        "emf_previous<0>_261" BEL "emf_previous<0>_251" BEL
-        "emf_previous<0>_241" BEL "emf_previous<0>_231" BEL
-        "emf_previous<0>_221" BEL "emf_previous<0>_211" BEL
-        "emf_previous<0>_201" BEL "emf_previous<0>_191" BEL
-        "emf_previous<0>_181" BEL "emf_previous<0>_171" BEL
-        "emf_previous<0>_161" BEL "emf_previous<0>_151" BEL
-        "emf_previous<0>_141" BEL "emf_previous<0>_131" BEL
-        "emf_previous<0>_121" BEL "emf_previous<0>_111" BEL
-        "emf_previous<0>_101" BEL "emf_previous<0>_91" BEL
-        "emf_previous<0>_81" BEL "emf_previous<0>_71" BEL "emf_previous<0>_61"
-        BEL "emf_previous<0>_51" BEL "emf_previous<0>_41" BEL
-        "emf_previous<0>_35" BEL "emf_previous<0>_210" BEL
-        "emf_previous<0>_110" BEL "emf_previous<0>_01" BEL "emf_sum<1>_34" BEL
-        "emf_sum<1>_33" BEL "emf_sum<1>_32" BEL "emf_sum<1>_31" BEL
-        "emf_sum<1>_30" BEL "emf_sum<1>_29" BEL "emf_sum<1>_28" BEL
-        "emf_sum<1>_27" BEL "emf_sum<1>_26" BEL "emf_sum<1>_25" BEL
-        "emf_sum<1>_24" BEL "emf_sum<1>_23" BEL "emf_sum<1>_22" BEL
-        "emf_sum<1>_21" BEL "emf_sum<1>_20" BEL "emf_sum<1>_19" BEL
-        "emf_sum<1>_18" BEL "emf_sum<1>_17" BEL "emf_sum<1>_16" BEL
-        "emf_sum<1>_15" BEL "emf_sum<1>_14" BEL "emf_sum<1>_13" BEL
-        "emf_sum<1>_12" BEL "emf_sum<1>_11" BEL "emf_sum<1>_10" BEL
-        "emf_sum<1>_9" BEL "emf_sum<1>_8" BEL "emf_sum<1>_7" BEL
-        "emf_sum<1>_6" BEL "emf_sum<1>_5" BEL "emf_sum<1>_4" BEL
-        "emf_sum<1>_3" BEL "emf_sum<1>_2" BEL "emf_sum<1>_1" BEL
-        "emf_sum<1>_0" BEL "emf_sum<2>_341" BEL "emf_sum<2>_331" BEL
+        "emf_new<0>_01" BEL "emf_new<1>_341" BEL "emf_new<1>_331" BEL
+        "emf_new<1>_321" BEL "emf_new<1>_311" BEL "emf_new<1>_301" BEL
+        "emf_new<1>_291" BEL "emf_new<1>_281" BEL "emf_new<1>_271" BEL
+        "emf_new<1>_261" BEL "emf_new<1>_251" BEL "emf_new<1>_241" BEL
+        "emf_new<1>_231" BEL "emf_new<1>_221" BEL "emf_new<1>_211" BEL
+        "emf_new<1>_201" BEL "emf_new<1>_191" BEL "emf_new<1>_181" BEL
+        "emf_new<1>_171" BEL "emf_new<1>_161" BEL "emf_new<1>_151" BEL
+        "emf_new<1>_141" BEL "emf_new<1>_131" BEL "emf_new<1>_121" BEL
+        "emf_new<1>_111" BEL "emf_new<1>_101" BEL "emf_new<1>_91" BEL
+        "emf_new<1>_81" BEL "emf_new<1>_71" BEL "emf_new<1>_61" BEL
+        "emf_new<1>_51" BEL "emf_new<1>_41" BEL "emf_new<1>_35" BEL
+        "emf_new<1>_210" BEL "emf_new<1>_110" BEL "emf_new<1>_01" BEL
+        "u_inductor/inverse_sample_0" BEL "u_inductor/inverse_sample_1" BEL
+        "u_inductor/inverse_sample_2" BEL "u_inductor/inverse_sample_3" BEL
+        "u_inductor/inverse_sample_4" BEL "u_inductor/inverse_sample_5" BEL
+        "u_inductor/inverse_sample_6" BEL "u_inductor/inverse_sample_7" BEL
+        "u_inductor/inverse_sample_8" BEL "u_inductor/inverse_sample_9" BEL
+        "u_inductor/inverse_sample_10" BEL "u_inductor/inverse_sample_11" BEL
+        "u_inductor/inverse_sample_12" BEL "u_inductor/inverse_sample_13" BEL
+        "u_inductor/inverse_sample_14" BEL "u_inductor/inverse_sample_15" BEL
+        "u_inductor/resistance_sample_0" BEL "u_inductor/resistance_sample_1"
+        BEL "u_inductor/resistance_sample_2" BEL
+        "u_inductor/resistance_sample_3" BEL "u_inductor/resistance_sample_4"
+        BEL "u_inductor/resistance_sample_5" BEL
+        "u_inductor/resistance_sample_6" BEL "u_inductor/resistance_sample_7"
+        BEL "u_inductor/resistance_sample_8" BEL
+        "u_inductor/resistance_sample_9" BEL "u_inductor/resistance_sample_10"
+        BEL "u_inductor/resistance_sample_11" BEL
+        "u_inductor/resistance_sample_12" BEL
+        "u_inductor/resistance_sample_13" BEL
+        "u_inductor/resistance_sample_14" BEL
+        "u_inductor/resistance_sample_15" BEL "emf_previous<2>_341" BEL
+        "emf_previous<2>_331" BEL "emf_previous<2>_321" BEL
+        "emf_previous<2>_311" BEL "emf_previous<2>_301" BEL
+        "emf_previous<2>_291" BEL "emf_previous<2>_281" BEL
+        "emf_previous<2>_271" BEL "emf_previous<2>_261" BEL
+        "emf_previous<2>_251" BEL "emf_previous<2>_241" BEL
+        "emf_previous<2>_231" BEL "emf_previous<2>_221" BEL
+        "emf_previous<2>_211" BEL "emf_previous<2>_201" BEL
+        "emf_previous<2>_191" BEL "emf_previous<2>_181" BEL
+        "emf_previous<2>_171" BEL "emf_previous<2>_161" BEL
+        "emf_previous<2>_151" BEL "emf_previous<2>_141" BEL
+        "emf_previous<2>_131" BEL "emf_previous<2>_121" BEL
+        "emf_previous<2>_111" BEL "emf_previous<2>_101" BEL
+        "emf_previous<2>_91" BEL "emf_previous<2>_81" BEL "emf_previous<2>_71"
+        BEL "emf_previous<2>_61" BEL "emf_previous<2>_51" BEL
+        "emf_previous<2>_41" BEL "emf_previous<2>_35" BEL
+        "emf_previous<2>_210" BEL "emf_previous<2>_110" BEL
+        "emf_previous<2>_01" BEL "emf_previous<1>_34" BEL "emf_previous<1>_33"
+        BEL "emf_previous<1>_32" BEL "emf_previous<1>_31" BEL
+        "emf_previous<1>_30" BEL "emf_previous<1>_29" BEL "emf_previous<1>_28"
+        BEL "emf_previous<1>_27" BEL "emf_previous<1>_26" BEL
+        "emf_previous<1>_25" BEL "emf_previous<1>_24" BEL "emf_previous<1>_23"
+        BEL "emf_previous<1>_22" BEL "emf_previous<1>_21" BEL
+        "emf_previous<1>_20" BEL "emf_previous<1>_19" BEL "emf_previous<1>_18"
+        BEL "emf_previous<1>_17" BEL "emf_previous<1>_16" BEL
+        "emf_previous<1>_15" BEL "emf_previous<1>_14" BEL "emf_previous<1>_13"
+        BEL "emf_previous<1>_12" BEL "emf_previous<1>_11" BEL
+        "emf_previous<1>_10" BEL "emf_previous<1>_9" BEL "emf_previous<1>_8"
+        BEL "emf_previous<1>_7" BEL "emf_previous<1>_6" BEL
+        "emf_previous<1>_5" BEL "emf_previous<1>_4" BEL "emf_previous<1>_3"
+        BEL "emf_previous<1>_2" BEL "emf_previous<1>_1" BEL
+        "emf_previous<1>_0" BEL "emf_previous<0>_34" BEL "emf_previous<0>_33"
+        BEL "emf_previous<0>_32" BEL "emf_previous<0>_31" BEL
+        "emf_previous<0>_30" BEL "emf_previous<0>_29" BEL "emf_previous<0>_28"
+        BEL "emf_previous<0>_27" BEL "emf_previous<0>_26" BEL
+        "emf_previous<0>_25" BEL "emf_previous<0>_24" BEL "emf_previous<0>_23"
+        BEL "emf_previous<0>_22" BEL "emf_previous<0>_21" BEL
+        "emf_previous<0>_20" BEL "emf_previous<0>_19" BEL "emf_previous<0>_18"
+        BEL "emf_previous<0>_17" BEL "emf_previous<0>_16" BEL
+        "emf_previous<0>_15" BEL "emf_previous<0>_14" BEL "emf_previous<0>_13"
+        BEL "emf_previous<0>_12" BEL "emf_previous<0>_11" BEL
+        "emf_previous<0>_10" BEL "emf_previous<0>_9" BEL "emf_previous<0>_8"
+        BEL "emf_previous<0>_7" BEL "emf_previous<0>_6" BEL
+        "emf_previous<0>_5" BEL "emf_previous<0>_4" BEL "emf_previous<0>_3"
+        BEL "emf_previous<0>_2" BEL "emf_previous<0>_1" BEL
+        "emf_previous<0>_0" BEL "emf_previous<0>_341" BEL
+        "emf_previous<0>_331" BEL "emf_previous<0>_321" BEL
+        "emf_previous<0>_311" BEL "emf_previous<0>_301" BEL
+        "emf_previous<0>_291" BEL "emf_previous<0>_281" BEL
+        "emf_previous<0>_271" BEL "emf_previous<0>_261" BEL
+        "emf_previous<0>_251" BEL "emf_previous<0>_241" BEL
+        "emf_previous<0>_231" BEL "emf_previous<0>_221" BEL
+        "emf_previous<0>_211" BEL "emf_previous<0>_201" BEL
+        "emf_previous<0>_191" BEL "emf_previous<0>_181" BEL
+        "emf_previous<0>_171" BEL "emf_previous<0>_161" BEL
+        "emf_previous<0>_151" BEL "emf_previous<0>_141" BEL
+        "emf_previous<0>_131" BEL "emf_previous<0>_121" BEL
+        "emf_previous<0>_111" BEL "emf_previous<0>_101" BEL
+        "emf_previous<0>_91" BEL "emf_previous<0>_81" BEL "emf_previous<0>_71"
+        BEL "emf_previous<0>_61" BEL "emf_previous<0>_51" BEL
+        "emf_previous<0>_41" BEL "emf_previous<0>_35" BEL
+        "emf_previous<0>_210" BEL "emf_previous<0>_110" BEL
+        "emf_previous<0>_01" BEL "emf_previous<1>_341" BEL
+        "emf_previous<1>_331" BEL "emf_previous<1>_321" BEL
+        "emf_previous<1>_311" BEL "emf_previous<1>_301" BEL
+        "emf_previous<1>_291" BEL "emf_previous<1>_281" BEL
+        "emf_previous<1>_271" BEL "emf_previous<1>_261" BEL
+        "emf_previous<1>_251" BEL "emf_previous<1>_241" BEL
+        "emf_previous<1>_231" BEL "emf_previous<1>_221" BEL
+        "emf_previous<1>_211" BEL "emf_previous<1>_201" BEL
+        "emf_previous<1>_191" BEL "emf_previous<1>_181" BEL
+        "emf_previous<1>_171" BEL "emf_previous<1>_161" BEL
+        "emf_previous<1>_151" BEL "emf_previous<1>_141" BEL
+        "emf_previous<1>_131" BEL "emf_previous<1>_121" BEL
+        "emf_previous<1>_111" BEL "emf_previous<1>_101" BEL
+        "emf_previous<1>_91" BEL "emf_previous<1>_81" BEL "emf_previous<1>_71"
+        BEL "emf_previous<1>_61" BEL "emf_previous<1>_51" BEL
+        "emf_previous<1>_41" BEL "emf_previous<1>_35" BEL
+        "emf_previous<1>_210" BEL "emf_previous<1>_110" BEL
+        "emf_previous<1>_01" BEL "emf_sum<2>_341" BEL "emf_sum<2>_331" BEL
         "emf_sum<2>_321" BEL "emf_sum<2>_311" BEL "emf_sum<2>_301" BEL
         "emf_sum<2>_291" BEL "emf_sum<2>_281" BEL "emf_sum<2>_271" BEL
         "emf_sum<2>_261" BEL "emf_sum<2>_251" BEL "emf_sum<2>_241" BEL
@@ -1633,18 +1132,18 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "emf_sum<2>_81" BEL "emf_sum<2>_71" BEL "emf_sum<2>_61" BEL
         "emf_sum<2>_51" BEL "emf_sum<2>_41" BEL "emf_sum<2>_35" BEL
         "emf_sum<2>_210" BEL "emf_sum<2>_110" BEL "emf_sum<2>_01" BEL
-        "emf_sum<1>_341" BEL "emf_sum<1>_331" BEL "emf_sum<1>_321" BEL
-        "emf_sum<1>_311" BEL "emf_sum<1>_301" BEL "emf_sum<1>_291" BEL
-        "emf_sum<1>_281" BEL "emf_sum<1>_271" BEL "emf_sum<1>_261" BEL
-        "emf_sum<1>_251" BEL "emf_sum<1>_241" BEL "emf_sum<1>_231" BEL
-        "emf_sum<1>_221" BEL "emf_sum<1>_211" BEL "emf_sum<1>_201" BEL
-        "emf_sum<1>_191" BEL "emf_sum<1>_181" BEL "emf_sum<1>_171" BEL
-        "emf_sum<1>_161" BEL "emf_sum<1>_151" BEL "emf_sum<1>_141" BEL
-        "emf_sum<1>_131" BEL "emf_sum<1>_121" BEL "emf_sum<1>_111" BEL
-        "emf_sum<1>_101" BEL "emf_sum<1>_91" BEL "emf_sum<1>_81" BEL
-        "emf_sum<1>_71" BEL "emf_sum<1>_61" BEL "emf_sum<1>_51" BEL
-        "emf_sum<1>_41" BEL "emf_sum<1>_35" BEL "emf_sum<1>_210" BEL
-        "emf_sum<1>_110" BEL "emf_sum<1>_01" BEL "emf_sum<0>_34" BEL
+        "emf_sum<1>_34" BEL "emf_sum<1>_33" BEL "emf_sum<1>_32" BEL
+        "emf_sum<1>_31" BEL "emf_sum<1>_30" BEL "emf_sum<1>_29" BEL
+        "emf_sum<1>_28" BEL "emf_sum<1>_27" BEL "emf_sum<1>_26" BEL
+        "emf_sum<1>_25" BEL "emf_sum<1>_24" BEL "emf_sum<1>_23" BEL
+        "emf_sum<1>_22" BEL "emf_sum<1>_21" BEL "emf_sum<1>_20" BEL
+        "emf_sum<1>_19" BEL "emf_sum<1>_18" BEL "emf_sum<1>_17" BEL
+        "emf_sum<1>_16" BEL "emf_sum<1>_15" BEL "emf_sum<1>_14" BEL
+        "emf_sum<1>_13" BEL "emf_sum<1>_12" BEL "emf_sum<1>_11" BEL
+        "emf_sum<1>_10" BEL "emf_sum<1>_9" BEL "emf_sum<1>_8" BEL
+        "emf_sum<1>_7" BEL "emf_sum<1>_6" BEL "emf_sum<1>_5" BEL
+        "emf_sum<1>_4" BEL "emf_sum<1>_3" BEL "emf_sum<1>_2" BEL
+        "emf_sum<1>_1" BEL "emf_sum<1>_0" BEL "emf_sum<0>_34" BEL
         "emf_sum<0>_33" BEL "emf_sum<0>_32" BEL "emf_sum<0>_31" BEL
         "emf_sum<0>_30" BEL "emf_sum<0>_29" BEL "emf_sum<0>_28" BEL
         "emf_sum<0>_27" BEL "emf_sum<0>_26" BEL "emf_sum<0>_25" BEL
@@ -1668,130 +1167,131 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "emf_sum<0>_81" BEL "emf_sum<0>_71" BEL "emf_sum<0>_61" BEL
         "emf_sum<0>_51" BEL "emf_sum<0>_41" BEL "emf_sum<0>_35" BEL
         "emf_sum<0>_210" BEL "emf_sum<0>_110" BEL "emf_sum<0>_01" BEL
-        "u_inverter/Time_cnt_0" BEL "u_inverter/Time_cnt_1" BEL
-        "u_inverter/Time_cnt_2" BEL "u_inverter/Time_cnt_3" BEL
-        "u_inverter/Time_cnt_4" BEL "u_inductor/Time_cnt_0" BEL
-        "u_inductor/Time_cnt_1" BEL "u_inductor/Time_cnt_2" BEL
-        "u_inductor/Time_cnt_3" BEL "u_inductor/Time_cnt_4" BEL
-        "u_back_emf_3/Time_cnt_0" BEL "u_back_emf_3/Time_cnt_1" BEL
-        "u_back_emf_3/Time_cnt_2" BEL "u_back_emf_3/Time_cnt_3" BEL
-        "u_back_emf_3/Time_cnt_4" BEL "u_clock/CLOCK/clkout3_buf" BEL
-        "u_pci/Data_20_15" BEL "u_pci/Data_20_14" BEL "u_pci/Data_20_13" BEL
-        "u_pci/Data_20_12" BEL "u_pci/Data_20_11" BEL "u_pci/Data_20_10" BEL
-        "u_pci/Data_20_9" BEL "u_pci/Data_20_8" BEL "u_pci/Data_20_7" BEL
-        "u_pci/Data_20_6" BEL "u_pci/Data_20_5" BEL "u_pci/Data_20_4" BEL
-        "u_pci/Data_20_3" BEL "u_pci/Data_20_2" BEL "u_pci/Data_20_1" BEL
-        "u_pci/Data_20_0" BEL "u_pci/Data_18_15" BEL "u_pci/Data_18_14" BEL
-        "u_pci/Data_18_13" BEL "u_pci/Data_18_12" BEL "u_pci/Data_18_11" BEL
-        "u_pci/Data_18_10" BEL "u_pci/Data_18_9" BEL "u_pci/Data_18_8" BEL
-        "u_pci/Data_18_7" BEL "u_pci/Data_18_6" BEL "u_pci/Data_18_5" BEL
-        "u_pci/Data_18_4" BEL "u_pci/Data_18_3" BEL "u_pci/Data_18_2" BEL
-        "u_pci/Data_18_1" BEL "u_pci/Data_18_0" BEL "u_pci/Data_17_15" BEL
-        "u_pci/Data_17_14" BEL "u_pci/Data_17_13" BEL "u_pci/Data_17_12" BEL
-        "u_pci/Data_17_11" BEL "u_pci/Data_17_10" BEL "u_pci/Data_17_9" BEL
-        "u_pci/Data_17_8" BEL "u_pci/Data_17_7" BEL "u_pci/Data_17_6" BEL
-        "u_pci/Data_17_5" BEL "u_pci/Data_17_4" BEL "u_pci/Data_17_3" BEL
-        "u_pci/Data_17_2" BEL "u_pci/Data_17_1" BEL "u_pci/Data_17_0" BEL
+        "emf_sum<1>_341" BEL "emf_sum<1>_331" BEL "emf_sum<1>_321" BEL
+        "emf_sum<1>_311" BEL "emf_sum<1>_301" BEL "emf_sum<1>_291" BEL
+        "emf_sum<1>_281" BEL "emf_sum<1>_271" BEL "emf_sum<1>_261" BEL
+        "emf_sum<1>_251" BEL "emf_sum<1>_241" BEL "emf_sum<1>_231" BEL
+        "emf_sum<1>_221" BEL "emf_sum<1>_211" BEL "emf_sum<1>_201" BEL
+        "emf_sum<1>_191" BEL "emf_sum<1>_181" BEL "emf_sum<1>_171" BEL
+        "emf_sum<1>_161" BEL "emf_sum<1>_151" BEL "emf_sum<1>_141" BEL
+        "emf_sum<1>_131" BEL "emf_sum<1>_121" BEL "emf_sum<1>_111" BEL
+        "emf_sum<1>_101" BEL "emf_sum<1>_91" BEL "emf_sum<1>_81" BEL
+        "emf_sum<1>_71" BEL "emf_sum<1>_61" BEL "emf_sum<1>_51" BEL
+        "emf_sum<1>_41" BEL "emf_sum<1>_35" BEL "emf_sum<1>_210" BEL
+        "emf_sum<1>_110" BEL "emf_sum<1>_01" BEL "u_inverter/Time_cnt_0" BEL
+        "u_inverter/Time_cnt_1" BEL "u_inverter/Time_cnt_2" BEL
+        "u_inverter/Time_cnt_3" BEL "u_inverter/Time_cnt_4" BEL
+        "u_inductor/Time_cnt_0" BEL "u_inductor/Time_cnt_1" BEL
+        "u_inductor/Time_cnt_2" BEL "u_inductor/Time_cnt_3" BEL
+        "u_inductor/Time_cnt_4" BEL "u_clock/CLOCK/clkout3_buf" BEL
         "u_pci/Data_19_15" BEL "u_pci/Data_19_14" BEL "u_pci/Data_19_13" BEL
         "u_pci/Data_19_12" BEL "u_pci/Data_19_11" BEL "u_pci/Data_19_10" BEL
         "u_pci/Data_19_9" BEL "u_pci/Data_19_8" BEL "u_pci/Data_19_7" BEL
         "u_pci/Data_19_6" BEL "u_pci/Data_19_5" BEL "u_pci/Data_19_4" BEL
         "u_pci/Data_19_3" BEL "u_pci/Data_19_2" BEL "u_pci/Data_19_1" BEL
-        "u_pci/Data_19_0" BEL "u_pci/Data_16_15" BEL "u_pci/Data_16_14" BEL
+        "u_pci/Data_19_0" BEL "u_pci/Data_18_15" BEL "u_pci/Data_18_14" BEL
+        "u_pci/Data_18_13" BEL "u_pci/Data_18_12" BEL "u_pci/Data_18_11" BEL
+        "u_pci/Data_18_10" BEL "u_pci/Data_18_9" BEL "u_pci/Data_18_8" BEL
+        "u_pci/Data_18_7" BEL "u_pci/Data_18_6" BEL "u_pci/Data_18_5" BEL
+        "u_pci/Data_18_4" BEL "u_pci/Data_18_3" BEL "u_pci/Data_18_2" BEL
+        "u_pci/Data_18_1" BEL "u_pci/Data_18_0" BEL "u_pci/Data_20_15" BEL
+        "u_pci/Data_20_14" BEL "u_pci/Data_20_13" BEL "u_pci/Data_20_12" BEL
+        "u_pci/Data_20_11" BEL "u_pci/Data_20_10" BEL "u_pci/Data_20_9" BEL
+        "u_pci/Data_20_8" BEL "u_pci/Data_20_7" BEL "u_pci/Data_20_6" BEL
+        "u_pci/Data_20_5" BEL "u_pci/Data_20_4" BEL "u_pci/Data_20_3" BEL
+        "u_pci/Data_20_2" BEL "u_pci/Data_20_1" BEL "u_pci/Data_20_0" BEL
+        "u_pci/Data_17_15" BEL "u_pci/Data_17_14" BEL "u_pci/Data_17_13" BEL
+        "u_pci/Data_17_12" BEL "u_pci/Data_17_11" BEL "u_pci/Data_17_10" BEL
+        "u_pci/Data_17_9" BEL "u_pci/Data_17_8" BEL "u_pci/Data_17_7" BEL
+        "u_pci/Data_17_6" BEL "u_pci/Data_17_5" BEL "u_pci/Data_17_4" BEL
+        "u_pci/Data_17_3" BEL "u_pci/Data_17_2" BEL "u_pci/Data_17_1" BEL
+        "u_pci/Data_17_0" BEL "u_pci/Data_16_15" BEL "u_pci/Data_16_14" BEL
         "u_pci/Data_16_13" BEL "u_pci/Data_16_12" BEL "u_pci/Data_16_11" BEL
         "u_pci/Data_16_10" BEL "u_pci/Data_16_9" BEL "u_pci/Data_16_8" BEL
         "u_pci/Data_16_7" BEL "u_pci/Data_16_6" BEL "u_pci/Data_16_5" BEL
         "u_pci/Data_16_4" BEL "u_pci/Data_16_3" BEL "u_pci/Data_16_2" BEL
-        "u_pci/Data_16_1" BEL "u_pci/Data_16_0" BEL "u_pci/Data_15_15" BEL
-        "u_pci/Data_15_14" BEL "u_pci/Data_15_13" BEL "u_pci/Data_15_12" BEL
-        "u_pci/Data_15_11" BEL "u_pci/Data_15_10" BEL "u_pci/Data_15_9" BEL
-        "u_pci/Data_15_8" BEL "u_pci/Data_15_7" BEL "u_pci/Data_15_6" BEL
-        "u_pci/Data_15_5" BEL "u_pci/Data_15_4" BEL "u_pci/Data_15_3" BEL
-        "u_pci/Data_15_2" BEL "u_pci/Data_15_1" BEL "u_pci/Data_15_0" BEL
-        "u_pci/Data_13_15" BEL "u_pci/Data_13_14" BEL "u_pci/Data_13_13" BEL
-        "u_pci/Data_13_12" BEL "u_pci/Data_13_11" BEL "u_pci/Data_13_10" BEL
-        "u_pci/Data_13_9" BEL "u_pci/Data_13_8" BEL "u_pci/Data_13_7" BEL
-        "u_pci/Data_13_6" BEL "u_pci/Data_13_5" BEL "u_pci/Data_13_4" BEL
-        "u_pci/Data_13_3" BEL "u_pci/Data_13_2" BEL "u_pci/Data_13_1" BEL
-        "u_pci/Data_13_0" BEL "u_pci/Data_12_15" BEL "u_pci/Data_12_14" BEL
-        "u_pci/Data_12_13" BEL "u_pci/Data_12_12" BEL "u_pci/Data_12_11" BEL
-        "u_pci/Data_12_10" BEL "u_pci/Data_12_9" BEL "u_pci/Data_12_8" BEL
-        "u_pci/Data_12_7" BEL "u_pci/Data_12_6" BEL "u_pci/Data_12_5" BEL
-        "u_pci/Data_12_4" BEL "u_pci/Data_12_3" BEL "u_pci/Data_12_2" BEL
-        "u_pci/Data_12_1" BEL "u_pci/Data_12_0" BEL "u_pci/Data_14_15" BEL
+        "u_pci/Data_16_1" BEL "u_pci/Data_16_0" BEL "u_pci/Data_14_15" BEL
         "u_pci/Data_14_14" BEL "u_pci/Data_14_13" BEL "u_pci/Data_14_12" BEL
         "u_pci/Data_14_11" BEL "u_pci/Data_14_10" BEL "u_pci/Data_14_9" BEL
         "u_pci/Data_14_8" BEL "u_pci/Data_14_7" BEL "u_pci/Data_14_6" BEL
         "u_pci/Data_14_5" BEL "u_pci/Data_14_4" BEL "u_pci/Data_14_3" BEL
         "u_pci/Data_14_2" BEL "u_pci/Data_14_1" BEL "u_pci/Data_14_0" BEL
+        "u_pci/Data_13_15" BEL "u_pci/Data_13_14" BEL "u_pci/Data_13_13" BEL
+        "u_pci/Data_13_12" BEL "u_pci/Data_13_11" BEL "u_pci/Data_13_10" BEL
+        "u_pci/Data_13_9" BEL "u_pci/Data_13_8" BEL "u_pci/Data_13_7" BEL
+        "u_pci/Data_13_6" BEL "u_pci/Data_13_5" BEL "u_pci/Data_13_4" BEL
+        "u_pci/Data_13_3" BEL "u_pci/Data_13_2" BEL "u_pci/Data_13_1" BEL
+        "u_pci/Data_13_0" BEL "u_pci/Data_15_15" BEL "u_pci/Data_15_14" BEL
+        "u_pci/Data_15_13" BEL "u_pci/Data_15_12" BEL "u_pci/Data_15_11" BEL
+        "u_pci/Data_15_10" BEL "u_pci/Data_15_9" BEL "u_pci/Data_15_8" BEL
+        "u_pci/Data_15_7" BEL "u_pci/Data_15_6" BEL "u_pci/Data_15_5" BEL
+        "u_pci/Data_15_4" BEL "u_pci/Data_15_3" BEL "u_pci/Data_15_2" BEL
+        "u_pci/Data_15_1" BEL "u_pci/Data_15_0" BEL "u_pci/Data_12_15" BEL
+        "u_pci/Data_12_14" BEL "u_pci/Data_12_13" BEL "u_pci/Data_12_12" BEL
+        "u_pci/Data_12_11" BEL "u_pci/Data_12_10" BEL "u_pci/Data_12_9" BEL
+        "u_pci/Data_12_8" BEL "u_pci/Data_12_7" BEL "u_pci/Data_12_6" BEL
+        "u_pci/Data_12_5" BEL "u_pci/Data_12_4" BEL "u_pci/Data_12_3" BEL
+        "u_pci/Data_12_2" BEL "u_pci/Data_12_1" BEL "u_pci/Data_12_0" BEL
         "u_pci/Data_11_15" BEL "u_pci/Data_11_14" BEL "u_pci/Data_11_13" BEL
         "u_pci/Data_11_12" BEL "u_pci/Data_11_11" BEL "u_pci/Data_11_10" BEL
         "u_pci/Data_11_9" BEL "u_pci/Data_11_8" BEL "u_pci/Data_11_7" BEL
         "u_pci/Data_11_6" BEL "u_pci/Data_11_5" BEL "u_pci/Data_11_4" BEL
         "u_pci/Data_11_3" BEL "u_pci/Data_11_2" BEL "u_pci/Data_11_1" BEL
-        "u_pci/Data_11_0" BEL "u_pci/Data_10_15" BEL "u_pci/Data_10_14" BEL
-        "u_pci/Data_10_13" BEL "u_pci/Data_10_12" BEL "u_pci/Data_10_11" BEL
-        "u_pci/Data_10_10" BEL "u_pci/Data_10_9" BEL "u_pci/Data_10_8" BEL
-        "u_pci/Data_10_7" BEL "u_pci/Data_10_6" BEL "u_pci/Data_10_5" BEL
-        "u_pci/Data_10_4" BEL "u_pci/Data_10_3" BEL "u_pci/Data_10_2" BEL
-        "u_pci/Data_10_1" BEL "u_pci/Data_10_0" BEL "u_pci/Data_8_15" BEL
+        "u_pci/Data_11_0" BEL "u_pci/Data_9_15" BEL "u_pci/Data_9_14" BEL
+        "u_pci/Data_9_13" BEL "u_pci/Data_9_12" BEL "u_pci/Data_9_11" BEL
+        "u_pci/Data_9_10" BEL "u_pci/Data_9_9" BEL "u_pci/Data_9_8" BEL
+        "u_pci/Data_9_7" BEL "u_pci/Data_9_6" BEL "u_pci/Data_9_5" BEL
+        "u_pci/Data_9_4" BEL "u_pci/Data_9_3" BEL "u_pci/Data_9_2" BEL
+        "u_pci/Data_9_1" BEL "u_pci/Data_9_0" BEL "u_pci/Data_8_15" BEL
         "u_pci/Data_8_14" BEL "u_pci/Data_8_13" BEL "u_pci/Data_8_12" BEL
         "u_pci/Data_8_11" BEL "u_pci/Data_8_10" BEL "u_pci/Data_8_9" BEL
         "u_pci/Data_8_8" BEL "u_pci/Data_8_7" BEL "u_pci/Data_8_6" BEL
         "u_pci/Data_8_5" BEL "u_pci/Data_8_4" BEL "u_pci/Data_8_3" BEL
         "u_pci/Data_8_2" BEL "u_pci/Data_8_1" BEL "u_pci/Data_8_0" BEL
-        "u_pci/Data_7_15" BEL "u_pci/Data_7_14" BEL "u_pci/Data_7_13" BEL
-        "u_pci/Data_7_12" BEL "u_pci/Data_7_11" BEL "u_pci/Data_7_10" BEL
-        "u_pci/Data_7_9" BEL "u_pci/Data_7_8" BEL "u_pci/Data_7_7" BEL
-        "u_pci/Data_7_6" BEL "u_pci/Data_7_5" BEL "u_pci/Data_7_4" BEL
-        "u_pci/Data_7_3" BEL "u_pci/Data_7_2" BEL "u_pci/Data_7_1" BEL
-        "u_pci/Data_7_0" BEL "u_pci/Data_9_15" BEL "u_pci/Data_9_14" BEL
-        "u_pci/Data_9_13" BEL "u_pci/Data_9_12" BEL "u_pci/Data_9_11" BEL
-        "u_pci/Data_9_10" BEL "u_pci/Data_9_9" BEL "u_pci/Data_9_8" BEL
-        "u_pci/Data_9_7" BEL "u_pci/Data_9_6" BEL "u_pci/Data_9_5" BEL
-        "u_pci/Data_9_4" BEL "u_pci/Data_9_3" BEL "u_pci/Data_9_2" BEL
-        "u_pci/Data_9_1" BEL "u_pci/Data_9_0" BEL "u_pci/Data_6_15" BEL
+        "u_pci/Data_10_15" BEL "u_pci/Data_10_14" BEL "u_pci/Data_10_13" BEL
+        "u_pci/Data_10_12" BEL "u_pci/Data_10_11" BEL "u_pci/Data_10_10" BEL
+        "u_pci/Data_10_9" BEL "u_pci/Data_10_8" BEL "u_pci/Data_10_7" BEL
+        "u_pci/Data_10_6" BEL "u_pci/Data_10_5" BEL "u_pci/Data_10_4" BEL
+        "u_pci/Data_10_3" BEL "u_pci/Data_10_2" BEL "u_pci/Data_10_1" BEL
+        "u_pci/Data_10_0" BEL "u_pci/Data_7_15" BEL "u_pci/Data_7_14" BEL
+        "u_pci/Data_7_13" BEL "u_pci/Data_7_12" BEL "u_pci/Data_7_11" BEL
+        "u_pci/Data_7_10" BEL "u_pci/Data_7_9" BEL "u_pci/Data_7_8" BEL
+        "u_pci/Data_7_7" BEL "u_pci/Data_7_6" BEL "u_pci/Data_7_5" BEL
+        "u_pci/Data_7_4" BEL "u_pci/Data_7_3" BEL "u_pci/Data_7_2" BEL
+        "u_pci/Data_7_1" BEL "u_pci/Data_7_0" BEL "u_pci/Data_6_15" BEL
         "u_pci/Data_6_14" BEL "u_pci/Data_6_13" BEL "u_pci/Data_6_12" BEL
         "u_pci/Data_6_11" BEL "u_pci/Data_6_10" BEL "u_pci/Data_6_9" BEL
         "u_pci/Data_6_8" BEL "u_pci/Data_6_7" BEL "u_pci/Data_6_6" BEL
         "u_pci/Data_6_5" BEL "u_pci/Data_6_4" BEL "u_pci/Data_6_3" BEL
         "u_pci/Data_6_2" BEL "u_pci/Data_6_1" BEL "u_pci/Data_6_0" BEL
-        "u_pci/Data_5_15" BEL "u_pci/Data_5_14" BEL "u_pci/Data_5_13" BEL
-        "u_pci/Data_5_12" BEL "u_pci/Data_5_11" BEL "u_pci/Data_5_10" BEL
-        "u_pci/Data_5_9" BEL "u_pci/Data_5_8" BEL "u_pci/Data_5_7" BEL
-        "u_pci/Data_5_6" BEL "u_pci/Data_5_5" BEL "u_pci/Data_5_4" BEL
-        "u_pci/Data_5_3" BEL "u_pci/Data_5_2" BEL "u_pci/Data_5_1" BEL
-        "u_pci/Data_5_0" BEL "u_pci/Data_3_15" BEL "u_pci/Data_3_14" BEL
-        "u_pci/Data_3_13" BEL "u_pci/Data_3_12" BEL "u_pci/Data_3_11" BEL
-        "u_pci/Data_3_10" BEL "u_pci/Data_3_9" BEL "u_pci/Data_3_8" BEL
-        "u_pci/Data_3_7" BEL "u_pci/Data_3_6" BEL "u_pci/Data_3_5" BEL
-        "u_pci/Data_3_4" BEL "u_pci/Data_3_3" BEL "u_pci/Data_3_2" BEL
-        "u_pci/Data_3_1" BEL "u_pci/Data_3_0" BEL "u_pci/Data_2_15" BEL
-        "u_pci/Data_2_14" BEL "u_pci/Data_2_13" BEL "u_pci/Data_2_12" BEL
-        "u_pci/Data_2_11" BEL "u_pci/Data_2_10" BEL "u_pci/Data_2_9" BEL
-        "u_pci/Data_2_8" BEL "u_pci/Data_2_7" BEL "u_pci/Data_2_6" BEL
-        "u_pci/Data_2_5" BEL "u_pci/Data_2_4" BEL "u_pci/Data_2_3" BEL
-        "u_pci/Data_2_2" BEL "u_pci/Data_2_1" BEL "u_pci/Data_2_0" BEL
         "u_pci/Data_4_15" BEL "u_pci/Data_4_14" BEL "u_pci/Data_4_13" BEL
         "u_pci/Data_4_12" BEL "u_pci/Data_4_11" BEL "u_pci/Data_4_10" BEL
         "u_pci/Data_4_9" BEL "u_pci/Data_4_8" BEL "u_pci/Data_4_7" BEL
         "u_pci/Data_4_6" BEL "u_pci/Data_4_5" BEL "u_pci/Data_4_4" BEL
         "u_pci/Data_4_3" BEL "u_pci/Data_4_2" BEL "u_pci/Data_4_1" BEL
-        "u_pci/Data_4_0" BEL "u_pci/Data_1_15" BEL "u_pci/Data_1_14" BEL
+        "u_pci/Data_4_0" BEL "u_pci/Data_3_15" BEL "u_pci/Data_3_14" BEL
+        "u_pci/Data_3_13" BEL "u_pci/Data_3_12" BEL "u_pci/Data_3_11" BEL
+        "u_pci/Data_3_10" BEL "u_pci/Data_3_9" BEL "u_pci/Data_3_8" BEL
+        "u_pci/Data_3_7" BEL "u_pci/Data_3_6" BEL "u_pci/Data_3_5" BEL
+        "u_pci/Data_3_4" BEL "u_pci/Data_3_3" BEL "u_pci/Data_3_2" BEL
+        "u_pci/Data_3_1" BEL "u_pci/Data_3_0" BEL "u_pci/Data_5_15" BEL
+        "u_pci/Data_5_14" BEL "u_pci/Data_5_13" BEL "u_pci/Data_5_12" BEL
+        "u_pci/Data_5_11" BEL "u_pci/Data_5_10" BEL "u_pci/Data_5_9" BEL
+        "u_pci/Data_5_8" BEL "u_pci/Data_5_7" BEL "u_pci/Data_5_6" BEL
+        "u_pci/Data_5_5" BEL "u_pci/Data_5_4" BEL "u_pci/Data_5_3" BEL
+        "u_pci/Data_5_2" BEL "u_pci/Data_5_1" BEL "u_pci/Data_5_0" BEL
+        "u_pci/Data_2_15" BEL "u_pci/Data_2_14" BEL "u_pci/Data_2_13" BEL
+        "u_pci/Data_2_12" BEL "u_pci/Data_2_11" BEL "u_pci/Data_2_10" BEL
+        "u_pci/Data_2_9" BEL "u_pci/Data_2_8" BEL "u_pci/Data_2_7" BEL
+        "u_pci/Data_2_6" BEL "u_pci/Data_2_5" BEL "u_pci/Data_2_4" BEL
+        "u_pci/Data_2_3" BEL "u_pci/Data_2_2" BEL "u_pci/Data_2_1" BEL
+        "u_pci/Data_2_0" BEL "u_pci/Data_1_15" BEL "u_pci/Data_1_14" BEL
         "u_pci/Data_1_13" BEL "u_pci/Data_1_12" BEL "u_pci/Data_1_11" BEL
         "u_pci/Data_1_10" BEL "u_pci/Data_1_9" BEL "u_pci/Data_1_8" BEL
         "u_pci/Data_1_7" BEL "u_pci/Data_1_6" BEL "u_pci/Data_1_5" BEL
         "u_pci/Data_1_4" BEL "u_pci/Data_1_3" BEL "u_pci/Data_1_2" BEL
-        "u_pci/Data_1_1" BEL "u_pci/Data_1_0" BEL "u_pci/Loopback_Data_15" BEL
-        "u_pci/Loopback_Data_14" BEL "u_pci/Loopback_Data_13" BEL
-        "u_pci/Loopback_Data_12" BEL "u_pci/Loopback_Data_11" BEL
-        "u_pci/Loopback_Data_10" BEL "u_pci/Loopback_Data_9" BEL
-        "u_pci/Loopback_Data_8" BEL "u_pci/Loopback_Data_7" BEL
-        "u_pci/Loopback_Data_6" BEL "u_pci/Loopback_Data_5" BEL
-        "u_pci/Loopback_Data_4" BEL "u_pci/Loopback_Data_3" BEL
-        "u_pci/Loopback_Data_2" BEL "u_pci/Loopback_Data_1" BEL
-        "u_pci/Loopback_Data_0" BEL "u_pci/write_sync" BEL "u_pci/write_meta"
-        BEL "u_pwm_deadzn/u_phase_a/pwm_meta" BEL
+        "u_pci/Data_1_1" BEL "u_pci/Data_1_0" BEL "u_pci/write_sync" BEL
+        "u_pci/write_meta" BEL "u_pwm_deadzn/u_phase_a/pwm_meta" BEL
         "u_pwm_deadzn/u_phase_a/remaining_0" BEL
         "u_pwm_deadzn/u_phase_a/remaining_1" BEL
         "u_pwm_deadzn/u_phase_a/remaining_2" BEL
@@ -1894,36 +1394,8 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "u_pwm_deadzn/u_phase_e/previous_pwm" BEL
         "u_pwm_deadzn/u_phase_e/gate_lo" BEL "u_pwm_deadzn/u_phase_e/gate_hi"
         BEL "u_pwm_deadzn/reset_release_1" BEL "u_pwm_deadzn/reset_release_0"
-        BEL "div5/Time_cnt_2" BEL "div5/Time_cnt_1" BEL "div5/Time_cnt_3" BEL
-        "div5/Time_cnt_0" BEL "div5/U2_S35_Q17_34" BEL "div5/U2_S35_Q17_33"
-        BEL "div5/U2_S35_Q17_32" BEL "div5/U2_S35_Q17_31" BEL
-        "div5/U2_S35_Q17_30" BEL "div5/U2_S35_Q17_29" BEL "div5/U2_S35_Q17_28"
-        BEL "div5/U2_S35_Q17_27" BEL "div5/U2_S35_Q17_26" BEL
-        "div5/U2_S35_Q17_25" BEL "div5/U2_S35_Q17_24" BEL "div5/U2_S35_Q17_23"
-        BEL "div5/U2_S35_Q17_22" BEL "div5/U2_S35_Q17_21" BEL
-        "div5/U2_S35_Q17_20" BEL "div5/U2_S35_Q17_19" BEL "div5/U2_S35_Q17_18"
-        BEL "div5/U2_S35_Q17_17" BEL "div5/U2_S35_Q17_16" BEL
-        "div5/U2_S35_Q17_15" BEL "div5/U2_S35_Q17_14" BEL "div5/U2_S35_Q17_13"
-        BEL "div5/U2_S35_Q17_12" BEL "div5/U2_S35_Q17_11" BEL
-        "div5/U2_S35_Q17_10" BEL "div5/U2_S35_Q17_9" BEL "div5/U2_S35_Q17_8"
-        BEL "div5/U2_S35_Q17_7" BEL "div5/U2_S35_Q17_6" BEL
-        "div5/U2_S35_Q17_5" BEL "div5/U2_S35_Q17_4" BEL "div5/U2_S35_Q17_3"
-        BEL "div5/U2_S35_Q17_2" BEL "div5/U2_S35_Q17_1" BEL
-        "div5/U2_S35_Q17_0" BEL "div5/U1_S35_Q17_34" BEL "div5/U1_S35_Q17_33"
-        BEL "div5/U1_S35_Q17_32" BEL "div5/U1_S35_Q17_31" BEL
-        "div5/U1_S35_Q17_30" BEL "div5/U1_S35_Q17_29" BEL "div5/U1_S35_Q17_28"
-        BEL "div5/U1_S35_Q17_27" BEL "div5/U1_S35_Q17_26" BEL
-        "div5/U1_S35_Q17_25" BEL "div5/U1_S35_Q17_24" BEL "div5/U1_S35_Q17_23"
-        BEL "div5/U1_S35_Q17_22" BEL "div5/U1_S35_Q17_21" BEL
-        "div5/U1_S35_Q17_20" BEL "div5/U1_S35_Q17_19" BEL "div5/U1_S35_Q17_18"
-        BEL "div5/U1_S35_Q17_17" BEL "div5/U1_S35_Q17_16" BEL
-        "div5/U1_S35_Q17_15" BEL "div5/U1_S35_Q17_14" BEL "div5/U1_S35_Q17_13"
-        BEL "div5/U1_S35_Q17_12" BEL "div5/U1_S35_Q17_11" BEL
-        "div5/U1_S35_Q17_10" BEL "div5/U1_S35_Q17_9" BEL "div5/U1_S35_Q17_8"
-        BEL "div5/U1_S35_Q17_7" BEL "div5/U1_S35_Q17_6" BEL
-        "div5/U1_S35_Q17_5" BEL "div5/U1_S35_Q17_4" BEL "div5/U1_S35_Q17_3"
-        BEL "div5/U1_S35_Q17_2" BEL "div5/U1_S35_Q17_1" BEL
-        "div5/U1_S35_Q17_0" BEL "div5/U3_S35_Q17_34" BEL "div5/U3_S35_Q17_33"
+        BEL "div5/Time_cnt_3" BEL "div5/Time_cnt_2" BEL "div5/Time_cnt_1" BEL
+        "div5/Time_cnt_0" BEL "div5/U3_S35_Q17_34" BEL "div5/U3_S35_Q17_33"
         BEL "div5/U3_S35_Q17_32" BEL "div5/U3_S35_Q17_31" BEL
         "div5/U3_S35_Q17_30" BEL "div5/U3_S35_Q17_29" BEL "div5/U3_S35_Q17_28"
         BEL "div5/U3_S35_Q17_27" BEL "div5/U3_S35_Q17_26" BEL
@@ -1937,7 +1409,35 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         BEL "div5/U3_S35_Q17_7" BEL "div5/U3_S35_Q17_6" BEL
         "div5/U3_S35_Q17_5" BEL "div5/U3_S35_Q17_4" BEL "div5/U3_S35_Q17_3"
         BEL "div5/U3_S35_Q17_2" BEL "div5/U3_S35_Q17_1" BEL
-        "div5/U3_S35_Q17_0" BEL "div5/rounded_product_55" BEL
+        "div5/U3_S35_Q17_0" BEL "div5/U1_S35_Q17_34" BEL "div5/U1_S35_Q17_33"
+        BEL "div5/U1_S35_Q17_32" BEL "div5/U1_S35_Q17_31" BEL
+        "div5/U1_S35_Q17_30" BEL "div5/U1_S35_Q17_29" BEL "div5/U1_S35_Q17_28"
+        BEL "div5/U1_S35_Q17_27" BEL "div5/U1_S35_Q17_26" BEL
+        "div5/U1_S35_Q17_25" BEL "div5/U1_S35_Q17_24" BEL "div5/U1_S35_Q17_23"
+        BEL "div5/U1_S35_Q17_22" BEL "div5/U1_S35_Q17_21" BEL
+        "div5/U1_S35_Q17_20" BEL "div5/U1_S35_Q17_19" BEL "div5/U1_S35_Q17_18"
+        BEL "div5/U1_S35_Q17_17" BEL "div5/U1_S35_Q17_16" BEL
+        "div5/U1_S35_Q17_15" BEL "div5/U1_S35_Q17_14" BEL "div5/U1_S35_Q17_13"
+        BEL "div5/U1_S35_Q17_12" BEL "div5/U1_S35_Q17_11" BEL
+        "div5/U1_S35_Q17_10" BEL "div5/U1_S35_Q17_9" BEL "div5/U1_S35_Q17_8"
+        BEL "div5/U1_S35_Q17_7" BEL "div5/U1_S35_Q17_6" BEL
+        "div5/U1_S35_Q17_5" BEL "div5/U1_S35_Q17_4" BEL "div5/U1_S35_Q17_3"
+        BEL "div5/U1_S35_Q17_2" BEL "div5/U1_S35_Q17_1" BEL
+        "div5/U1_S35_Q17_0" BEL "div5/U2_S35_Q17_34" BEL "div5/U2_S35_Q17_33"
+        BEL "div5/U2_S35_Q17_32" BEL "div5/U2_S35_Q17_31" BEL
+        "div5/U2_S35_Q17_30" BEL "div5/U2_S35_Q17_29" BEL "div5/U2_S35_Q17_28"
+        BEL "div5/U2_S35_Q17_27" BEL "div5/U2_S35_Q17_26" BEL
+        "div5/U2_S35_Q17_25" BEL "div5/U2_S35_Q17_24" BEL "div5/U2_S35_Q17_23"
+        BEL "div5/U2_S35_Q17_22" BEL "div5/U2_S35_Q17_21" BEL
+        "div5/U2_S35_Q17_20" BEL "div5/U2_S35_Q17_19" BEL "div5/U2_S35_Q17_18"
+        BEL "div5/U2_S35_Q17_17" BEL "div5/U2_S35_Q17_16" BEL
+        "div5/U2_S35_Q17_15" BEL "div5/U2_S35_Q17_14" BEL "div5/U2_S35_Q17_13"
+        BEL "div5/U2_S35_Q17_12" BEL "div5/U2_S35_Q17_11" BEL
+        "div5/U2_S35_Q17_10" BEL "div5/U2_S35_Q17_9" BEL "div5/U2_S35_Q17_8"
+        BEL "div5/U2_S35_Q17_7" BEL "div5/U2_S35_Q17_6" BEL
+        "div5/U2_S35_Q17_5" BEL "div5/U2_S35_Q17_4" BEL "div5/U2_S35_Q17_3"
+        BEL "div5/U2_S35_Q17_2" BEL "div5/U2_S35_Q17_1" BEL
+        "div5/U2_S35_Q17_0" BEL "div5/rounded_product_55" BEL
         "div5/rounded_product_54" BEL "div5/rounded_product_53" BEL
         "div5/rounded_product_52" BEL "div5/rounded_product_51" BEL
         "div5/rounded_product_50" BEL "div5/rounded_product_49" BEL
@@ -1974,51 +1474,76 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "div5/full_product_25" BEL "div5/full_product_24" BEL
         "div5/full_product_23" BEL "div5/full_product_22" BEL
         "div5/full_product_21" BEL "div5/full_product_20" BEL
-        "div5/full_product_19" BEL "div5/full_product_18" BEL "div5/mul_b_34"
-        BEL "div5/mul_b_27" BEL "div5/mul_b_26" BEL "div5/mul_b_25" BEL
+        "div5/full_product_19" BEL "div5/full_product_18" BEL
+        "div5/low_product_19" BEL "div5/low_product_7" BEL
+        "div5/low_product_6" BEL "div5/low_product_5" BEL "div5/low_product_4"
+        BEL "div5/low_product_3" BEL "div5/mul_b_34" BEL "div5/mul_b_28" BEL
+        "div5/mul_b_27" BEL "div5/mul_b_26" BEL "div5/mul_b_25" BEL
         "div5/mul_b_24" BEL "div5/mul_b_23" BEL "div5/mul_b_22" BEL
         "div5/mul_b_21" BEL "div5/mul_b_20" BEL "div5/mul_b_19" BEL
         "div5/mul_b_18" BEL "div5/mul_b_17" BEL "div5/mul_b_16" BEL
         "div5/mul_b_15" BEL "div5/mul_b_14" BEL "div5/mul_b_13" BEL
         "div5/mul_b_12" BEL "div5/mul_b_11" BEL "div5/mul_b_10" BEL
-        "div5/mul_b_9" BEL "div5/mul_b_8" BEL "div5/sum_all_37" BEL
+        "div5/mul_b_9" BEL "div5/mul_b_8" BEL "div5/mul_b_7" BEL
+        "div5/mul_b_6" BEL "div5/mul_b_5" BEL "div5/mul_b_4" BEL
+        "div5/mul_b_3" BEL "div5/mul_b_2" BEL "div5/mul_b_1" BEL
+        "div5/mul_b_0" BEL "div5/sum_all_37" BEL "div5/sum_all_31" BEL
         "div5/sum_all_30" BEL "div5/sum_all_29" BEL "div5/sum_all_28" BEL
         "div5/sum_all_27" BEL "div5/sum_all_26" BEL "div5/sum_all_25" BEL
         "div5/sum_all_24" BEL "div5/sum_all_23" BEL "div5/sum_all_22" BEL
         "div5/sum_all_21" BEL "div5/sum_all_20" BEL "div5/sum_all_19" BEL
         "div5/sum_all_18" BEL "div5/sum_all_17" BEL "div5/sum_all_16" BEL
         "div5/sum_all_15" BEL "div5/sum_all_14" BEL "div5/sum_all_13" BEL
-        "div5/sum_all_12" BEL "div5/sum_all_11" BEL "div5/pair_sum_37" BEL
-        "div5/pair_sum_35" BEL "div5/pair_sum_34" BEL "div5/pair_sum_33" BEL
-        "div5/pair_sum_32" BEL "div5/pair_sum_31" BEL "div5/pair_sum_30" BEL
-        "div5/pair_sum_29" BEL "div5/pair_sum_28" BEL "div5/pair_sum_27" BEL
-        "div5/pair_sum_26" BEL "div5/pair_sum_25" BEL "div5/pair_sum_24" BEL
-        "div5/pair_sum_23" BEL "div5/pair_sum_22" BEL "div5/pair_sum_21" BEL
-        "div5/pair_sum_20" BEL "div5/pair_sum_19" BEL "div5/pair_sum_18" BEL
-        "div5/pair_sum_17" BEL "div5/pair_sum_16" BEL "div5/pair_sum_15" BEL
-        "div5/pair_sum_14" BEL "div5/pair_sum_13" BEL "div5/pair_sum_12" BEL
-        "div5/pair_sum_11" BEL "div5/tail_d_37" BEL "div5/tail_d_27" BEL
-        "div5/tail_d_26" BEL "div5/tail_d_25" BEL "div5/tail_d_24" BEL
-        "div5/tail_d_23" BEL "div5/tail_d_22" BEL "div5/tail_d_21" BEL
-        "div5/tail_d_20" BEL "div5/tail_d_19" BEL "div5/tail_d_18" BEL
-        "div5/tail_d_17" BEL "div5/tail_d_16" BEL "div5/tail_d_15" BEL
-        "div5/tail_d_14" BEL "div5/tail_d_13" BEL "div5/tail_d_12" BEL
-        "div5/tail_d_11" BEL "div5/mul_a" BEL "div5/group_tag_0_0" BEL
-        "div5/group_tag_0_1" BEL "div5/tail_e_37" BEL "div5/tail_e_27" BEL
-        "div5/tail_e_26" BEL "div5/tail_e_25" BEL "div5/tail_e_24" BEL
-        "div5/tail_e_23" BEL "div5/tail_e_22" BEL "div5/tail_e_21" BEL
-        "div5/tail_e_20" BEL "div5/tail_e_19" BEL "div5/tail_e_18" BEL
-        "div5/tail_e_17" BEL "div5/tail_e_16" BEL "div5/tail_e_15" BEL
-        "div5/tail_e_14" BEL "div5/tail_e_13" BEL "div5/tail_e_12" BEL
-        "div5/tail_e_11" BEL "div5/pair_cd_37" BEL "div5/pair_cd_35" BEL
-        "div5/pair_cd_34" BEL "div5/pair_cd_33" BEL "div5/pair_cd_32" BEL
-        "div5/pair_cd_31" BEL "div5/pair_cd_30" BEL "div5/pair_cd_29" BEL
-        "div5/pair_cd_28" BEL "div5/pair_cd_27" BEL "div5/pair_cd_26" BEL
-        "div5/pair_cd_25" BEL "div5/pair_cd_24" BEL "div5/pair_cd_23" BEL
-        "div5/pair_cd_22" BEL "div5/pair_cd_21" BEL "div5/pair_cd_20" BEL
-        "div5/pair_cd_19" BEL "div5/pair_cd_18" BEL "div5/pair_cd_17" BEL
-        "div5/pair_cd_16" BEL "div5/pair_cd_15" BEL "div5/pair_cd_14" BEL
-        "div5/pair_cd_13" BEL "div5/pair_cd_12" BEL "div5/pair_cd_11" BEL
+        "div5/sum_all_12" BEL "div5/sum_all_11" BEL "div5/sum_all_10" BEL
+        "div5/sum_all_9" BEL "div5/sum_all_8" BEL "div5/sum_all_7" BEL
+        "div5/sum_all_6" BEL "div5/sum_all_5" BEL "div5/sum_all_4" BEL
+        "div5/sum_all_3" BEL "div5/sum_all_2" BEL "div5/sum_all_1" BEL
+        "div5/sum_all_0" BEL "div5/pair_sum_37" BEL "div5/pair_sum_35" BEL
+        "div5/pair_sum_34" BEL "div5/pair_sum_33" BEL "div5/pair_sum_32" BEL
+        "div5/pair_sum_31" BEL "div5/pair_sum_30" BEL "div5/pair_sum_29" BEL
+        "div5/pair_sum_28" BEL "div5/pair_sum_27" BEL "div5/pair_sum_26" BEL
+        "div5/pair_sum_25" BEL "div5/pair_sum_24" BEL "div5/pair_sum_23" BEL
+        "div5/pair_sum_22" BEL "div5/pair_sum_21" BEL "div5/pair_sum_20" BEL
+        "div5/pair_sum_19" BEL "div5/pair_sum_18" BEL "div5/pair_sum_17" BEL
+        "div5/pair_sum_16" BEL "div5/pair_sum_15" BEL "div5/pair_sum_14" BEL
+        "div5/pair_sum_13" BEL "div5/pair_sum_12" BEL "div5/pair_sum_11" BEL
+        "div5/pair_sum_10" BEL "div5/pair_sum_9" BEL "div5/pair_sum_8" BEL
+        "div5/pair_sum_7" BEL "div5/pair_sum_6" BEL "div5/pair_sum_5" BEL
+        "div5/pair_sum_4" BEL "div5/pair_sum_3" BEL "div5/pair_sum_2" BEL
+        "div5/pair_sum_1" BEL "div5/pair_sum_0" BEL "div5/tail_d_37" BEL
+        "div5/tail_d_28" BEL "div5/tail_d_27" BEL "div5/tail_d_26" BEL
+        "div5/tail_d_25" BEL "div5/tail_d_24" BEL "div5/tail_d_23" BEL
+        "div5/tail_d_22" BEL "div5/tail_d_21" BEL "div5/tail_d_20" BEL
+        "div5/tail_d_19" BEL "div5/tail_d_18" BEL "div5/tail_d_17" BEL
+        "div5/tail_d_16" BEL "div5/tail_d_15" BEL "div5/tail_d_14" BEL
+        "div5/tail_d_13" BEL "div5/tail_d_12" BEL "div5/tail_d_11" BEL
+        "div5/tail_d_10" BEL "div5/tail_d_9" BEL "div5/tail_d_8" BEL
+        "div5/tail_d_7" BEL "div5/tail_d_6" BEL "div5/tail_d_5" BEL
+        "div5/tail_d_4" BEL "div5/tail_d_3" BEL "div5/tail_d_2" BEL
+        "div5/tail_d_1" BEL "div5/tail_d_0" BEL "div5/mul_a" BEL
+        "div5/group_tag_0_0" BEL "div5/group_tag_0_1" BEL "div5/tail_e_37" BEL
+        "div5/tail_e_28" BEL "div5/tail_e_27" BEL "div5/tail_e_26" BEL
+        "div5/tail_e_25" BEL "div5/tail_e_24" BEL "div5/tail_e_23" BEL
+        "div5/tail_e_22" BEL "div5/tail_e_21" BEL "div5/tail_e_20" BEL
+        "div5/tail_e_19" BEL "div5/tail_e_18" BEL "div5/tail_e_17" BEL
+        "div5/tail_e_16" BEL "div5/tail_e_15" BEL "div5/tail_e_14" BEL
+        "div5/tail_e_13" BEL "div5/tail_e_12" BEL "div5/tail_e_11" BEL
+        "div5/tail_e_10" BEL "div5/tail_e_9" BEL "div5/tail_e_8" BEL
+        "div5/tail_e_7" BEL "div5/tail_e_6" BEL "div5/tail_e_5" BEL
+        "div5/tail_e_4" BEL "div5/tail_e_3" BEL "div5/tail_e_2" BEL
+        "div5/tail_e_1" BEL "div5/tail_e_0" BEL "div5/pair_cd_37" BEL
+        "div5/pair_cd_35" BEL "div5/pair_cd_34" BEL "div5/pair_cd_33" BEL
+        "div5/pair_cd_32" BEL "div5/pair_cd_31" BEL "div5/pair_cd_30" BEL
+        "div5/pair_cd_29" BEL "div5/pair_cd_28" BEL "div5/pair_cd_27" BEL
+        "div5/pair_cd_26" BEL "div5/pair_cd_25" BEL "div5/pair_cd_24" BEL
+        "div5/pair_cd_23" BEL "div5/pair_cd_22" BEL "div5/pair_cd_21" BEL
+        "div5/pair_cd_20" BEL "div5/pair_cd_19" BEL "div5/pair_cd_18" BEL
+        "div5/pair_cd_17" BEL "div5/pair_cd_16" BEL "div5/pair_cd_15" BEL
+        "div5/pair_cd_14" BEL "div5/pair_cd_13" BEL "div5/pair_cd_12" BEL
+        "div5/pair_cd_11" BEL "div5/pair_cd_10" BEL "div5/pair_cd_9" BEL
+        "div5/pair_cd_8" BEL "div5/pair_cd_7" BEL "div5/pair_cd_6" BEL
+        "div5/pair_cd_5" BEL "div5/pair_cd_4" BEL "div5/pair_cd_3" BEL
+        "div5/pair_cd_2" BEL "div5/pair_cd_1" BEL "div5/pair_cd_0" BEL
         "div5/pair_ab_37" BEL "div5/pair_ab_35" BEL "div5/pair_ab_34" BEL
         "div5/pair_ab_33" BEL "div5/pair_ab_32" BEL "div5/pair_ab_31" BEL
         "div5/pair_ab_30" BEL "div5/pair_ab_29" BEL "div5/pair_ab_28" BEL
@@ -2027,8 +1552,12 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "div5/pair_ab_21" BEL "div5/pair_ab_20" BEL "div5/pair_ab_19" BEL
         "div5/pair_ab_18" BEL "div5/pair_ab_17" BEL "div5/pair_ab_16" BEL
         "div5/pair_ab_15" BEL "div5/pair_ab_14" BEL "div5/pair_ab_13" BEL
-        "div5/pair_ab_12" BEL "div5/pair_ab_11" BEL "u_cordic_tdm/ang17_r_16"
-        BEL "u_cordic_tdm/ang17_r_15" BEL "u_cordic_tdm/ang17_r_14" BEL
+        "div5/pair_ab_12" BEL "div5/pair_ab_11" BEL "div5/pair_ab_10" BEL
+        "div5/pair_ab_9" BEL "div5/pair_ab_8" BEL "div5/pair_ab_7" BEL
+        "div5/pair_ab_6" BEL "div5/pair_ab_5" BEL "div5/pair_ab_4" BEL
+        "div5/pair_ab_3" BEL "div5/pair_ab_2" BEL "div5/pair_ab_1" BEL
+        "div5/pair_ab_0" BEL "u_cordic_tdm/ang17_r_16" BEL
+        "u_cordic_tdm/ang17_r_15" BEL "u_cordic_tdm/ang17_r_14" BEL
         "u_cordic_tdm/ang17_r_13" BEL "u_cordic_tdm/ang17_r_12" BEL
         "u_cordic_tdm/ang17_r_11" BEL "u_cordic_tdm/ang17_r_10" BEL
         "u_cordic_tdm/ang17_r_9" BEL "u_cordic_tdm/ang17_r_8" BEL
@@ -2056,42 +1585,6 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "u_cordic_tdm/out_idx_0" BEL "u_cordic_tdm/frame_cnt_4" BEL
         "u_cordic_tdm/frame_cnt_3" BEL "u_cordic_tdm/frame_cnt_2" BEL
         "u_cordic_tdm/frame_cnt_1" BEL "u_cordic_tdm/frame_cnt_0" BEL
-        "u_cordic_tdm/sin_Cx3_q17_17" BEL "u_cordic_tdm/sin_Cx3_q17_16" BEL
-        "u_cordic_tdm/sin_Cx3_q17_15" BEL "u_cordic_tdm/sin_Cx3_q17_14" BEL
-        "u_cordic_tdm/sin_Cx3_q17_13" BEL "u_cordic_tdm/sin_Cx3_q17_12" BEL
-        "u_cordic_tdm/sin_Cx3_q17_11" BEL "u_cordic_tdm/sin_Cx3_q17_10" BEL
-        "u_cordic_tdm/sin_Cx3_q17_9" BEL "u_cordic_tdm/sin_Cx3_q17_8" BEL
-        "u_cordic_tdm/sin_Cx3_q17_7" BEL "u_cordic_tdm/sin_Cx3_q17_6" BEL
-        "u_cordic_tdm/sin_Cx3_q17_5" BEL "u_cordic_tdm/sin_Cx3_q17_4" BEL
-        "u_cordic_tdm/sin_Cx3_q17_3" BEL "u_cordic_tdm/sin_Cx3_q17_2" BEL
-        "u_cordic_tdm/sin_Cx3_q17_1" BEL "u_cordic_tdm/sin_Cx3_q17_0" BEL
-        "u_cordic_tdm/sin_Bx3_q17_17" BEL "u_cordic_tdm/sin_Bx3_q17_16" BEL
-        "u_cordic_tdm/sin_Bx3_q17_15" BEL "u_cordic_tdm/sin_Bx3_q17_14" BEL
-        "u_cordic_tdm/sin_Bx3_q17_13" BEL "u_cordic_tdm/sin_Bx3_q17_12" BEL
-        "u_cordic_tdm/sin_Bx3_q17_11" BEL "u_cordic_tdm/sin_Bx3_q17_10" BEL
-        "u_cordic_tdm/sin_Bx3_q17_9" BEL "u_cordic_tdm/sin_Bx3_q17_8" BEL
-        "u_cordic_tdm/sin_Bx3_q17_7" BEL "u_cordic_tdm/sin_Bx3_q17_6" BEL
-        "u_cordic_tdm/sin_Bx3_q17_5" BEL "u_cordic_tdm/sin_Bx3_q17_4" BEL
-        "u_cordic_tdm/sin_Bx3_q17_3" BEL "u_cordic_tdm/sin_Bx3_q17_2" BEL
-        "u_cordic_tdm/sin_Bx3_q17_1" BEL "u_cordic_tdm/sin_Bx3_q17_0" BEL
-        "u_cordic_tdm/sin_Dx3_q17_17" BEL "u_cordic_tdm/sin_Dx3_q17_16" BEL
-        "u_cordic_tdm/sin_Dx3_q17_15" BEL "u_cordic_tdm/sin_Dx3_q17_14" BEL
-        "u_cordic_tdm/sin_Dx3_q17_13" BEL "u_cordic_tdm/sin_Dx3_q17_12" BEL
-        "u_cordic_tdm/sin_Dx3_q17_11" BEL "u_cordic_tdm/sin_Dx3_q17_10" BEL
-        "u_cordic_tdm/sin_Dx3_q17_9" BEL "u_cordic_tdm/sin_Dx3_q17_8" BEL
-        "u_cordic_tdm/sin_Dx3_q17_7" BEL "u_cordic_tdm/sin_Dx3_q17_6" BEL
-        "u_cordic_tdm/sin_Dx3_q17_5" BEL "u_cordic_tdm/sin_Dx3_q17_4" BEL
-        "u_cordic_tdm/sin_Dx3_q17_3" BEL "u_cordic_tdm/sin_Dx3_q17_2" BEL
-        "u_cordic_tdm/sin_Dx3_q17_1" BEL "u_cordic_tdm/sin_Dx3_q17_0" BEL
-        "u_cordic_tdm/sin_Ax3_q17_17" BEL "u_cordic_tdm/sin_Ax3_q17_16" BEL
-        "u_cordic_tdm/sin_Ax3_q17_15" BEL "u_cordic_tdm/sin_Ax3_q17_14" BEL
-        "u_cordic_tdm/sin_Ax3_q17_13" BEL "u_cordic_tdm/sin_Ax3_q17_12" BEL
-        "u_cordic_tdm/sin_Ax3_q17_11" BEL "u_cordic_tdm/sin_Ax3_q17_10" BEL
-        "u_cordic_tdm/sin_Ax3_q17_9" BEL "u_cordic_tdm/sin_Ax3_q17_8" BEL
-        "u_cordic_tdm/sin_Ax3_q17_7" BEL "u_cordic_tdm/sin_Ax3_q17_6" BEL
-        "u_cordic_tdm/sin_Ax3_q17_5" BEL "u_cordic_tdm/sin_Ax3_q17_4" BEL
-        "u_cordic_tdm/sin_Ax3_q17_3" BEL "u_cordic_tdm/sin_Ax3_q17_2" BEL
-        "u_cordic_tdm/sin_Ax3_q17_1" BEL "u_cordic_tdm/sin_Ax3_q17_0" BEL
         "u_cordic_tdm/sin_e_q17_17" BEL "u_cordic_tdm/sin_e_q17_16" BEL
         "u_cordic_tdm/sin_e_q17_15" BEL "u_cordic_tdm/sin_e_q17_14" BEL
         "u_cordic_tdm/sin_e_q17_13" BEL "u_cordic_tdm/sin_e_q17_12" BEL
@@ -2138,51 +1631,6 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "u_cordic_tdm/sin_a_q17_3" BEL "u_cordic_tdm/sin_a_q17_2" BEL
         "u_cordic_tdm/sin_a_q17_1" BEL "u_cordic_tdm/sin_a_q17_0" BEL
         "u_cordic_tdm/rst_sync_ip" BEL "u_cordic_tdm/rst_sync2" BEL
-        "u_cordic_tdm/sin_Ex3_q17_17" BEL "u_cordic_tdm/sin_Ex3_q17_16" BEL
-        "u_cordic_tdm/sin_Ex3_q17_15" BEL "u_cordic_tdm/sin_Ex3_q17_14" BEL
-        "u_cordic_tdm/sin_Ex3_q17_13" BEL "u_cordic_tdm/sin_Ex3_q17_12" BEL
-        "u_cordic_tdm/sin_Ex3_q17_11" BEL "u_cordic_tdm/sin_Ex3_q17_10" BEL
-        "u_cordic_tdm/sin_Ex3_q17_9" BEL "u_cordic_tdm/sin_Ex3_q17_8" BEL
-        "u_cordic_tdm/sin_Ex3_q17_7" BEL "u_cordic_tdm/sin_Ex3_q17_6" BEL
-        "u_cordic_tdm/sin_Ex3_q17_5" BEL "u_cordic_tdm/sin_Ex3_q17_4" BEL
-        "u_cordic_tdm/sin_Ex3_q17_3" BEL "u_cordic_tdm/sin_Ex3_q17_2" BEL
-        "u_cordic_tdm/sin_Ex3_q17_1" BEL "u_cordic_tdm/sin_Ex3_q17_0" BEL
-        "u_cordic_tdm/buf_sin_d3_17" BEL "u_cordic_tdm/buf_sin_d3_16" BEL
-        "u_cordic_tdm/buf_sin_d3_15" BEL "u_cordic_tdm/buf_sin_d3_14" BEL
-        "u_cordic_tdm/buf_sin_d3_13" BEL "u_cordic_tdm/buf_sin_d3_12" BEL
-        "u_cordic_tdm/buf_sin_d3_11" BEL "u_cordic_tdm/buf_sin_d3_10" BEL
-        "u_cordic_tdm/buf_sin_d3_9" BEL "u_cordic_tdm/buf_sin_d3_8" BEL
-        "u_cordic_tdm/buf_sin_d3_7" BEL "u_cordic_tdm/buf_sin_d3_6" BEL
-        "u_cordic_tdm/buf_sin_d3_5" BEL "u_cordic_tdm/buf_sin_d3_4" BEL
-        "u_cordic_tdm/buf_sin_d3_3" BEL "u_cordic_tdm/buf_sin_d3_2" BEL
-        "u_cordic_tdm/buf_sin_d3_1" BEL "u_cordic_tdm/buf_sin_d3_0" BEL
-        "u_cordic_tdm/buf_sin_c3_17" BEL "u_cordic_tdm/buf_sin_c3_16" BEL
-        "u_cordic_tdm/buf_sin_c3_15" BEL "u_cordic_tdm/buf_sin_c3_14" BEL
-        "u_cordic_tdm/buf_sin_c3_13" BEL "u_cordic_tdm/buf_sin_c3_12" BEL
-        "u_cordic_tdm/buf_sin_c3_11" BEL "u_cordic_tdm/buf_sin_c3_10" BEL
-        "u_cordic_tdm/buf_sin_c3_9" BEL "u_cordic_tdm/buf_sin_c3_8" BEL
-        "u_cordic_tdm/buf_sin_c3_7" BEL "u_cordic_tdm/buf_sin_c3_6" BEL
-        "u_cordic_tdm/buf_sin_c3_5" BEL "u_cordic_tdm/buf_sin_c3_4" BEL
-        "u_cordic_tdm/buf_sin_c3_3" BEL "u_cordic_tdm/buf_sin_c3_2" BEL
-        "u_cordic_tdm/buf_sin_c3_1" BEL "u_cordic_tdm/buf_sin_c3_0" BEL
-        "u_cordic_tdm/buf_sin_b3_17" BEL "u_cordic_tdm/buf_sin_b3_16" BEL
-        "u_cordic_tdm/buf_sin_b3_15" BEL "u_cordic_tdm/buf_sin_b3_14" BEL
-        "u_cordic_tdm/buf_sin_b3_13" BEL "u_cordic_tdm/buf_sin_b3_12" BEL
-        "u_cordic_tdm/buf_sin_b3_11" BEL "u_cordic_tdm/buf_sin_b3_10" BEL
-        "u_cordic_tdm/buf_sin_b3_9" BEL "u_cordic_tdm/buf_sin_b3_8" BEL
-        "u_cordic_tdm/buf_sin_b3_7" BEL "u_cordic_tdm/buf_sin_b3_6" BEL
-        "u_cordic_tdm/buf_sin_b3_5" BEL "u_cordic_tdm/buf_sin_b3_4" BEL
-        "u_cordic_tdm/buf_sin_b3_3" BEL "u_cordic_tdm/buf_sin_b3_2" BEL
-        "u_cordic_tdm/buf_sin_b3_1" BEL "u_cordic_tdm/buf_sin_b3_0" BEL
-        "u_cordic_tdm/buf_sin_a3_17" BEL "u_cordic_tdm/buf_sin_a3_16" BEL
-        "u_cordic_tdm/buf_sin_a3_15" BEL "u_cordic_tdm/buf_sin_a3_14" BEL
-        "u_cordic_tdm/buf_sin_a3_13" BEL "u_cordic_tdm/buf_sin_a3_12" BEL
-        "u_cordic_tdm/buf_sin_a3_11" BEL "u_cordic_tdm/buf_sin_a3_10" BEL
-        "u_cordic_tdm/buf_sin_a3_9" BEL "u_cordic_tdm/buf_sin_a3_8" BEL
-        "u_cordic_tdm/buf_sin_a3_7" BEL "u_cordic_tdm/buf_sin_a3_6" BEL
-        "u_cordic_tdm/buf_sin_a3_5" BEL "u_cordic_tdm/buf_sin_a3_4" BEL
-        "u_cordic_tdm/buf_sin_a3_3" BEL "u_cordic_tdm/buf_sin_a3_2" BEL
-        "u_cordic_tdm/buf_sin_a3_1" BEL "u_cordic_tdm/buf_sin_a3_0" BEL
         "u_cordic_tdm/buf_sin_e_17" BEL "u_cordic_tdm/buf_sin_e_16" BEL
         "u_cordic_tdm/buf_sin_e_15" BEL "u_cordic_tdm/buf_sin_e_14" BEL
         "u_cordic_tdm/buf_sin_e_13" BEL "u_cordic_tdm/buf_sin_e_12" BEL
@@ -2503,30 +1951,41 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "u_pwm_deadzn/u_phase_a/started" BEL "u_pwm_deadzn/u_phase_a/due" BEL
         "u_pwm_deadzn/u_phase_b/due" BEL "u_pwm_deadzn/u_phase_c/due" BEL
         "u_pwm_deadzn/u_phase_d/due" BEL "u_pwm_deadzn/u_phase_e/due" BEL
-        "u_pci/write_seen" BEL "u_inductor/Time_cnt_1_1" BEL
-        "u_inductor/Time_cnt_3_1" BEL "u_inductor/Time_cnt_0_1" BEL
-        "u_inductor/Time_cnt_4_1" BEL "u_inductor/Time_cnt_2_1" BEL
-        "u_inductor/Time_cnt_1_2" BEL "u_inductor/Time_cnt_3_2" BEL
-        "u_inductor/Time_cnt_0_2" BEL "u_inductor/Time_cnt_4_2" BEL
-        "u_inductor/Time_cnt_2_2" BEL "u_back_EMF/Time_cnt_0_1" BEL
-        "u_back_EMF/Time_cnt_1_1" BEL "u_back_EMF/Time_cnt_3_1" BEL
-        "u_back_EMF/Time_cnt_2_1" BEL "u_back_EMF/Time_cnt_4_1" BEL
-        "u_inductor/Time_cnt_3_3" BEL "u_inductor/Time_cnt_0_3" BEL
-        "u_inductor/Time_cnt_2_3" BEL "u_inductor/Time_cnt_1_3" BEL
-        "u_cordic_tdm/frame_cnt_1_1" BEL "u_inductor/Time_cnt_4_3" BEL
-        "div5/Mshreg_valid_9" BEL "div5/valid_91" BEL
-        "div5/Mshreg_group_tag_9_0" BEL "div5/group_tag_9_01" BEL
-        "div5/Mshreg_group_tag_9_1" BEL "div5/group_tag_9_11" BEL
-        "div5/rst_n_inv_shift1" BEL "div5/rst_n_inv_shift2" BEL
+        "u_pci/write_seen" BEL "div5/Mshreg_low_delay_3_19" BEL
+        "div5/low_delay_3_191" BEL "div5/Mshreg_group_tag_9_1" BEL
+        "div5/group_tag_9_11" BEL "div5/Mshreg_group_tag_9_0" BEL
+        "div5/group_tag_9_01" BEL "div5/Mshreg_low_delay_3_7" BEL
+        "div5/low_delay_3_71" BEL "div5/Mshreg_low_delay_3_6" BEL
+        "div5/low_delay_3_61" BEL "div5/Mshreg_low_delay_3_5" BEL
+        "div5/low_delay_3_51" BEL "div5/Mshreg_low_delay_3_4" BEL
+        "div5/low_delay_3_41" BEL "div5/Mshreg_low_delay_3_3" BEL
+        "div5/low_delay_3_31" BEL "div5/Mshreg_valid_9" BEL "div5/valid_91"
+        BEL "div5/rst_n_inv_shift1" BEL "div5/rst_n_inv_shift2" BEL
         "div5/rst_n_inv_shift3" BEL "div5/rst_n_inv_shift4" BEL
         "div5/rst_n_inv_shift5" BEL "div5/rst_n_inv_shift6" BEL
         "div5/rst_n_inv_shift7" BEL "div5/rst_n_inv_shift8" BEL
-        "div5/rst_n_inv_shift9" BEL "div5/group_tag_9_0" BEL
-        "div5/group_tag_9_1" BEL "div5/valid_9" PIN
+        "div5/rst_n_inv_shift9" BEL "div5/low_delay_3_19" BEL
+        "div5/low_delay_3_3" BEL "div5/low_delay_3_4" BEL "div5/low_delay_3_5"
+        BEL "div5/low_delay_3_6" BEL "div5/low_delay_3_7" BEL
+        "div5/group_tag_9_0" BEL "div5/group_tag_9_1" BEL "div5/valid_9" PIN
         "div5/division5/blk00000001/blk00000005_pins<110>" BEL
         "div5/division5/blk00000001/blk00000006" BEL
         "div5/division5/blk00000001/blk00000007" BEL
-        "div5/division5/blk00000001/blk00000008" PIN
+        "div5/division5/blk00000001/blk00000008" BEL
+        "div5/division5/blk00000001/blk00000009" BEL
+        "div5/division5/blk00000001/blk0000000a" BEL
+        "div5/division5/blk00000001/blk0000000b" BEL
+        "div5/division5/blk00000001/blk0000000c" BEL
+        "div5/division5/blk00000001/blk0000000d" BEL
+        "div5/division5/blk00000001/blk0000000e" BEL
+        "div5/division5/blk00000001/blk0000000f" BEL
+        "div5/division5/blk00000001/blk00000010" BEL
+        "div5/division5/blk00000001/blk00000011" BEL
+        "div5/division5/blk00000001/blk00000012" BEL
+        "div5/division5/blk00000001/blk00000013" BEL
+        "div5/division5/blk00000001/blk00000014" BEL
+        "div5/division5/blk00000001/blk00000015" BEL
+        "div5/division5/blk00000001/blk00000016" PIN
         "u_inductor_de/phaseDE/de_core.u_mul_VSI_DE/blk00000001/blk00000005_pins<110>"
         BEL
         "u_inductor_de/phaseDE/de_core.u_mul_VSI_DE/blk00000001/blk00000006"
@@ -4007,7 +3466,6 @@ TIMEGRP u_clock_CLOCK_clkout2 = BEL "u_inductor/mul_b1_0" BEL
         "u_cordic_tdm/u_cordic_ip/blk000017b8" BEL
         "u_cordic_tdm/u_cordic_ip/blk000017ba" PIN
         "u_back_EMF/u_mul_backEMF/blk00000001/blk00000004_pins<92>" PIN
-        "u_back_emf_3/u_bEMF3/blk00000001/blk00000004_pins<92>" PIN
         "div5/division5/blk00000001/blk00000004_pins<110>" PIN
         "u_inductor/abc_core.u_mul_VSI_ABC/blk00000001/blk00000004_pins<110>"
         PIN

@@ -1,7 +1,7 @@
 Release 14.7 par P.20131013 (nt)
 Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
 
-WIN10::  Mon Nov 30 15:28:20 2026
+WIN10::  Tue Dec 01 17:48:07 2026
 
 par -w -intstyle ise -ol high -mt off Top_5PMSM_map.ncd Top_5PMSM.ncd
 Top_5PMSM.pcf 
@@ -22,36 +22,36 @@ Device speed data version:  "PRODUCTION 1.23 2013-10-13".
 Device Utilization Summary:
 
 Slice Logic Utilization:
-  Number of Slice Registers:                 6,293 out of  30,064   20%
-    Number used as Flip Flops:               6,293
+  Number of Slice Registers:                 5,694 out of  30,064   18%
+    Number used as Flip Flops:               5,694
     Number used as Latches:                      0
     Number used as Latch-thrus:                  0
     Number used as AND/OR logics:                0
-  Number of Slice LUTs:                      5,708 out of  15,032   37%
-    Number used as logic:                    5,237 out of  15,032   34%
-      Number using O6 output only:           4,358
+  Number of Slice LUTs:                      5,067 out of  15,032   33%
+    Number used as logic:                    4,793 out of  15,032   31%
+      Number using O6 output only:           3,982
       Number using O5 output only:             106
-      Number using O5 and O6:                  773
+      Number using O5 and O6:                  705
       Number used as ROM:                        0
-    Number used as Memory:                       5 out of   3,664    1%
+    Number used as Memory:                       9 out of   3,664    1%
       Number used as Dual Port RAM:              0
       Number used as Single Port RAM:            0
-      Number used as Shift Register:             5
-        Number using O6 output only:             5
+      Number used as Shift Register:             9
+        Number using O6 output only:             7
         Number using O5 output only:             0
-        Number using O5 and O6:                  0
-    Number used exclusively as route-thrus:    466
-      Number with same-slice register load:    439
-      Number with same-slice carry load:        27
+        Number using O5 and O6:                  2
+    Number used exclusively as route-thrus:    265
+      Number with same-slice register load:    241
+      Number with same-slice carry load:        24
       Number with other load:                    0
 
 Slice Logic Distribution:
-  Number of occupied Slices:                 1,813 out of   3,758   48%
-  Number of MUXCYs used:                     3,280 out of   7,516   43%
-  Number of LUT Flip Flop pairs used:        6,489
-    Number with an unused Flip Flop:           876 out of   6,489   13%
-    Number with an unused LUT:                 781 out of   6,489   12%
-    Number of fully used LUT-FF pairs:       4,832 out of   6,489   74%
+  Number of occupied Slices:                 1,879 out of   3,758   50%
+  Number of MUXCYs used:                     3,600 out of   7,516   47%
+  Number of LUT Flip Flop pairs used:        6,501
+    Number with an unused Flip Flop:         1,251 out of   6,501   19%
+    Number with an unused LUT:               1,434 out of   6,501   22%
+    Number of fully used LUT-FF pairs:       3,816 out of   6,501   58%
     Number of slice register sites lost
       to control set restrictions:               0 out of  30,064    0%
 
@@ -85,7 +85,7 @@ Specific Feature Utilization:
   Number of BUFHs:                               0 out of     160    0%
   Number of BUFPLLs:                             0 out of       8    0%
   Number of BUFPLL_MCBs:                         0 out of       4    0%
-  Number of DSP48A1s:                            8 out of      38   21%
+  Number of DSP48A1s:                            7 out of      38   18%
   Number of ICAPs:                               0 out of       1    0%
   Number of MCBs:                                0 out of       2    0%
   Number of PCILOGICSEs:                         0 out of       2    0%
@@ -104,29 +104,29 @@ Finished initial Timing Analysis.  REAL time: 2 secs
 Starting Router
 
 
-Phase  1  : 29365 unrouted;      REAL time: 3 secs 
+Phase  1  : 25134 unrouted;      REAL time: 2 secs 
 
-Phase  2  : 25836 unrouted;      REAL time: 3 secs 
+Phase  2  : 21992 unrouted;      REAL time: 3 secs 
 
-Phase  3  : 7222 unrouted;      REAL time: 12 secs 
+Phase  3  : 5093 unrouted;      REAL time: 12 secs 
 
-Phase  4  : 7254 unrouted; (Setup:223, Hold:0, Component Switching Limit:0)     REAL time: 13 secs 
+Phase  4  : 5100 unrouted; (Setup:527, Hold:0, Component Switching Limit:0)     REAL time: 13 secs 
 
 Updating file: Top_5PMSM.ncd with current fully routed design.
 
-Phase  5  : 0 unrouted; (Setup:109, Hold:0, Component Switching Limit:0)     REAL time: 23 secs 
+Phase  5  : 0 unrouted; (Setup:524, Hold:0, Component Switching Limit:0)     REAL time: 21 secs 
 
-Phase  6  : 0 unrouted; (Setup:109, Hold:0, Component Switching Limit:0)     REAL time: 24 secs 
+Phase  6  : 0 unrouted; (Setup:524, Hold:0, Component Switching Limit:0)     REAL time: 21 secs 
 
-Phase  7  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 30 secs 
+Phase  7  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 26 secs 
 
-Phase  8  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 30 secs 
+Phase  8  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 26 secs 
 
-Phase  9  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 30 secs 
+Phase  9  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 26 secs 
 
-Phase 10  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 30 secs 
-Total REAL time to Router completion: 30 secs 
-Total CPU time to Router completion: 32 secs 
+Phase 10  : 0 unrouted; (Setup:0, Hold:0, Component Switching Limit:0)     REAL time: 26 secs 
+Total REAL time to Router completion: 26 secs 
+Total CPU time to Router completion: 27 secs 
 
 Partition Implementation Status
 -------------------------------
@@ -144,10 +144,10 @@ Generating Clock Report
 +---------------------+--------------+------+------+------------+-------------+
 |        Clock Net    |   Resource   |Locked|Fanout|Net Skew(ns)|Max Delay(ns)|
 +---------------------+--------------+------+------+------------+-------------+
-|          clk_180mhz | BUFGMUX_X3Y13| No   | 1577 |  0.242     |  1.766      |
+|          clk_180mhz | BUFGMUX_X3Y13| No   | 1418 |  0.228     |  1.754      |
 +---------------------+--------------+------+------+------------+-------------+
 |u_inverter/clk_10MHz |              |      |      |            |             |
-|               _BUFG |  BUFGMUX_X2Y2| No   |   44 |  0.091     |  1.619      |
+|               _BUFG |  BUFGMUX_X2Y2| No   |   89 |  0.173     |  1.712      |
 +---------------------+--------------+------+------+------------+-------------+
 
 * Net Skew is the difference between the minimum and maximum routing
@@ -169,8 +169,8 @@ Asterisk (*) preceding a constraint indicates it was not met.
   Constraint                                |    Check    | Worst Case |  Best Case | Timing |   Timing   
                                             |             |    Slack   | Achievable | Errors |    Score   
 ----------------------------------------------------------------------------------------------------------
-  TS_u_clock_CLOCK_clkout2 = PERIOD TIMEGRP | SETUP       |     0.330ns|     5.225ns|       0|           0
-   "u_clock_CLOCK_clkout2" TS_SYS_CLK20     | HOLD        |     0.308ns|            |       0|           0
+  TS_u_clock_CLOCK_clkout2 = PERIOD TIMEGRP | SETUP       |     0.361ns|     5.194ns|       0|           0
+   "u_clock_CLOCK_clkout2" TS_SYS_CLK20     | HOLD        |     0.270ns|            |       0|           0
        / 9 HIGH 50% INPUT_JITTER 0.5 ns     |             |            |            |        |            
 ----------------------------------------------------------------------------------------------------------
   TS_SYS_CLK20 = PERIOD TIMEGRP "SYS_CLK20" | MINLOWPULSE |    30.000ns|    20.000ns|       0|           0
@@ -188,8 +188,8 @@ Derived Constraints for TS_SYS_CLK20
 |           Constraint          | Requirement |-------------+-------------|-------------+-------------|-------------+-------------|
 |                               |             |   Direct    | Derivative  |   Direct    | Derivative  |   Direct    | Derivative  |
 +-------------------------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+
-|TS_SYS_CLK20                   |     50.000ns|     20.000ns|     47.025ns|            0|            0|            0|       189313|
-| TS_u_clock_CLOCK_clkout2      |      5.556ns|      5.225ns|          N/A|            0|            0|       189313|            0|
+|TS_SYS_CLK20                   |     50.000ns|     20.000ns|     46.746ns|            0|            0|            0|       164969|
+| TS_u_clock_CLOCK_clkout2      |      5.556ns|      5.194ns|          N/A|            0|            0|       164969|            0|
 +-------------------------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+
 
 All constraints were met.
@@ -199,10 +199,10 @@ Generating Pad Report.
 
 All signals are completely routed.
 
-Total REAL time to PAR completion: 31 secs 
-Total CPU time to PAR completion: 33 secs 
+Total REAL time to PAR completion: 27 secs 
+Total CPU time to PAR completion: 27 secs 
 
-Peak Memory Usage:  439 MB
+Peak Memory Usage:  417 MB
 
 Placer: Placement generated during map.
 Routing: Completed - No errors found.

@@ -177,7 +177,7 @@ end
 assign STM32_Databus = ((!STM32_NOE_Low) && (!STM32_NE1_Low) && STM32_NWE_Low) ? Data_out_comb : 16'hz;
 
 // =======================================================================
-// FSMC READ: asynchronous mux; STM32 must supply sufficient read wait states
+// FMC READ: asynchronous mux; STM32 must supply sufficient read wait states
 // =======================================================================
 always @(*) begin
     case(addrbus)					
@@ -228,7 +228,7 @@ always @(*) begin
 end
 
 // =======================================================================
-// FSMC WRITE: one capture per qualified strobe using the 180 MHz clock
+// FMC WRITE: one capture per qualified strobe using the 180 MHz clock
 // =======================================================================
 always @(posedge sub_clk) begin
     if (write_sync && !write_seen && write_active) begin

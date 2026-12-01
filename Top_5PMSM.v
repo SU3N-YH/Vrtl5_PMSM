@@ -19,7 +19,9 @@
 // Additional Comments: 
 //
 //////////////////////////////////////////////////////////////////////////////////
-module Top_5PMSM(
+module Top_5PMSM #(
+    parameter signed [15:0] POLE_PAIRS_S16_Q0 = 16'sd4
+) (
     input  wire         STM32_NE1_Low,
     input  wire         clk_ex,
     inout  wire [15:0]  DATAbus,
@@ -63,7 +65,9 @@ module Top_5PMSM(
     wire signed [34:0] bemf3_a_q17, bemf3_b_q17, bemf3_c_q17, bemf3_d_q17, bemf3_e_q17;
     wire signed [34:0] mutual_emf_a_q17, mutual_emf_b_q17, mutual_emf_c_q17;
     wire signed [34:0] mutual_emf_d_q17, mutual_emf_e_q17;
-    reg signed [34:0] pm_emf_a_q17, pm_emf_b_q17, pm_emf_c_q17, pm_emf_d_q17, pm_emf_e_q17;
+    // Mutual EMF is disabled in this build.
+    assign {mutual_emf_a_q17, mutual_emf_b_q17, mutual_emf_c_q17,
+            mutual_emf_d_q17, mutual_emf_e_q17} = 175'd0;
 
     wire signed [15:0] mutual_diff_q12, mutual_avg_q12, mutual_sine_q12, mutual_skew_q12;
 
@@ -78,6 +82,7 @@ module Top_5PMSM(
     wire [34:0]  V_e_q17;
 
     wire [34:0]  V_N_q17; 
+    wire [15:0]  Vn_stm32;
 
     wire [15:0]  switch_R_q15; 
     wire [15:0]  diode_voltage_q15; 
@@ -102,11 +107,12 @@ module Top_5PMSM(
     wire E_Hi, E_Lo;
     wire [15:0]  half_Vdc_q5; 
 
-    wire [34:0] phase_a_current_q17;
-    wire [34:0] phase_b_current_q17;
-    wire [34:0] phase_c_current_q17;
-    wire [34:0] phase_d_current_q17;
-    wire [34:0] phase_e_current_q17;
+    // The inductors publish Q25. The bridge feedback uses Q17.
+    wire signed [34:0] phase_a_current_q17 = $signed(phase_a_current) >>> 8;
+    wire signed [34:0] phase_b_current_q17 = $signed(phase_b_current) >>> 8;
+    wire signed [34:0] phase_c_current_q17 = $signed(phase_c_current) >>> 8;
+    wire signed [34:0] phase_d_current_q17 = $signed(phase_d_current) >>> 8;
+    wire signed [34:0] phase_e_current_q17 = $signed(phase_e_current) >>> 8;
 
     // STM32 register interface; register numbering and data bus direction are unchanged.
     PCI u_pci (
@@ -148,7 +154,7 @@ module Top_5PMSM(
         .STM32toFPGA_Signal_7(eOMG_in),
         .STM32toFPGA_Signal_8(flux_S16_Q15),
         .STM32toFPGA_Signal_9(pwm_deadtime_cycles), //decimal 180 = 1us
-        .STM32toFPGA_Signal_10(mutual_diff_q12), // word 0x058
+        .STM32toFPGA_Signal_10(mutual_diff_q12), // (Ld - Lq)/5, word 0x058
         .STM32toFPGA_Signal_11(mutual_avg_q12),  // word 0x1d2
         .STM32toFPGA_Signal_12(mutual_sine_q12), // word 0x0c2
         .STM32toFPGA_Signal_13(mutual_skew_q12), // word 0x1e6
@@ -235,11 +241,11 @@ module Top_5PMSM(
     );
 
 /////////////////////////////////////////////////////______Inductor_____//////////////////////////////////////////////
-    wire signed [34:0] total_emf_a_q17 = bEMF_a_q17 + bemf3_a_q17; // + mutual_emf_a_q17;
-    wire signed [34:0] total_emf_b_q17 = bEMF_b_q17 + bemf3_b_q17; // + mutual_emf_b_q17;
-    wire signed [34:0] total_emf_c_q17 = bEMF_c_q17 + bemf3_c_q17; // + mutual_emf_c_q17;
-    wire signed [34:0] total_emf_d_q17 = bEMF_d_q17 + bemf3_d_q17; // + mutual_emf_d_q17;
-    wire signed [34:0] total_emf_e_q17 = bEMF_e_q17 + bemf3_e_q17; // + mutual_emf_e_q17;
+    wire signed [34:0] total_emf_a_q17 = bEMF_a_q17; // + bemf3_a_q17; // + mutual_emf_a_q17;
+    wire signed [34:0] total_emf_b_q17 = bEMF_b_q17; // + bemf3_b_q17; // + mutual_emf_b_q17;
+    wire signed [34:0] total_emf_c_q17 = bEMF_c_q17; // + bemf3_c_q17; // + mutual_emf_c_q17;
+    wire signed [34:0] total_emf_d_q17 = bEMF_d_q17; // + bemf3_d_q17; // + mutual_emf_d_q17;
+    wire signed [34:0] total_emf_e_q17 = bEMF_e_q17; // + bemf3_e_q17; // + mutual_emf_e_q17;
 
 
     Inductor u_inductor (
@@ -282,11 +288,11 @@ module Top_5PMSM(
         .Uc1_S35_Q17(V_c_q17),
         .Ud1_S35_Q17(V_d_q17),
         .Ue1_S35_Q17(V_e_q17),
-        .Ua2_S35_Q17(pm_emf_a_q17),
-        .Ub2_S35_Q17(pm_emf_b_q17),
-        .Uc2_S35_Q17(pm_emf_c_q17),
-        .Ud2_S35_Q17(pm_emf_d_q17),
-        .Ue2_S35_Q17(pm_emf_e_q17),
+        .Ua2_S35_Q17(total_emf_a_q17),
+        .Ub2_S35_Q17(total_emf_b_q17),
+        .Uc2_S35_Q17(total_emf_c_q17),
+        .Ud2_S35_Q17(total_emf_d_q17),
+        .Ue2_S35_Q17(total_emf_e_q17),
         .Ua3_S35_Q17(mutual_emf_a_q17),
         .Ub3_S35_Q17(mutual_emf_b_q17),
         .Uc3_S35_Q17(mutual_emf_c_q17),
@@ -297,7 +303,6 @@ module Top_5PMSM(
         .U3_S35_Q17(SUM_mutEMF_q17)
     );
 
-    wire [15:0]  Vn_stm32; 
     // Neutral-point voltage.
     Volt_N neutral_voltage (
         .clk(clk_180mhz),
@@ -314,9 +319,11 @@ module Top_5PMSM(
     // fundamental, third-harmonic, and mutual EMF angle calculations.
     wire signed [17:0] trig_sin_a_q17, trig_sin_b_q17, trig_sin_c_q17;
     wire signed [17:0] trig_sin_d_q17, trig_sin_e_q17;
+    wire signed [17:0] trig_cos_theta_q17;
     wire signed [17:0] trig_cos_2theta_q17, trig_sin_2theta_q17;
     wire signed [17:0] trig_sin_a3_q17, trig_sin_b3_q17, trig_sin_c3_q17;
     wire signed [17:0] trig_sin_d3_q17, trig_sin_e3_q17;
+    wire               trig_batch_valid;
 
     CORDIC_TDM u_cordic_tdm (
         .clk(clk_180mhz),
@@ -329,12 +336,68 @@ module Top_5PMSM(
         .sin_e_q17(trig_sin_e_q17),
         .cos_2theta_q17(trig_cos_2theta_q17),
         .sin_2theta_q17(trig_sin_2theta_q17),
-        .batch_valid(),
+        .batch_valid(trig_batch_valid),
         .sin_Ax3_q17(trig_sin_a3_q17),
         .sin_Bx3_q17(trig_sin_b3_q17),
         .sin_Cx3_q17(trig_sin_c3_q17),
         .sin_Dx3_q17(trig_sin_d3_q17),
-        .sin_Ex3_q17(trig_sin_e3_q17)
+        .sin_Ex3_q17(trig_sin_e3_q17),
+        .cos_theta_q17(trig_cos_theta_q17)
+    );
+
+////////////////////////////////////////////Clarke and Park Transforms///////////////////////////////////////
+    wire signed [17:0] current_alpha_q9, current_beta_q9;
+    wire signed [17:0] current_d_q9, current_q_q9;
+    wire dq_valid;
+
+    Clarke u_clarke (
+        .clk_180MHz(clk_180mhz),
+        .rst_n(rst_n),
+        .I_A_S35_Q25(phase_a_current),
+        .I_B_S35_Q25(phase_b_current),
+        .I_C_S35_Q25(phase_c_current),
+        .I_D_S35_Q25(phase_d_current),
+        .I_E_S35_Q25(phase_e_current),
+        .I_alpha_S18_Q9(current_alpha_q9),
+        .I_beta_S18_Q9(current_beta_q9)
+    );
+
+    Park u_park (
+        .clk(clk_180mhz),
+        .rst_n(rst_n),
+        .trig_valid(trig_batch_valid),
+        .I_alpha_S18_Q9(current_alpha_q9),
+        .I_beta_S18_Q9(current_beta_q9),
+        .sin_theta_q17(trig_sin_a_q17),
+        .cos_theta_q17(trig_cos_theta_q17),
+        .I_d_S18_Q9(current_d_q9),
+        .I_q_S18_Q9(current_q_q9),
+        .dq_valid(dq_valid)
+    );
+
+//////////////////////////////////////////Torque Calculation///////////////////////////////////////
+    // FMC port 10 supplies (Ld - Lq)/5. Restore the torque input's S16Q12 range.
+    wire signed [18:0] mutual_diff_wide_q12 = {{3{mutual_diff_q12[15]}}, mutual_diff_q12};
+    wire signed [18:0] ld_minus_lq_wide_q12 =
+        (mutual_diff_wide_q12 <<< 2) + mutual_diff_wide_q12;  // multiply by (4 + 1) = 5
+    wire signed [15:0] ld_minus_lq_q12 =
+        (ld_minus_lq_wide_q12[18:15] == {4{ld_minus_lq_wide_q12[18]}})
+        ? ld_minus_lq_wide_q12[15:0]
+        : (ld_minus_lq_wide_q12[18] ? 16'sh8000 : 16'sh7fff);
+
+    // Retain the full-precision result inside the FPGA for a downstream consumer.
+    // (* KEEP = "TRUE" *) wire signed [34:0] torque_q17;
+    wire signed [34:0] torque_q17;
+    Torque u_torque (
+        .clk_180MHz(clk_180mhz),
+        .rst_n(rst_n),
+        .dq_valid(dq_valid),
+        .I_d_S18_Q9(current_d_q9),
+        .I_q_S18_Q9(current_q_q9),
+        .Ld_dash_Lq_S16_Q12(ld_minus_lq_q12),
+        .flux_S16_Q15(flux_S16_Q15),
+        .p_n_S16_Q0(POLE_PAIRS_S16_Q0),
+        .Torque_Out_S35_Q17(torque_q17)
     );
 
 ////////////////////////////////////////Back EMF///////////////////////////////////////
@@ -355,22 +418,22 @@ module Top_5PMSM(
         .eE_S35_Q17(bEMF_e_q17)
     );
 
-    backEMF_3_HRMNY u_back_emf_3 (
-        .clk(clk_180mhz),
-        .rst_n(rst_n),
-        .sin_Ax3_q17(trig_sin_a3_q17),
-        .sin_Bx3_q17(trig_sin_b3_q17),
-        .sin_Cx3_q17(trig_sin_c3_q17),
-        .sin_Dx3_q17(trig_sin_d3_q17),
-        .sin_Ex3_q17(trig_sin_e3_q17),
-        .eOMG_S16_Q2(eOMG_in),
-        .flux_S16_Q15(flux_3_S16_Q15),
-        .eA_3_S35_Q17(bemf3_a_q17),
-        .eB_3_S35_Q17(bemf3_b_q17),
-        .eC_3_S35_Q17(bemf3_c_q17),
-        .eD_3_S35_Q17(bemf3_d_q17),
-        .eE_3_S35_Q17(bemf3_e_q17)
-    );
+    // backEMF_3_HRMNY u_back_emf_3 (
+    //     .clk(clk_180mhz),
+    //     .rst_n(rst_n),
+    //     .sin_Ax3_q17(trig_sin_a3_q17),
+    //     .sin_Bx3_q17(trig_sin_b3_q17),
+    //     .sin_Cx3_q17(trig_sin_c3_q17),
+    //     .sin_Dx3_q17(trig_sin_d3_q17),
+    //     .sin_Ex3_q17(trig_sin_e3_q17),
+    //     .eOMG_S16_Q2(eOMG_in),
+    //     .flux_S16_Q15(flux_3_S16_Q15),
+    //     .eA_3_S35_Q17(bemf3_a_q17),
+    //     .eB_3_S35_Q17(bemf3_b_q17),
+    //     .eC_3_S35_Q17(bemf3_c_q17),
+    //     .eD_3_S35_Q17(bemf3_d_q17),
+    //     .eE_3_S35_Q17(bemf3_e_q17)
+    // );
 
 ///////////////////////////////////////mutual EMF/////////////////////////////////////////
     // EMFm_calc u_mutual_emf (

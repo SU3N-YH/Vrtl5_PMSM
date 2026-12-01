@@ -1,0 +1,81 @@
+Release 14.7 - ngc2edif P.20131013 (nt64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+Reading design Top_5PMSM.ngc ...
+WARNING:NetListWriters:298 - No output is written to Top_5PMSM.xncf, ignored.
+Processing design ...
+   Preping design's networks ...
+   Preping design's macros ...
+WARNING:NetListWriters:306 - Signal bus div5/sum_all<37 : 0> on block Top_5PMSM
+   is not reconstructed, because there are some missing bus signals.
+WARNING:NetListWriters:306 - Signal bus
+   div5/Time_cnt[3]_Uc1_S35_Q17[34]_select_15_OUT<37 : 0> on block Top_5PMSM is
+   not reconstructed, because there are some missing bus signals.
+WARNING:NetListWriters:306 - Signal bus
+   div5/Time_cnt[3]_Ua1_S35_Q17[34]_select_14_OUT<37 : 0> on block Top_5PMSM is
+   not reconstructed, because there are some missing bus signals.
+WARNING:NetListWriters:306 - Signal bus
+   div5/Time_cnt[3]_Ue1_S35_Q17[34]_select_16_OUT<37 : 0> on block Top_5PMSM is
+   not reconstructed, because there are some missing bus signals.
+WARNING:NetListWriters:306 - Signal bus
+   div5/pair_sum[37]_tail_d[37]_add_21_OUT<37 : 0> on block Top_5PMSM is not
+   reconstructed, because there are some missing bus signals.
+WARNING:NetListWriters:306 - Signal bus
+   div5/pair_ab[37]_pair_cd[37]_add_20_OUT<37 : 0> on block Top_5PMSM is not
+   reconstructed, because there are some missing bus signals.
+WARNING:NetListWriters:306 - Signal bus div5/low_delay_3<71 : 3> on block
+   Top_5PMSM is not reconstructed, because there are some missing bus signals.
+WARNING:NetListWriters:306 - Signal bus div5/low_product<19 : 3> on block
+   Top_5PMSM is not reconstructed, because there are some missing bus signals.
+WARNING:NetListWriters:306 - Signal bus div5/mul_b<34 : 0> on block Top_5PMSM is
+   not reconstructed, because there are some missing bus signals.
+WARNING:NetListWriters:306 - Signal bus div5/tail_d<37 : 0> on block Top_5PMSM
+   is not reconstructed, because there are some missing bus signals.
+WARNING:NetListWriters:306 - Signal bus div5/pair_sum<37 : 0> on block Top_5PMSM
+   is not reconstructed, because there are some missing bus signals.
+WARNING:NetListWriters:306 - Signal bus div5/tail_e<37 : 0> on block Top_5PMSM
+   is not reconstructed, because there are some missing bus signals.
+WARNING:NetListWriters:306 - Signal bus div5/pair_cd<37 : 0> on block Top_5PMSM
+   is not reconstructed, because there are some missing bus signals.
+WARNING:NetListWriters:306 - Signal bus div5/pair_ab<37 : 0> on block Top_5PMSM
+   is not reconstructed, because there are some missing bus signals.
+WARNING:NetListWriters:306 - Signal bus u_clarke/_n0146<14 : 0> on block
+   Top_5PMSM is not reconstructed, because there are some missing bus signals.
+WARNING:NetListWriters:306 - Signal bus u_clarke/mul_coeff<14 : 0> on block
+   Top_5PMSM is not reconstructed, because there are some missing bus signals.
+  finished :Prep
+Writing EDIF netlist file Top_5PMSM.edif ...
+ngc2edif: Total memory usage is 4339832 kilobytes
+
+Release 14.7 - ngc2edif P.20131013 (nt64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+Reading design MTPL_18x35.ngc ...
+WARNING:NetListWriters:298 - No output is written to MTPL_18x35.xncf, ignored.
+Processing design ...
+   Preping design's networks ...
+   Preping design's macros ...
+  finished :Prep
+Writing EDIF netlist file MTPL_18x35.edif ...
+ngc2edif: Total memory usage is 4317112 kilobytes
+
+Release 14.7 - ngc2edif P.20131013 (nt64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+Reading design cordic.ngc ...
+WARNING:NetListWriters:298 - No output is written to cordic.xncf, ignored.
+Processing design ...
+   Preping design's networks ...
+   Preping design's macros ...
+  finished :Prep
+Writing EDIF netlist file cordic.edif ...
+ngc2edif: Total memory usage is 4326584 kilobytes
+
+Release 14.7 - ngc2edif P.20131013 (nt64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+Reading design MTPL_18x18.ngc ...
+WARNING:NetListWriters:298 - No output is written to MTPL_18x18.xncf, ignored.
+Processing design ...
+   Preping design's networks ...
+   Preping design's macros ...
+  finished :Prep
+Writing EDIF netlist file MTPL_18x18.edif ...
+ngc2edif: Total memory usage is 4316280 kilobytes
+
