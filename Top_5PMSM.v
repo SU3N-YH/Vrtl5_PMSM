@@ -128,7 +128,7 @@ module Top_5PMSM (
         .FPGAtoSTM32_Signal_6({bEMF_a_q17[34], bEMF_a_q17[24:9]}),
         .FPGAtoSTM32_Signal_7({mutual_emf_a_q17[34], mutual_emf_a_q17[18:3]}),
         .FPGAtoSTM32_Signal_8({bemf3_a_q17[34], bemf3_a_q17[24:9]}),  //observe in Q8 format.
-        .FPGAtoSTM32_Signal_9(eOMG_S18_Q4[15:0]),  //Q4 to Q2
+        .FPGAtoSTM32_Signal_9(ePOS_S18_360[17:2]),  //Q4 to Q2
         .FPGAtoSTM32_Signal_10(Vn_stm32),
         .FPGAtoSTM32_Signal_11(ePOS_in),  
         .FPGAtoSTM32_Signal_12(),
@@ -471,7 +471,7 @@ module Top_5PMSM (
     wire [34:0] Te_S35_Q17;
     wire [15:0] TL_S16_Q5 = 16'd0;
     wire [15:0] B_S16_Q11;
-    wire signed [18:0] OMGm_S18_Q4;
+    wire signed [17:0] OMGm_S18_Q4;
     wire signed [17:0] ePOS_S18_360;
     wire signed [17:0] eOMG_S18_Q4;
 
@@ -492,14 +492,7 @@ module Top_5PMSM (
     
     // Schematic: PE5/TIM9_CH1 -> GPIO61 (T4, IO_L63N_2) -> ePWM_ua_Grid (B16).
     // B16 feeds external U2 PWM_In1/Out1; PA4/DAC_OUT1 feeds Analog_In4/Out4.
-    IN_equals_OUT grid_PWM_passthru (
-        .In1(GPIO61),
-        .In2(1'b0),
-        .In3(1'b0),
-        .Out1(ePWM_ua_Grid),
-        .Out2(),
-        .Out3() // Intentionally open, as in main.sch.
-    );
+    assign ePWM_ua_Grid = GPIO61;
 
 endmodule
 

@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
-<document OS="nt" product="ISE" version="14.7">
+<document OS="nt64" product="ISE" version="14.7">
 
   <!--The data in this file is primarily intended for consumption by Xilinx tools.
     The structure and the elements are likely to change over the next few releases.
     This means code written to parse this file will need to be revisited each subsequent release.-->
 
-  <application stringID="Map" timeStamp="Wed Dec 02 15:34:06 2026">
+  <application stringID="Map" timeStamp="Wed Dec 02 17:29:20 2026">
     <section stringID="User_Env">
       <table stringID="User_EnvVar">
         <column stringID="variable"/>
         <column stringID="value"/>
         <row stringID="row" value="0">
           <item stringID="variable" value="Path"/>
-          <item stringID="value" value="E:\SUEN27\14.7\ISE_DS\ISE\\lib\nt;E:\SUEN27\14.7\ISE_DS\ISE\\bin\nt;E:\SUEN27\14.7\ISE_DS\ISE\bin\nt;E:\SUEN27\14.7\ISE_DS\ISE\lib\nt;E:\SUEN27\14.7\ISE_DS\ISE\..\..\..\DocNav;E:\SUEN27\14.7\ISE_DS\PlanAhead\bin;E:\SUEN27\14.7\ISE_DS\EDK\bin\nt;E:\SUEN27\14.7\ISE_DS\EDK\lib\nt;E:\SUEN27\14.7\ISE_DS\EDK\gnu\microblaze\nt\bin;E:\SUEN27\14.7\ISE_DS\EDK\gnu\powerpc-eabi\nt\bin;E:\SUEN27\14.7\ISE_DS\EDK\gnuwin\bin;E:\SUEN27\14.7\ISE_DS\EDK\gnu\arm\nt\bin;E:\SUEN27\14.7\ISE_DS\EDK\gnu\microblaze\linux_toolchain\nt_be\bin;E:\SUEN27\14.7\ISE_DS\EDK\gnu\microblaze\linux_toolchain\nt_le\bin;E:\SUEN27\14.7\ISE_DS\common\bin\nt;E:\SUEN27\14.7\ISE_DS\common\lib\nt;C:\TwinCAT\Common64;C:\TwinCAT\Common32;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet\;E:\R2024b\runtime\win64;E:\R2024b\bin;C:\Program Files\nodejs\;E:\SUEN27\Git\cmd;C:\Users\Win10\AppData\Local\Microsoft\WindowsApps;E:\SUEN27\Microsoft VS Code\bin;E:\SUEN27\modelsim\win64;E:\SUEN27\Microsoft VS Code\bin\copilot-shim;C:\Users\Win10\AppData\Roaming\npm"/>
+          <item stringID="value" value="E:\SUEN27\14.7\ISE_DS\ISE\\lib\nt64;E:\SUEN27\14.7\ISE_DS\ISE\\bin\nt64;E:\SUEN27\14.7\ISE_DS\ISE\bin\nt64;E:\SUEN27\14.7\ISE_DS\ISE\lib\nt64;E:\SUEN27\14.7\ISE_DS\ISE\..\..\..\DocNav;E:\SUEN27\14.7\ISE_DS\PlanAhead\bin;E:\SUEN27\14.7\ISE_DS\EDK\bin\nt64;E:\SUEN27\14.7\ISE_DS\EDK\lib\nt64;E:\SUEN27\14.7\ISE_DS\EDK\gnu\microblaze\nt\bin;E:\SUEN27\14.7\ISE_DS\EDK\gnu\powerpc-eabi\nt\bin;E:\SUEN27\14.7\ISE_DS\EDK\gnuwin\bin;E:\SUEN27\14.7\ISE_DS\EDK\gnu\arm\nt\bin;E:\SUEN27\14.7\ISE_DS\EDK\gnu\microblaze\linux_toolchain\nt64_be\bin;E:\SUEN27\14.7\ISE_DS\EDK\gnu\microblaze\linux_toolchain\nt64_le\bin;E:\SUEN27\14.7\ISE_DS\common\bin\nt64;E:\SUEN27\14.7\ISE_DS\common\lib\nt64;C:\TwinCAT\Common64;C:\TwinCAT\Common32;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet\;E:\R2024b\runtime\win64;E:\R2024b\bin;C:\Program Files\nodejs\;E:\SUEN27\Git\cmd;C:\Users\Win10\AppData\Local\Microsoft\WindowsApps;E:\SUEN27\Microsoft VS Code\bin;E:\SUEN27\modelsim\win64;E:\SUEN27\Microsoft VS Code\bin\copilot-shim;C:\Users\Win10\AppData\Roaming\npm"/>
         </row>
         <row stringID="row" value="1">
           <item stringID="variable" value="PATHEXT"/>
@@ -65,16 +65,16 @@
       <item DEFAULT="None" label="-p" stringID="MAP_PARTNAME" value="xc6slx25-ftg256-2"/>
     </section>
     <task stringID="MAP_PACK_REPORT">
-      <item AVAILABLE="30064" dataType="int" label="Number of Slice Registers" stringID="MAP_SLICE_REGISTERS" value="7021">
-        <item dataType="int" label="Number of Slice Flip Flops" stringID="MAP_NUM_SLICE_FF" value="6989"/>
+      <item AVAILABLE="30064" dataType="int" label="Number of Slice Registers" stringID="MAP_SLICE_REGISTERS" value="7022">
+        <item dataType="int" label="Number of Slice Flip Flops" stringID="MAP_NUM_SLICE_FF" value="6990"/>
         <item dataType="int" stringID="MAP_NUM_SLICE_LATCH" value="0"/>
         <item dataType="int" stringID="MAP_NUM_SLICE_LATCHTHRU" value="0"/>
         <item dataType="int" stringID="MAP_NUM_SLICE_LATCHLOGIC" value="32"/>
       </item>
-      <item AVAILABLE="15032" dataType="int" label="Number of Slice LUTs" stringID="MAP_SLICE_LUTS" value="5795">
+      <item AVAILABLE="15032" dataType="int" label="Number of Slice LUTs" stringID="MAP_SLICE_LUTS" value="5794">
         <item dataType="int" label="Number using O5 output only" stringID="MAP_NUM_LOGIC_O5ONLY" value="106"/>
-        <item dataType="int" label="Number using O6 output only" stringID="MAP_NUM_LOGIC_O6ONLY" value="4786"/>
-        <item dataType="int" label="Number using O5 and O6" stringID="MAP_NUM_LOGIC_O5ANDO6" value="851"/>
+        <item dataType="int" label="Number using O6 output only" stringID="MAP_NUM_LOGIC_O6ONLY" value="4784"/>
+        <item dataType="int" label="Number using O5 and O6" stringID="MAP_NUM_LOGIC_O5ANDO6" value="852"/>
         <item dataType="int" stringID="MAP_NUM_ROM_O5ONLY" value="0"/>
         <item dataType="int" stringID="MAP_NUM_ROM_O6ONLY" value="0"/>
         <item dataType="int" stringID="MAP_NUM_ROM_O5ANDO6" value="0"/>
@@ -117,20 +117,20 @@
         <item dataType="int" stringID="MAP_NUM_ERRORS" value="0"/>
         <item dataType="int" stringID="MAP_FILTERED_WARNINGS" value="0"/>
         <item dataType="int" stringID="MAP_NUM_WARNINGS" value="0"/>
-        <item UNITS="KB" dataType="int" stringID="MAP_PEAK_MEMORY" value="404788"/>
-        <item stringID="MAP_TOTAL_REAL_TIME" value="1 mins 9 secs "/>
-        <item stringID="MAP_TOTAL_CPU_TIME" value="1 mins 9 secs "/>
+        <item UNITS="KB" dataType="int" stringID="MAP_PEAK_MEMORY" value="4821464"/>
+        <item stringID="MAP_TOTAL_REAL_TIME" value="48 secs "/>
+        <item stringID="MAP_TOTAL_CPU_TIME" value="48 secs "/>
       </section>
       <section stringID="MAP_SLICE_REPORTING">
-        <item AVAILABLE="30064" dataType="int" label="Number of Slice Registers" stringID="MAP_SLICE_REGISTERS" value="7021">
-          <item dataType="int" label="Number of Slice Flip Flops" stringID="MAP_NUM_SLICE_FF" value="6989"/>
+        <item AVAILABLE="30064" dataType="int" label="Number of Slice Registers" stringID="MAP_SLICE_REGISTERS" value="7022">
+          <item dataType="int" label="Number of Slice Flip Flops" stringID="MAP_NUM_SLICE_FF" value="6990"/>
           <item dataType="int" stringID="MAP_NUM_SLICE_LATCH" value="0"/>
           <item dataType="int" stringID="MAP_NUM_SLICE_LATCHTHRU" value="0"/>
           <item dataType="int" stringID="MAP_NUM_SLICE_LATCHLOGIC" value="32"/>
         </item>
-        <item AVAILABLE="15032" dataType="int" label="Number of Slice LUTs" stringID="MAP_SLICE_LUTS" value="6273">
-          <item dataType="int" label="Number using O5 output only" stringID="MAP_NUM_LOGIC_O5ONLY" value="108"/>
-          <item dataType="int" label="Number using O6 output only" stringID="MAP_NUM_LOGIC_O6ONLY" value="4783"/>
+        <item AVAILABLE="15032" dataType="int" label="Number of Slice LUTs" stringID="MAP_SLICE_LUTS" value="6164">
+          <item dataType="int" label="Number using O5 output only" stringID="MAP_NUM_LOGIC_O5ONLY" value="106"/>
+          <item dataType="int" label="Number using O6 output only" stringID="MAP_NUM_LOGIC_O6ONLY" value="4784"/>
           <item dataType="int" label="Number using O5 and O6" stringID="MAP_NUM_LOGIC_O5ANDO6" value="852"/>
           <item dataType="int" stringID="MAP_NUM_ROM_O5ONLY" value="0"/>
           <item dataType="int" stringID="MAP_NUM_ROM_O6ONLY" value="0"/>
@@ -145,21 +145,21 @@
           <item dataType="int" stringID="MAP_NUM_SRL_O6ONLY" value="7"/>
           <item dataType="int" stringID="MAP_NUM_SRL_O5ANDO6" value="2"/>
           <item dataType="int" stringID="MAP_NUM_LUT_RT_EXO6" value="42"/>
-          <item dataType="int" stringID="MAP_NUM_LUT_RT_EXO5" value="478"/>
+          <item dataType="int" stringID="MAP_NUM_LUT_RT_EXO5" value="370"/>
           <item dataType="int" stringID="MAP_NUM_LUT_RT_O5ANDO6" value="1"/>
-          <item dataType="int" stringID="MAP_NUM_LUT_RT_DRIVES_FLOP" value="479"/>
+          <item dataType="int" stringID="MAP_NUM_LUT_RT_DRIVES_FLOP" value="371"/>
           <item dataType="int" stringID="MAP_NUM_LUT_RT_DRIVES_CARRY4" value="42"/>
           <item dataType="int" stringID="MAP_NUM_LUT_RT_DRIVES_OTHERS" value="0"/>
         </item>
-        <item AVAILABLE="3758" dataType="int" label="Number of occupied Slices" stringID="MAP_OCCUPIED_SLICES" value="2272">
+        <item AVAILABLE="3758" dataType="int" label="Number of occupied Slices" stringID="MAP_OCCUPIED_SLICES" value="2243">
           <item AVAILABLE="963" dataType="int" stringID="MAP_NUM_SLICEL" value="1020"/>
           <item AVAILABLE="916" dataType="int" stringID="MAP_NUM_SLICEM" value="4"/>
-          <item AVAILABLE="1879" dataType="int" stringID="MAP_NUM_SLICEX" value="1248"/>
+          <item AVAILABLE="1879" dataType="int" stringID="MAP_NUM_SLICEX" value="1219"/>
         </item>
-        <item dataType="int" label="Number of LUT Flip Flop pairs used" stringID="MAP_OCCUPIED_LUT_AND_FF" value="7847">
-          <item dataType="int" stringID="MAP_OCCUPIED_LUT_ONLY" value="1628"/>
-          <item dataType="int" label="Number with an unused LUT" stringID="MAP_OCCUPIED_FF_ONLY" value="1574"/>
-          <item dataType="int" label="Number of fully used LUT-FF pairs" stringID="MAP_OCCUPIED_FF_AND_LUT" value="4645"/>
+        <item dataType="int" label="Number of LUT Flip Flop pairs used" stringID="MAP_OCCUPIED_LUT_AND_FF" value="7776">
+          <item dataType="int" stringID="MAP_OCCUPIED_LUT_ONLY" value="1414"/>
+          <item dataType="int" label="Number with an unused LUT" stringID="MAP_OCCUPIED_FF_ONLY" value="1612"/>
+          <item dataType="int" label="Number of fully used LUT-FF pairs" stringID="MAP_OCCUPIED_FF_AND_LUT" value="4750"/>
         </item>
       </section>
       <section stringID="MAP_IOB_REPORTING">

@@ -1,16 +1,16 @@
-Release 14.7 - xst P.20131013 (nt)
+Release 14.7 - xst P.20131013 (nt64)
 Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
 --> Parameter TMPDIR set to xst/projnav.tmp
 
 
 Total REAL time to Xst completion: 0.00 secs
-Total CPU time to Xst completion: 0.05 secs
+Total CPU time to Xst completion: 0.06 secs
  
 --> Parameter xsthdpdir set to xst
 
 
 Total REAL time to Xst completion: 0.00 secs
-Total CPU time to Xst completion: 0.05 secs
+Total CPU time to Xst completion: 0.06 secs
  
 --> Reading design: Top_5PMSM.prj
 
@@ -135,8 +135,6 @@ Analyzing Verilog file "E:\SUEN27\Vrtl5_PMSM\Park.v" into library work
 Parsing module <Park>.
 Analyzing Verilog file "E:\SUEN27\Vrtl5_PMSM\Kinetic.v" into library work
 Parsing module <Kinetic>.
-Analyzing Verilog file "E:\SUEN27\Vrtl5_PMSM\IN_equals_OUT.v" into library work
-Parsing module <IN_equals_OUT>.
 Analyzing Verilog file "E:\SUEN27\Vrtl5_PMSM\Inductor_DE.v" into library work
 Parsing module <Inductor_DE>.
 Analyzing Verilog file "E:\SUEN27\Vrtl5_PMSM\CORDIC_TDM.v" into library work
@@ -233,10 +231,7 @@ WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 463: Assignme
 Elaborating module <Kinetic>.
 WARNING:HDLCompiler:189 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 482: Size mismatch in connection of port <TsOverJ_S16_Q27>. Formal port size is 16-bit while actual signal size is 35-bit.
 WARNING:HDLCompiler:189 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 483: Size mismatch in connection of port <TsOver2pi_S16_Q34>. Formal port size is 16-bit while actual signal size is 35-bit.
-WARNING:HDLCompiler:189 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 488: Size mismatch in connection of port <OMGm_S18_Q4>. Formal port size is 18-bit while actual signal size is 19-bit.
 WARNING:HDLCompiler:1127 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 488: Assignment to OMGm_S18_Q4 ignored, since the identifier is never used
-
-Elaborating module <IN_equals_OUT>.
 WARNING:HDLCompiler:634 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 63: Net <bemf3_a_q17[24]> does not have a driver.
 WARNING:HDLCompiler:552 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 116: Input port FPGAtoSTM32_Signal_12[15] is not connected on this instance
 
@@ -271,8 +266,6 @@ INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 326: Output port <sin_Ex
 INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 460: Output port <clk10MHz> of the instance <u_clock> is unconnected or connected to loadless signal.
 INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 460: Output port <clk50MHz> of the instance <u_clock> is unconnected or connected to loadless signal.
 INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 478: Output port <OMGm_S18_Q4> of the instance <Kinetic_module> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 495: Output port <Out2> of the instance <grid_PWM_passthru> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" line 495: Output port <Out3> of the instance <grid_PWM_passthru> is unconnected or connected to loadless signal.
 WARNING:Xst:653 - Signal <bemf3_a_q17<24:9>> is used but never assigned. This sourceless signal will be automatically connected to value GND.
     Found 16-bit subtractor for signal <NEG_half_Vdc_q5> created at line 168.
     Found 19-bit adder for signal <ld_minus_lq_wide_q12> created at line 381.
@@ -2497,12 +2490,6 @@ Synthesizing Unit <Kinetic>.
 	inferred  23 Multiplexer(s).
 Unit <Kinetic> synthesized.
 
-Synthesizing Unit <IN_equals_OUT>.
-    Related source file is "E:\SUEN27\Vrtl5_PMSM\IN_equals_OUT.v".
-    Summary:
-	no macro.
-Unit <IN_equals_OUT> synthesized.
-
 =========================================================================
 HDL Synthesis Report
 
@@ -2801,7 +2788,6 @@ WARNING:Xst:2677 - Node <Temp1_S53_Q28_48> of sequential type is unconnected in 
 WARNING:Xst:2677 - Node <Temp1_S53_Q28_49> of sequential type is unconnected in block <Kinetic_module>.
 WARNING:Xst:2677 - Node <Temp1_S53_Q28_50> of sequential type is unconnected in block <Kinetic_module>.
 WARNING:Xst:2677 - Node <Temp1_S53_Q28_51> of sequential type is unconnected in block <Kinetic_module>.
-WARNING:Xst:2677 - Node <ePos_S35_Q34_34> of sequential type is unconnected in block <Kinetic_module>.
 WARNING:Xst:1293 - FF/Latch <mul_a1_16> has a constant value of 0 in block <u_inductor>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1293 - FF/Latch <mul_a1_17> has a constant value of 0 in block <u_inductor>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1293 - FF/Latch <mul_a1_16> has a constant value of 0 in block <phaseDE>. This FF/Latch will be trimmed during the optimization process.
@@ -3137,11 +3123,11 @@ INFO:Xst:2261 - The FF/Latch <eD_S35_Q17_27> in Unit <BackEMF> is equivalent to 
 INFO:Xst:2261 - The FF/Latch <eA_S35_Q17_27> in Unit <BackEMF> is equivalent to the following 7 FFs/Latches, which will be removed : <eA_S35_Q17_28> <eA_S35_Q17_29> <eA_S35_Q17_30> <eA_S35_Q17_31> <eA_S35_Q17_32> <eA_S35_Q17_33> <eA_S35_Q17_34> 
 INFO:Xst:2261 - The FF/Latch <eB_S35_Q17_27> in Unit <BackEMF> is equivalent to the following 7 FFs/Latches, which will be removed : <eB_S35_Q17_28> <eB_S35_Q17_29> <eB_S35_Q17_30> <eB_S35_Q17_31> <eB_S35_Q17_32> <eB_S35_Q17_33> <eB_S35_Q17_34> 
 INFO:Xst:2261 - The FF/Latch <OMGm_S35_Q17_25> in Unit <Kinetic> is equivalent to the following 9 FFs/Latches, which will be removed : <OMGm_S35_Q17_26> <OMGm_S35_Q17_27> <OMGm_S35_Q17_28> <OMGm_S35_Q17_29> <OMGm_S35_Q17_30> <OMGm_S35_Q17_31> <OMGm_S35_Q17_32> <OMGm_S35_Q17_33> <OMGm_S35_Q17_34> 
-INFO:Xst:2261 - The FF/Latch <resistance_drop_324> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_334> <resistance_drop_344> 
 INFO:Xst:2261 - The FF/Latch <resistance_drop_323> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_333> <resistance_drop_343> 
+INFO:Xst:2261 - The FF/Latch <resistance_drop_324> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_334> <resistance_drop_344> 
 INFO:Xst:2261 - The FF/Latch <resistance_drop_322> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_332> <resistance_drop_342> 
-INFO:Xst:2261 - The FF/Latch <resistance_drop_32> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_33> <resistance_drop_34> 
 INFO:Xst:2261 - The FF/Latch <resistance_drop_321> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_331> <resistance_drop_341> 
+INFO:Xst:2261 - The FF/Latch <resistance_drop_32> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <resistance_drop_33> <resistance_drop_34> 
 INFO:Xst:2261 - The FF/Latch <u_inductor_de/phaseDE/resistance_drop<2>_34> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <u_inductor_de/phaseDE/resistance_drop<2>_32> <u_inductor_de/phaseDE/resistance_drop<2>_33> 
 INFO:Xst:2261 - The FF/Latch <drop_pair_32> in Unit <Top_5PMSM> is equivalent to the following 2 FFs/Latches, which will be removed : <drop_pair_33> <drop_pair_34> 
 INFO:Xst:2261 - The FF/Latch <u_phase_e/pwm_valid_0> in Unit <PWM_Deadzn> is equivalent to the following 4 FFs/Latches, which will be removed : <u_phase_d/pwm_valid_0> <u_phase_c/pwm_valid_0> <u_phase_b/pwm_valid_0> <u_phase_a/pwm_valid_0> 
@@ -3185,26 +3171,26 @@ WARNING:Xst:2677 - Node <full_product_15> of sequential type is unconnected in b
 WARNING:Xst:2677 - Node <full_product_16> of sequential type is unconnected in block <add5ov5>.
 WARNING:Xst:2677 - Node <full_product_17> of sequential type is unconnected in block <add5ov5>.
 WARNING:Xst:1293 - FF/Latch <Task_No_3> has a constant value of 0 in block <Kinetic>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1293 - FF/Latch <u_inverter/UBO_S35_Q17_0> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1293 - FF/Latch <u_inverter/UBO_S35_Q17_1> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1293 - FF/Latch <u_inverter/UCO_S35_Q17_0> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1293 - FF/Latch <u_inverter/UCO_S35_Q17_1> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1293 - FF/Latch <u_inverter/UAO_S35_Q17_0> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1293 - FF/Latch <u_inverter/UAO_S35_Q17_1> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1293 - FF/Latch <u_inverter_de/INVERTER_DE/UAO_S35_Q17_0> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1293 - FF/Latch <u_inverter_de/INVERTER_DE/UAO_S35_Q17_1> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <u_inverter/UCO_S35_Q17_0> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <u_inverter/UCO_S35_Q17_1> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <u_inverter/UBO_S35_Q17_0> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <u_inverter/UBO_S35_Q17_1> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1293 - FF/Latch <u_inverter_de/INVERTER_DE/UBO_S35_Q17_0> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1293 - FF/Latch <u_inverter_de/INVERTER_DE/UBO_S35_Q17_1> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <u_inverter_de/INVERTER_DE/UAO_S35_Q17_0> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1293 - FF/Latch <u_inverter_de/INVERTER_DE/UAO_S35_Q17_1> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter_de/INVERTER_DE/x_2_1> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter_de/INVERTER_DE/x_2_0> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter_de/INVERTER_DE/x_1_1> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter_de/INVERTER_DE/x_1_0> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_1_1> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_1_0> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_3_1> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_3_0> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_2_1> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_2_0> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_3_1> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_3_0> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_1_1> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <u_inverter/x_1_0> (without init value) has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 INFO:Xst:1901 - Instance u_clock/CLOCK/pll_base_inst in unit u_clock/CLOCK/pll_base_inst of type PLL_BASE has been replaced by PLL_ADV
 INFO:Xst:2261 - The FF/Latch <u_inverter_de/INVERTER_DE/UAO_S35_Q17_29> in Unit <Top_5PMSM> is equivalent to the following 5 FFs/Latches, which will be removed : <u_inverter_de/INVERTER_DE/UAO_S35_Q17_30> <u_inverter_de/INVERTER_DE/UAO_S35_Q17_31> <u_inverter_de/INVERTER_DE/UAO_S35_Q17_32> <u_inverter_de/INVERTER_DE/UAO_S35_Q17_33> <u_inverter_de/INVERTER_DE/UAO_S35_Q17_34> 
 INFO:Xst:2261 - The FF/Latch <u_inverter_de/INVERTER_DE/UBO_S35_Q17_29> in Unit <Top_5PMSM> is equivalent to the following 5 FFs/Latches, which will be removed : <u_inverter_de/INVERTER_DE/UBO_S35_Q17_30> <u_inverter_de/INVERTER_DE/UBO_S35_Q17_31> <u_inverter_de/INVERTER_DE/UBO_S35_Q17_32> <u_inverter_de/INVERTER_DE/UBO_S35_Q17_33> <u_inverter_de/INVERTER_DE/UBO_S35_Q17_34> 
@@ -3458,7 +3444,6 @@ WARNING:Xst:2677 - Node <u_cordic_tdm/cos_2theta_q17_3> of sequential type is un
 WARNING:Xst:2677 - Node <u_cordic_tdm/cos_2theta_q17_2> of sequential type is unconnected in block <Top_5PMSM>.
 WARNING:Xst:2677 - Node <u_cordic_tdm/cos_2theta_q17_1> of sequential type is unconnected in block <Top_5PMSM>.
 WARNING:Xst:2677 - Node <u_cordic_tdm/cos_2theta_q17_0> of sequential type is unconnected in block <Top_5PMSM>.
-WARNING:Xst:2677 - Node <Kinetic_module/ePos_S35_Q34_34> of sequential type is unconnected in block <Top_5PMSM>.
 WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_15> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_14> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1293 - FF/Latch <Kinetic_module/freq_div_cnt_13> has a constant value of 0 in block <Top_5PMSM>. This FF/Latch will be trimmed during the optimization process.
@@ -3487,7 +3472,6 @@ INFO:Xst:2261 - The FF/Latch <u_inductor/resistance_sample_2> in Unit <Top_5PMSM
 INFO:Xst:2261 - The FF/Latch <u_inverter/Time_cnt_4> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <u_inverter_de/INVERTER_DE/Time_cnt_4> 
 INFO:Xst:2261 - The FF/Latch <u_inductor/resistance_sample_3> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <u_inductor_de/phaseDE/resistance_sample_3> 
 INFO:Xst:2261 - The FF/Latch <u_inductor/resistance_sample_4> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <u_inductor_de/phaseDE/resistance_sample_4> 
-INFO:Xst:2261 - The FF/Latch <u_inverter_de/INVERTER_DE/clk_10MHz> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <u_inverter/clk_10MHz> 
 INFO:Xst:2261 - The FF/Latch <u_inductor/resistance_sample_5> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <u_inductor_de/phaseDE/resistance_sample_5> 
 INFO:Xst:2261 - The FF/Latch <drop_pair<1>_1> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <drop_pair<1>_0> 
 INFO:Xst:2261 - The FF/Latch <u_inductor/resistance_sample_6> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <u_inductor_de/phaseDE/resistance_sample_6> 
@@ -3554,6 +3538,7 @@ INFO:Xst:2261 - The FF/Latch <u_inductor/Time_cnt_3> in Unit <Top_5PMSM> is equi
 INFO:Xst:2261 - The FF/Latch <u_inductor/Time_cnt_4> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <u_inductor_de/phaseDE/Time_cnt_4> 
 INFO:Xst:2261 - The FF/Latch <voltage_pair<1>_33> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <voltage_pair<1>_331> 
 INFO:Xst:2261 - The FF/Latch <voltage_pair<1>_34> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <voltage_pair<1>_341> 
+INFO:Xst:2261 - The FF/Latch <u_inverter/clk_10MHz> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <u_inverter_de/INVERTER_DE/clk_10MHz> 
 INFO:Xst:2261 - The FF/Latch <u_inductor/mul_a1_10> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <u_inductor_de/phaseDE/mul_a1_10> 
 INFO:Xst:2261 - The FF/Latch <u_inductor/mul_a1_11> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <u_inductor_de/phaseDE/mul_a1_11> 
 INFO:Xst:2261 - The FF/Latch <u_inductor/mul_a1_12> in Unit <Top_5PMSM> is equivalent to the following FF/Latch, which will be removed : <u_inductor_de/phaseDE/mul_a1_12> 
@@ -3595,8 +3580,8 @@ Unit <Top_5PMSM> processed.
 Final Register Report
 
 Macro Statistics
-# Registers                                            : 5428
- Flip-Flops                                            : 5428
+# Registers                                            : 5429
+ Flip-Flops                                            : 5429
 # Shift Registers                                      : 9
  10-bit shift register                                 : 1
  4-bit shift register                                  : 6
@@ -3636,9 +3621,9 @@ Primitive and Black Box Usage:
 #      MUXF7                       : 4
 #      VCC                         : 10
 #      XORCY                       : 3888
-# FlipFlops/Latches                : 7012
+# FlipFlops/Latches                : 7013
 #      FD                          : 72
-#      FDC                         : 829
+#      FDC                         : 830
 #      FDCE                        : 1447
 #      FDE                         : 331
 #      FDP                         : 12
@@ -3666,7 +3651,7 @@ Selected Device : 6slx25ftg256-2
 
 
 Slice Logic Utilization: 
- Number of Slice Registers:            7012  out of  30064    23%  
+ Number of Slice Registers:            7013  out of  30064    23%  
  Number of Slice LUTs:                 6242  out of  15032    41%  
     Number used as Logic:              6231  out of  15032    41%  
     Number used as Memory:               11  out of   3664     0%  
@@ -3674,9 +3659,9 @@ Slice Logic Utilization:
 
 Slice Logic Distribution: 
  Number of LUT Flip Flop pairs used:  10393
-   Number with an unused Flip Flop:    3381  out of  10393    32%  
+   Number with an unused Flip Flop:    3380  out of  10393    32%  
    Number with an unused LUT:          4151  out of  10393    39%  
-   Number of fully used LUT-FF pairs:  2861  out of  10393    27%  
+   Number of fully used LUT-FF pairs:  2862  out of  10393    27%  
    Number of unique control sets:       100
 
 IO Utilization: 
@@ -3710,8 +3695,8 @@ Clock Information:
 Clock Signal                       | Clock buffer(FF name)  | Load  |
 -----------------------------------+------------------------+-------+
 u_clock/CLOCK/pll_base_inst/CLKOUT2| BUFG                   | 6581  |
-u_inverter_de/INVERTER_DE/clk_10MHz| BUFG                   | 270   |
-Kinetic_module/Task_No_2           | BUFG                   | 184   |
+u_inverter/clk_10MHz               | BUFG                   | 270   |
+Kinetic_module/Task_No_2           | BUFG                   | 185   |
 -----------------------------------+------------------------+-------+
 
 Asynchronous Control Signals Information:
@@ -3724,7 +3709,7 @@ Speed Grade: -2
 
    Minimum period: 6.058ns (Maximum Frequency: 165.078MHz)
    Minimum input arrival time before clock: 8.556ns
-   Maximum output required time after clock: 10.843ns
+   Maximum output required time after clock: 9.650ns
    Maximum combinational path delay: 14.599ns
 
 Timing Details:
@@ -3756,22 +3741,22 @@ Delay:               6.058ns (Levels of Logic = 3)
                                        (22.4% logic, 77.6% route)
 
 =========================================================================
-Timing constraint: Default period analysis for Clock 'u_inverter_de/INVERTER_DE/clk_10MHz'
+Timing constraint: Default period analysis for Clock 'u_inverter/clk_10MHz'
   Clock period: 1.280ns (frequency: 781.250MHz)
   Total number of paths / destination ports: 135 / 135
 -------------------------------------------------------------------------
 Delay:               1.280ns (Levels of Logic = 0)
-  Source:            u_inverter/UBO_S35_Q17_2 (FF)
-  Destination:       u_inverter/x_2_2 (FF)
-  Source Clock:      u_inverter_de/INVERTER_DE/clk_10MHz rising
-  Destination Clock: u_inverter_de/INVERTER_DE/clk_10MHz rising
+  Source:            u_inverter/UAO_S35_Q17_2 (FF)
+  Destination:       u_inverter/x_1_2 (FF)
+  Source Clock:      u_inverter/clk_10MHz rising
+  Destination Clock: u_inverter/clk_10MHz rising
 
-  Data Path: u_inverter/UBO_S35_Q17_2 to u_inverter/x_2_2
+  Data Path: u_inverter/UAO_S35_Q17_2 to u_inverter/x_1_2
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
-     FDRE:C->Q             1   0.525   0.681  u_inverter/UBO_S35_Q17_2 (u_inverter/UBO_S35_Q17_2)
-     FDR:D                     0.074          u_inverter/x_2_2
+     FDRE:C->Q             1   0.525   0.681  u_inverter/UAO_S35_Q17_2 (u_inverter/UAO_S35_Q17_2)
+     FDR:D                     0.074          u_inverter/x_1_2
     ----------------------------------------
     Total                      1.280ns (0.599ns logic, 0.681ns route)
                                        (46.8% logic, 53.2% route)
@@ -3779,7 +3764,7 @@ Delay:               1.280ns (Levels of Logic = 0)
 =========================================================================
 Timing constraint: Default period analysis for Clock 'Kinetic_module/Task_No_2'
   Clock period: 5.243ns (frequency: 190.736MHz)
-  Total number of paths / destination ports: 11332 / 149
+  Total number of paths / destination ports: 11333 / 150
 -------------------------------------------------------------------------
 Delay:               5.243ns (Levels of Logic = 3)
   Source:            Kinetic_module/Tmp_ePos_S53_Q44_51 (FF)
@@ -3824,77 +3809,99 @@ Offset:              8.556ns (Levels of Logic = 5)
                                        (30.7% logic, 69.3% route)
 
 =========================================================================
-Timing constraint: Default OFFSET IN BEFORE for Clock 'u_inverter_de/INVERTER_DE/clk_10MHz'
+Timing constraint: Default OFFSET IN BEFORE for Clock 'u_inverter/clk_10MHz'
   Total number of paths / destination ports: 135 / 135
 -------------------------------------------------------------------------
-Offset:              6.454ns (Levels of Logic = 2)
+Offset:              6.455ns (Levels of Logic = 2)
   Source:            rst_n (PAD)
-  Destination:       u_inverter/x_2_2 (FF)
-  Destination Clock: u_inverter_de/INVERTER_DE/clk_10MHz rising
+  Destination:       u_inverter/x_1_2 (FF)
+  Destination Clock: u_inverter/clk_10MHz rising
 
-  Data Path: rst_n to u_inverter/x_2_2
+  Data Path: rst_n to u_inverter/x_1_2
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
      IBUF:I->O             2   1.328   0.725  rst_n_IBUF (rst_n_IBUF)
-     INV:I->O           4867   0.255   3.687  rst_n_inv991_INV_0 (Kinetic_module/rst_n_inv)
+     INV:I->O           4868   0.255   3.688  rst_n_inv991_INV_0 (Kinetic_module/rst_n_inv)
      FDR:R                     0.459          u_inverter_de/INVERTER_DE/x_2_2
     ----------------------------------------
-    Total                      6.454ns (2.042ns logic, 4.412ns route)
+    Total                      6.455ns (2.042ns logic, 4.413ns route)
                                        (31.6% logic, 68.4% route)
 
 =========================================================================
 Timing constraint: Default OFFSET IN BEFORE for Clock 'Kinetic_module/Task_No_2'
-  Total number of paths / destination ports: 184 / 184
+  Total number of paths / destination ports: 185 / 185
 -------------------------------------------------------------------------
-Offset:              6.454ns (Levels of Logic = 2)
+Offset:              6.455ns (Levels of Logic = 2)
   Source:            rst_n (PAD)
-  Destination:       Kinetic_module/ePos_S35_Q34_33 (FF)
+  Destination:       Kinetic_module/ePos_S35_Q34_34 (FF)
   Destination Clock: Kinetic_module/Task_No_2 falling
 
-  Data Path: rst_n to Kinetic_module/ePos_S35_Q34_33
+  Data Path: rst_n to Kinetic_module/ePos_S35_Q34_34
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
      IBUF:I->O             2   1.328   0.725  rst_n_IBUF (rst_n_IBUF)
-     INV:I->O           4867   0.255   3.687  rst_n_inv991_INV_0 (Kinetic_module/rst_n_inv)
+     INV:I->O           4868   0.255   3.688  rst_n_inv991_INV_0 (Kinetic_module/rst_n_inv)
      FDC:CLR                   0.459          Kinetic_module/OMGm_S35_Q17_0
     ----------------------------------------
-    Total                      6.454ns (2.042ns logic, 4.412ns route)
+    Total                      6.455ns (2.042ns logic, 4.413ns route)
                                        (31.6% logic, 68.4% route)
 
 =========================================================================
 Timing constraint: Default OFFSET OUT AFTER for Clock 'u_clock/CLOCK/pll_base_inst/CLKOUT2'
-  Total number of paths / destination ports: 880 / 16
+  Total number of paths / destination ports: 784 / 16
 -------------------------------------------------------------------------
-Offset:              10.843ns (Levels of Logic = 6)
-  Source:            Kinetic_module/eOmg_S35_Q17_34 (FF)
-  Destination:       DATAbus<14> (PAD)
+Offset:              9.650ns (Levels of Logic = 5)
+  Source:            x_3_34 (FF)
+  Destination:       DATAbus<15> (PAD)
   Source Clock:      u_clock/CLOCK/pll_base_inst/CLKOUT2 rising
 
-  Data Path: Kinetic_module/eOmg_S35_Q17_34 to DATAbus<14>
+  Data Path: x_3_34 to DATAbus<15>
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
-     FDRE:C->Q            17   0.525   1.664  Kinetic_module/eOmg_S35_Q17_34 (Kinetic_module/eOmg_S35_Q17_34)
-     LUT6:I0->O            2   0.254   1.002  Kinetic_module/Mmux_eOMG_sat61 (eOMG_S18_Q4<14>)
+     FDRE:C->Q            15   0.525   1.610  x_3_34 (x_3_34)
+     LUT6:I0->O            1   0.254   1.112  u_pci/Data_out_comb<15>3 (u_pci/Data_out_comb<15>3)
+     LUT6:I1->O            1   0.254   1.112  u_pci/Data_out_comb<15>6 (u_pci/Data_out_comb<15>6)
+     LUT5:I0->O            1   0.254   0.682  u_pci/Data_out_comb<15>15_SW0 (N481)
+     LUT6:I5->O            1   0.254   0.681  u_pci/Data_out_comb<15>15 (u_pci/Data_out_comb<15>)
+     IOBUF:I->IO               2.912          DATAbus_15_IOBUF (DATAbus<15>)
+    ----------------------------------------
+    Total                      9.650ns (4.453ns logic, 5.197ns route)
+                                       (46.1% logic, 53.9% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'Kinetic_module/Task_No_2'
+  Total number of paths / destination ports: 16 / 16
+-------------------------------------------------------------------------
+Offset:              8.965ns (Levels of Logic = 5)
+  Source:            Kinetic_module/ePos_S35_Q34_33 (FF)
+  Destination:       DATAbus<14> (PAD)
+  Source Clock:      Kinetic_module/Task_No_2 falling
+
+  Data Path: Kinetic_module/ePos_S35_Q34_33 to DATAbus<14>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              3   0.525   1.042  Kinetic_module/ePos_S35_Q34_33 (Kinetic_module/ePos_S35_Q34_33)
      LUT4:I0->O            1   0.254   0.910  u_pci/Data_out_comb<14>5 (u_pci/Data_out_comb<14>5)
      LUT6:I3->O            1   0.235   1.112  u_pci/Data_out_comb<14>6 (u_pci/Data_out_comb<14>6)
      LUT5:I0->O            1   0.254   0.790  u_pci/Data_out_comb<14>15_SW0 (N493)
      LUT6:I4->O            1   0.250   0.681  u_pci/Data_out_comb<14>15 (u_pci/Data_out_comb<14>)
      IOBUF:I->IO               2.912          DATAbus_14_IOBUF (DATAbus<14>)
     ----------------------------------------
-    Total                     10.843ns (4.684ns logic, 6.159ns route)
-                                       (43.2% logic, 56.8% route)
+    Total                      8.965ns (4.430ns logic, 4.535ns route)
+                                       (49.4% logic, 50.6% route)
 
 =========================================================================
-Timing constraint: Default OFFSET OUT AFTER for Clock 'u_inverter_de/INVERTER_DE/clk_10MHz'
+Timing constraint: Default OFFSET OUT AFTER for Clock 'u_inverter/clk_10MHz'
   Total number of paths / destination ports: 16 / 16
 -------------------------------------------------------------------------
 Offset:              8.535ns (Levels of Logic = 5)
   Source:            u_inverter/x_1_23 (FF)
   Destination:       DATAbus<14> (PAD)
-  Source Clock:      u_inverter_de/INVERTER_DE/clk_10MHz rising
+  Source Clock:      u_inverter/clk_10MHz rising
 
   Data Path: u_inverter/x_1_23 to DATAbus<14>
                                 Gate     Net
@@ -3956,29 +3963,29 @@ Source Clock                       |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
 -----------------------------------+---------+---------+---------+---------+
 Kinetic_module/Task_No_2           |         |    4.839|         |         |
 u_clock/CLOCK/pll_base_inst/CLKOUT2|    6.058|         |         |         |
-u_inverter_de/INVERTER_DE/clk_10MHz|    4.283|         |         |         |
+u_inverter/clk_10MHz               |    4.283|         |         |         |
 -----------------------------------+---------+---------+---------+---------+
 
-Clock to Setup on destination clock u_inverter_de/INVERTER_DE/clk_10MHz
+Clock to Setup on destination clock u_inverter/clk_10MHz
 -----------------------------------+---------+---------+---------+---------+
                                    | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
 Source Clock                       |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
 -----------------------------------+---------+---------+---------+---------+
 u_clock/CLOCK/pll_base_inst/CLKOUT2|    8.137|         |         |         |
-u_inverter_de/INVERTER_DE/clk_10MHz|    1.280|         |         |         |
+u_inverter/clk_10MHz               |    1.280|         |         |         |
 -----------------------------------+---------+---------+---------+---------+
 
 =========================================================================
 
 
-Total REAL time to Xst completion: 18.00 secs
-Total CPU time to Xst completion: 17.91 secs
+Total REAL time to Xst completion: 20.00 secs
+Total CPU time to Xst completion: 20.09 secs
  
 --> 
 
-Total memory usage is 269364 kilobytes
+Total memory usage is 4578528 kilobytes
 
 Number of errors   :    0 (   0 filtered)
-Number of warnings :  700 (   0 filtered)
-Number of infos    :  200 (   0 filtered)
+Number of warnings :  697 (   0 filtered)
+Number of infos    :  198 (   0 filtered)
 

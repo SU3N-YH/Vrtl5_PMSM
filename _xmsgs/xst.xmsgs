@@ -83,16 +83,13 @@
 <msg type="warning" file="HDLCompiler" num="1127" delta="old" >"E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 463: Assignment to <arg fmt="%s" index="1">clk_50mhz</arg> ignored, since the identifier is never used
 </msg>
 
-<msg type="warning" file="HDLCompiler" num="189" delta="old" >"E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 482: Size mismatch in connection of port &lt;<arg fmt="%s" index="3">TsOverJ_S16_Q27</arg>&gt;. Formal port size is <arg fmt="%d" index="2">16</arg>-bit while actual signal size is <arg fmt="%d" index="1">35</arg>-bit.
+<msg type="warning" file="HDLCompiler" num="189" delta="new" >"E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 482: Size mismatch in connection of port &lt;<arg fmt="%s" index="3">TsOverJ_S16_Q27</arg>&gt;. Formal port size is <arg fmt="%d" index="2">16</arg>-bit while actual signal size is <arg fmt="%d" index="1">35</arg>-bit.
 </msg>
 
-<msg type="warning" file="HDLCompiler" num="189" delta="old" >"E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 483: Size mismatch in connection of port &lt;<arg fmt="%s" index="3">TsOver2pi_S16_Q34</arg>&gt;. Formal port size is <arg fmt="%d" index="2">16</arg>-bit while actual signal size is <arg fmt="%d" index="1">35</arg>-bit.
+<msg type="warning" file="HDLCompiler" num="189" delta="new" >"E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 483: Size mismatch in connection of port &lt;<arg fmt="%s" index="3">TsOver2pi_S16_Q34</arg>&gt;. Formal port size is <arg fmt="%d" index="2">16</arg>-bit while actual signal size is <arg fmt="%d" index="1">35</arg>-bit.
 </msg>
 
-<msg type="warning" file="HDLCompiler" num="189" delta="old" >"E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 488: Size mismatch in connection of port &lt;<arg fmt="%s" index="3">OMGm_S18_Q4</arg>&gt;. Formal port size is <arg fmt="%d" index="2">18</arg>-bit while actual signal size is <arg fmt="%d" index="1">19</arg>-bit.
-</msg>
-
-<msg type="warning" file="HDLCompiler" num="1127" delta="old" >"E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 488: Assignment to <arg fmt="%s" index="1">OMGm_S18_Q4</arg> ignored, since the identifier is never used
+<msg type="warning" file="HDLCompiler" num="1127" delta="new" >"E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 488: Assignment to <arg fmt="%s" index="1">OMGm_S18_Q4</arg> ignored, since the identifier is never used
 </msg>
 
 <msg type="warning" file="HDLCompiler" num="634" delta="old" >"E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v" Line 63: Net &lt;<arg fmt="%s" index="1">bemf3_a_q17[24]</arg>&gt; does not have a driver.
@@ -173,13 +170,7 @@
 <msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">460</arg>: Output port &lt;<arg fmt="%s" index="3">clk50MHz</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">u_clock</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
-<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">478</arg>: Output port &lt;<arg fmt="%s" index="3">OMGm_S18_Q4</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">Kinetic_module</arg>&gt; is unconnected or connected to loadless signal.
-</msg>
-
-<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">495</arg>: Output port &lt;<arg fmt="%s" index="3">Out2</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">grid_PWM_passthru</arg>&gt; is unconnected or connected to loadless signal.
-</msg>
-
-<msg type="info" file="Xst" num="3210" delta="old" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">495</arg>: Output port &lt;<arg fmt="%s" index="3">Out3</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">grid_PWM_passthru</arg>&gt; is unconnected or connected to loadless signal.
+<msg type="info" file="Xst" num="3210" delta="new" >&quot;<arg fmt="%s" index="1">E:\SUEN27\Vrtl5_PMSM\Top_5PMSM.v</arg>&quot; line <arg fmt="%s" index="2">478</arg>: Output port &lt;<arg fmt="%s" index="3">OMGm_S18_Q4</arg>&gt; of the instance &lt;<arg fmt="%s" index="4">Kinetic_module</arg>&gt; is unconnected or connected to loadless signal.
 </msg>
 
 <msg type="warning" file="Xst" num="653" delta="old" >Signal &lt;<arg fmt="%s" index="1">bemf3_a_q17&lt;24:9&gt;</arg>&gt; is used but never assigned. This sourceless signal will be automatically connected to value <arg fmt="%s" index="2">GND</arg>.
@@ -284,7 +275,7 @@
 <msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">TMP_eB_S35_Q17_27</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">u_back_EMF</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">7 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;TMP_eB_S35_Q17_28&gt; &lt;TMP_eB_S35_Q17_29&gt; &lt;TMP_eB_S35_Q17_30&gt; &lt;TMP_eB_S35_Q17_31&gt; &lt;TMP_eB_S35_Q17_32&gt; &lt;TMP_eB_S35_Q17_33&gt; &lt;TMP_eB_S35_Q17_34&gt; </arg>
 </msg>
 
-<msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">flux_sample_Q17_0</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">u_back_EMF</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">3 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;flux_sample_Q17_1&gt; &lt;speed_sample_Q4_0&gt; &lt;speed_sample_Q4_1&gt; </arg>
+<msg type="info" file="Xst" num="2261" delta="new" >The FF/Latch &lt;<arg fmt="%s" index="1">flux_sample_Q17_0</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">u_back_EMF</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">3 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;flux_sample_Q17_1&gt; &lt;speed_sample_Q4_0&gt; &lt;speed_sample_Q4_1&gt; </arg>
 </msg>
 
 <msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">eE_S35_Q17_27</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">u_back_EMF</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">7 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;eE_S35_Q17_28&gt; &lt;eE_S35_Q17_29&gt; &lt;eE_S35_Q17_30&gt; &lt;eE_S35_Q17_31&gt; &lt;eE_S35_Q17_32&gt; &lt;eE_S35_Q17_33&gt; &lt;eE_S35_Q17_34&gt; </arg>
@@ -311,7 +302,7 @@
 <msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">eB_S35_Q17_27</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">u_back_EMF</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">7 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;eB_S35_Q17_28&gt; &lt;eB_S35_Q17_29&gt; &lt;eB_S35_Q17_30&gt; &lt;eB_S35_Q17_31&gt; &lt;eB_S35_Q17_32&gt; &lt;eB_S35_Q17_33&gt; &lt;eB_S35_Q17_34&gt; </arg>
 </msg>
 
-<msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">OMGm_S35_Q17_25</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">9 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;OMGm_S35_Q17_26&gt; &lt;OMGm_S35_Q17_27&gt; &lt;OMGm_S35_Q17_28&gt; &lt;OMGm_S35_Q17_29&gt; &lt;OMGm_S35_Q17_30&gt; &lt;OMGm_S35_Q17_31&gt; &lt;OMGm_S35_Q17_32&gt; &lt;OMGm_S35_Q17_33&gt; &lt;OMGm_S35_Q17_34&gt; </arg>
+<msg type="info" file="Xst" num="2261" delta="new" >The FF/Latch &lt;<arg fmt="%s" index="1">OMGm_S35_Q17_25</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">9 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;OMGm_S35_Q17_26&gt; &lt;OMGm_S35_Q17_27&gt; &lt;OMGm_S35_Q17_28&gt; &lt;OMGm_S35_Q17_29&gt; &lt;OMGm_S35_Q17_30&gt; &lt;OMGm_S35_Q17_31&gt; &lt;OMGm_S35_Q17_32&gt; &lt;OMGm_S35_Q17_33&gt; &lt;OMGm_S35_Q17_34&gt; </arg>
 </msg>
 
 <msg type="warning" file="Xst" num="1710" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">voltage_pair_17</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">phaseDE</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
@@ -800,61 +791,58 @@
 <msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">q_sum_q26_16</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">u_park</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_0</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_0</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_1</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_1</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_2</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_2</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_3</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_3</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_4</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_4</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_5</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_5</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_6</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_6</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_7</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_7</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_8</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_8</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_9</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_9</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_10</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_10</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_45</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_45</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_46</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_46</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_47</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_47</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_48</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_48</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_49</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_49</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_50</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_50</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_51</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
-</msg>
-
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">ePos_S35_Q34_34</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_51</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic_module</arg>&gt;.
 </msg>
 
 <msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">mul_a1_16</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">u_inductor</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
@@ -881,13 +869,13 @@
 <msg type="warning" file="Xst" num="2404" delta="old" > FFs/Latches &lt;<arg fmt="%s" index="1">inverse_sample</arg>&lt;<arg fmt="%d" index="2">17</arg>:<arg fmt="%d" index="3">16</arg>&gt;&gt; (without init value) have a constant value of <arg fmt="%c" index="4">0</arg> in block &lt;<arg fmt="%s" index="5">Inductor_1</arg>&gt;.
 </msg>
 
-<msg type="info" file="Xst" num="3217" delta="old" >HDL ADVISOR - Register &lt;<arg fmt="%s" index="1">batch_valid</arg>&gt; currently described with an asynchronous reset, could be combined with distributed RAM &lt;<arg fmt="%s" index="2">Mram_out_idx[3]_GND_71_o_Mux_52_o</arg>&gt; for implementation on block RAM resources if you made this reset synchronous instead.
+<msg type="info" file="Xst" num="3217" delta="new" >HDL ADVISOR - Register &lt;<arg fmt="%s" index="1">batch_valid</arg>&gt; currently described with an asynchronous reset, could be combined with distributed RAM &lt;<arg fmt="%s" index="2">Mram_out_idx[3]_GND_71_o_Mux_52_o</arg>&gt; for implementation on block RAM resources if you made this reset synchronous instead.
 </msg>
 
-<msg type="info" file="Xst" num="3217" delta="old" >HDL ADVISOR - Register &lt;<arg fmt="%s" index="1">dq_valid</arg>&gt; currently described with an asynchronous reset, could be combined with distributed RAM &lt;<arg fmt="%s" index="2">Mram_step[3]_GND_77_o_Mux_23_o</arg>&gt; for implementation on block RAM resources if you made this reset synchronous instead.
+<msg type="info" file="Xst" num="3217" delta="new" >HDL ADVISOR - Register &lt;<arg fmt="%s" index="1">dq_valid</arg>&gt; currently described with an asynchronous reset, could be combined with distributed RAM &lt;<arg fmt="%s" index="2">Mram_step[3]_GND_77_o_Mux_23_o</arg>&gt; for implementation on block RAM resources if you made this reset synchronous instead.
 </msg>
 
-<msg type="info" file="Xst" num="3217" delta="old" >HDL ADVISOR - Register &lt;<arg fmt="%s" index="1">low_delay_3</arg>&gt; currently described with an asynchronous reset, could be combined with distributed RAM &lt;<arg fmt="%s" index="2">Mram_sum_all[2]_GND_68_o_wide_mux_22_OUT</arg>&gt; for implementation on block RAM resources if you made this reset synchronous instead.
+<msg type="info" file="Xst" num="3217" delta="new" >HDL ADVISOR - Register &lt;<arg fmt="%s" index="1">low_delay_3</arg>&gt; currently described with an asynchronous reset, could be combined with distributed RAM &lt;<arg fmt="%s" index="2">Mram_sum_all[2]_GND_68_o_wide_mux_22_OUT</arg>&gt; for implementation on block RAM resources if you made this reset synchronous instead.
 </msg>
 
 <msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">rounded_product_0</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">add5ov5</arg>&gt;.
@@ -1049,58 +1037,58 @@
 <msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">q_sum_q26_16</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Park</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_0</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_0</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_1</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_1</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_2</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_2</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_3</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_3</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_4</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_4</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_5</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_5</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_6</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_6</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_7</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_7</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_8</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_8</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_9</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_9</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_10</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_10</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_45</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_45</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_46</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_46</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_47</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_47</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_48</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_48</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_49</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_49</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_50</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_50</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_51</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
+<msg type="warning" file="Xst" num="2677" delta="new" >Node &lt;<arg fmt="%s" index="1">Temp1_S53_Q28_51</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt;.
 </msg>
 
 <msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">u_inductor/current_sample_2_70</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt;.
@@ -1322,10 +1310,10 @@
 <msg type="warning" file="Xst" num="1895" delta="old" >Due to other FF/Latch trimming, FF/Latch &lt;<arg fmt="%s" index="1">flux_sample_Q17_1</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">BackEMF</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1895" delta="old" >Due to other FF/Latch trimming, FF/Latch &lt;<arg fmt="%s" index="1">speed_sample_Q4_0</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">BackEMF</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1895" delta="new" >Due to other FF/Latch trimming, FF/Latch &lt;<arg fmt="%s" index="1">speed_sample_Q4_0</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">BackEMF</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1895" delta="old" >Due to other FF/Latch trimming, FF/Latch &lt;<arg fmt="%s" index="1">speed_sample_Q4_1</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">BackEMF</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1895" delta="new" >Due to other FF/Latch trimming, FF/Latch &lt;<arg fmt="%s" index="1">speed_sample_Q4_1</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">BackEMF</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
 <msg type="warning" file="Xst" num="1710" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">voltage_pair_18</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
@@ -1478,22 +1466,22 @@
 <msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">eB_S35_Q17_27</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">BackEMF</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">7 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;eB_S35_Q17_28&gt; &lt;eB_S35_Q17_29&gt; &lt;eB_S35_Q17_30&gt; &lt;eB_S35_Q17_31&gt; &lt;eB_S35_Q17_32&gt; &lt;eB_S35_Q17_33&gt; &lt;eB_S35_Q17_34&gt; </arg>
 </msg>
 
-<msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">OMGm_S35_Q17_25</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">9 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;OMGm_S35_Q17_26&gt; &lt;OMGm_S35_Q17_27&gt; &lt;OMGm_S35_Q17_28&gt; &lt;OMGm_S35_Q17_29&gt; &lt;OMGm_S35_Q17_30&gt; &lt;OMGm_S35_Q17_31&gt; &lt;OMGm_S35_Q17_32&gt; &lt;OMGm_S35_Q17_33&gt; &lt;OMGm_S35_Q17_34&gt; </arg>
-</msg>
-
-<msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">resistance_drop_324</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">2 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;resistance_drop_334&gt; &lt;resistance_drop_344&gt; </arg>
+<msg type="info" file="Xst" num="2261" delta="new" >The FF/Latch &lt;<arg fmt="%s" index="1">OMGm_S35_Q17_25</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">9 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;OMGm_S35_Q17_26&gt; &lt;OMGm_S35_Q17_27&gt; &lt;OMGm_S35_Q17_28&gt; &lt;OMGm_S35_Q17_29&gt; &lt;OMGm_S35_Q17_30&gt; &lt;OMGm_S35_Q17_31&gt; &lt;OMGm_S35_Q17_32&gt; &lt;OMGm_S35_Q17_33&gt; &lt;OMGm_S35_Q17_34&gt; </arg>
 </msg>
 
 <msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">resistance_drop_323</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">2 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;resistance_drop_333&gt; &lt;resistance_drop_343&gt; </arg>
 </msg>
 
+<msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">resistance_drop_324</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">2 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;resistance_drop_334&gt; &lt;resistance_drop_344&gt; </arg>
+</msg>
+
 <msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">resistance_drop_322</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">2 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;resistance_drop_332&gt; &lt;resistance_drop_342&gt; </arg>
 </msg>
 
-<msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">resistance_drop_32</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">2 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;resistance_drop_33&gt; &lt;resistance_drop_34&gt; </arg>
+<msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">resistance_drop_321</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">2 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;resistance_drop_331&gt; &lt;resistance_drop_341&gt; </arg>
 </msg>
 
-<msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">resistance_drop_321</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">2 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;resistance_drop_331&gt; &lt;resistance_drop_341&gt; </arg>
+<msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">resistance_drop_32</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">2 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;resistance_drop_33&gt; &lt;resistance_drop_34&gt; </arg>
 </msg>
 
 <msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">u_inductor_de/phaseDE/resistance_drop&lt;2&gt;_34</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">2 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;u_inductor_de/phaseDE/resistance_drop&lt;2&gt;_32&gt; &lt;u_inductor_de/phaseDE/resistance_drop&lt;2&gt;_33&gt; </arg>
@@ -1622,19 +1610,7 @@
 <msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">full_product_17</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">add5ov5</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">Task_No_3</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Kinetic</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
-</msg>
-
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/UBO_S35_Q17_0</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
-</msg>
-
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/UBO_S35_Q17_1</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
-</msg>
-
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/UCO_S35_Q17_0</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
-</msg>
-
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/UCO_S35_Q17_1</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="new" >FF/Latch &lt;<arg fmt="%s" index="1">Task_No_3</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Kinetic</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
 <msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/UAO_S35_Q17_0</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
@@ -1643,16 +1619,28 @@
 <msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/UAO_S35_Q17_1</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">u_inverter_de/INVERTER_DE/UAO_S35_Q17_0</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/UCO_S35_Q17_0</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">u_inverter_de/INVERTER_DE/UAO_S35_Q17_1</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/UCO_S35_Q17_1</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+</msg>
+
+<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/UBO_S35_Q17_0</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+</msg>
+
+<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/UBO_S35_Q17_1</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
 <msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">u_inverter_de/INVERTER_DE/UBO_S35_Q17_0</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
 <msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">u_inverter_de/INVERTER_DE/UBO_S35_Q17_1</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+</msg>
+
+<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">u_inverter_de/INVERTER_DE/UAO_S35_Q17_0</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+</msg>
+
+<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">u_inverter_de/INVERTER_DE/UAO_S35_Q17_1</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
 <msg type="warning" file="Xst" num="1895" delta="old" >Due to other FF/Latch trimming, FF/Latch &lt;<arg fmt="%s" index="1">u_inverter_de/INVERTER_DE/x_2_1</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
@@ -1667,10 +1655,10 @@
 <msg type="warning" file="Xst" num="1895" delta="old" >Due to other FF/Latch trimming, FF/Latch &lt;<arg fmt="%s" index="1">u_inverter_de/INVERTER_DE/x_1_0</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1895" delta="old" >Due to other FF/Latch trimming, FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/x_1_1</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1895" delta="old" >Due to other FF/Latch trimming, FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/x_2_1</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1895" delta="old" >Due to other FF/Latch trimming, FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/x_1_0</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1895" delta="old" >Due to other FF/Latch trimming, FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/x_2_0</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
 <msg type="warning" file="Xst" num="1895" delta="old" >Due to other FF/Latch trimming, FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/x_3_1</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
@@ -1679,10 +1667,10 @@
 <msg type="warning" file="Xst" num="1895" delta="old" >Due to other FF/Latch trimming, FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/x_3_0</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1895" delta="old" >Due to other FF/Latch trimming, FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/x_2_1</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1895" delta="old" >Due to other FF/Latch trimming, FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/x_1_1</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1895" delta="old" >Due to other FF/Latch trimming, FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/x_2_0</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1895" delta="old" >Due to other FF/Latch trimming, FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/x_1_0</arg>&gt; (without init value) has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
 <msg type="info" file="Xst" num="1901" delta="old" >Instance <arg fmt="%s" index="1">u_clock/CLOCK/pll_base_inst</arg> in unit <arg fmt="%s" index="2">u_clock/CLOCK/pll_base_inst</arg> of type <arg fmt="%s" index="3">PLL_BASE</arg> has been replaced by <arg fmt="%s" index="4">PLL_ADV</arg>
@@ -1757,7 +1745,7 @@
 <msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">mul_coeff_4</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Clarke</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">2 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;mul_coeff_16&gt; &lt;mul_coeff_17&gt; </arg>
 </msg>
 
-<msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">mul_a_15</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">2 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;mul_a_16&gt; &lt;mul_a_17&gt; </arg>
+<msg type="info" file="Xst" num="2261" delta="new" >The FF/Latch &lt;<arg fmt="%s" index="1">mul_a_15</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Kinetic</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">2 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;mul_a_16&gt; &lt;mul_a_17&gt; </arg>
 </msg>
 
 <msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">low_delay_3_49</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">add5ov5</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">2 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;low_delay_3_53&gt; &lt;low_delay_3_57&gt; </arg>
@@ -2390,55 +2378,52 @@
 <msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">u_cordic_tdm/cos_2theta_q17_0</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt;.
 </msg>
 
-<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">Kinetic_module/ePos_S35_Q34_34</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt;.
+<msg type="warning" file="Xst" num="1293" delta="new" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_15</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_15</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="new" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_14</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_14</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="new" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_13</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_13</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="new" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_12</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_12</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="new" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_11</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_11</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="new" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_10</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_10</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="new" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_9</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_9</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="new" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_8</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_8</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="new" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_7</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_7</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="new" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_6</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_6</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="new" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_5</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_5</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="new" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_4</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_4</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="new" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_3</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_3</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="new" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_2</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_2</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="new" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_1</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_1</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
-</msg>
-
-<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_0</arg>&gt; has a constant value of <arg fmt="%d" index="2">1</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+<msg type="warning" file="Xst" num="1293" delta="new" >FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/freq_div_cnt_0</arg>&gt; has a constant value of <arg fmt="%d" index="2">1</arg> in block &lt;<arg fmt="%s" index="3">Top_5PMSM</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
 </msg>
 
 <msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/x_3_28</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">FF/Latch</arg>, which will be removed : <arg fmt="%s" index="4">&lt;u_inverter/x_3_29&gt; </arg>
@@ -2475,9 +2460,6 @@
 </msg>
 
 <msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">u_inductor/resistance_sample_4</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">FF/Latch</arg>, which will be removed : <arg fmt="%s" index="4">&lt;u_inductor_de/phaseDE/resistance_sample_4&gt; </arg>
-</msg>
-
-<msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">u_inverter_de/INVERTER_DE/clk_10MHz</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">FF/Latch</arg>, which will be removed : <arg fmt="%s" index="4">&lt;u_inverter/clk_10MHz&gt; </arg>
 </msg>
 
 <msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">u_inductor/resistance_sample_5</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">FF/Latch</arg>, which will be removed : <arg fmt="%s" index="4">&lt;u_inductor_de/phaseDE/resistance_sample_5&gt; </arg>
@@ -2678,6 +2660,9 @@
 <msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">voltage_pair&lt;1&gt;_34</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">FF/Latch</arg>, which will be removed : <arg fmt="%s" index="4">&lt;voltage_pair&lt;1&gt;_341&gt; </arg>
 </msg>
 
+<msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">u_inverter/clk_10MHz</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">FF/Latch</arg>, which will be removed : <arg fmt="%s" index="4">&lt;u_inverter_de/INVERTER_DE/clk_10MHz&gt; </arg>
+</msg>
+
 <msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">u_inductor/mul_a1_10</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">FF/Latch</arg>, which will be removed : <arg fmt="%s" index="4">&lt;u_inductor_de/phaseDE/mul_a1_10&gt; </arg>
 </msg>
 
@@ -2696,7 +2681,7 @@
 <msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">u_inductor/mul_a1_15</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">FF/Latch</arg>, which will be removed : <arg fmt="%s" index="4">&lt;u_inductor_de/phaseDE/mul_a1_15&gt; </arg>
 </msg>
 
-<msg type="info" file="Xst" num="3203" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/Task_No_2</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is the opposite to the following <arg fmt="%s" index="3">FF/Latch</arg>, which will be removed : <arg fmt="%s" index="4">&lt;Kinetic_module/clk_1MHz&gt; </arg>
+<msg type="info" file="Xst" num="3203" delta="new" >The FF/Latch &lt;<arg fmt="%s" index="1">Kinetic_module/Task_No_2</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is the opposite to the following <arg fmt="%s" index="3">FF/Latch</arg>, which will be removed : <arg fmt="%s" index="4">&lt;Kinetic_module/clk_1MHz&gt; </arg>
 </msg>
 
 <msg type="info" file="Xst" num="2261" delta="old" >The FF/Latch &lt;<arg fmt="%s" index="1">div5/tail_d_37</arg>&gt; in Unit &lt;<arg fmt="%s" index="2">Top_5PMSM</arg>&gt; is equivalent to the following <arg fmt="%s" index="3">7 FFs/Latches</arg>, which will be removed : <arg fmt="%s" index="4">&lt;div5/tail_d_35&gt; &lt;div5/tail_d_34&gt; &lt;div5/tail_d_33&gt; &lt;div5/tail_d_32&gt; &lt;div5/tail_d_31&gt; &lt;div5/tail_d_30&gt; &lt;div5/tail_d_29&gt; </arg>

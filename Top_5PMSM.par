@@ -1,7 +1,7 @@
-Release 14.7 par P.20131013 (nt)
+Release 14.7 par P.20131013 (nt64)
 Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
 
-WIN10::  Wed Dec 02 15:34:08 2026
+WIN10::  Wed Dec 02 17:29:21 2026
 
 par -w -intstyle ise -ol high -mt off Top_5PMSM_map.ncd Top_5PMSM.ncd
 Top_5PMSM.pcf 
@@ -27,15 +27,15 @@ Device speed data version:  "PRODUCTION 1.23 2013-10-13".
 Device Utilization Summary:
 
 Slice Logic Utilization:
-  Number of Slice Registers:                 7,021 out of  30,064   23%
-    Number used as Flip Flops:               6,989
+  Number of Slice Registers:                 7,022 out of  30,064   23%
+    Number used as Flip Flops:               6,990
     Number used as Latches:                      0
     Number used as Latch-thrus:                  0
     Number used as AND/OR logics:               32
-  Number of Slice LUTs:                      6,273 out of  15,032   41%
-    Number used as logic:                    5,743 out of  15,032   38%
-      Number using O6 output only:           4,783
-      Number using O5 output only:             108
+  Number of Slice LUTs:                      6,164 out of  15,032   41%
+    Number used as logic:                    5,742 out of  15,032   38%
+      Number using O6 output only:           4,784
+      Number using O5 output only:             106
       Number using O5 and O6:                  852
       Number used as ROM:                        0
     Number used as Memory:                       9 out of   3,664    1%
@@ -45,18 +45,18 @@ Slice Logic Utilization:
         Number using O6 output only:             7
         Number using O5 output only:             0
         Number using O5 and O6:                  2
-    Number used exclusively as route-thrus:    521
-      Number with same-slice register load:    479
+    Number used exclusively as route-thrus:    413
+      Number with same-slice register load:    371
       Number with same-slice carry load:        42
       Number with other load:                    0
 
 Slice Logic Distribution:
-  Number of occupied Slices:                 2,272 out of   3,758   60%
+  Number of occupied Slices:                 2,243 out of   3,758   59%
   Number of MUXCYs used:                     4,064 out of   7,516   54%
-  Number of LUT Flip Flop pairs used:        7,847
-    Number with an unused Flip Flop:         1,628 out of   7,847   20%
-    Number with an unused LUT:               1,574 out of   7,847   20%
-    Number of fully used LUT-FF pairs:       4,645 out of   7,847   59%
+  Number of LUT Flip Flop pairs used:        7,776
+    Number with an unused Flip Flop:         1,414 out of   7,776   18%
+    Number with an unused LUT:               1,612 out of   7,776   20%
+    Number of fully used LUT-FF pairs:       4,750 out of   7,776   61%
     Number of slice register sites lost
       to control set restrictions:               0 out of  30,064    0%
 
@@ -109,29 +109,29 @@ Finished initial Timing Analysis.  REAL time: 2 secs
 Starting Router
 
 
-Phase  1  : 31544 unrouted;      REAL time: 2 secs 
+Phase  1  : 31700 unrouted;      REAL time: 2 secs 
 
-Phase  2  : 27385 unrouted;      REAL time: 3 secs 
+Phase  2  : 27428 unrouted;      REAL time: 3 secs 
 
-Phase  3  : 8227 unrouted;      REAL time: 14 secs 
+Phase  3  : 9024 unrouted;      REAL time: 19 secs 
 
-Phase  4  : 8227 unrouted; (Par is working to improve performance)     REAL time: 15 secs 
+Phase  4  : 9024 unrouted; (Par is working to improve performance)     REAL time: 20 secs 
 
 Updating file: Top_5PMSM.ncd with current fully routed design.
 
-Phase  5  : 0 unrouted; (Par is working to improve performance)     REAL time: 25 secs 
+Phase  5  : 0 unrouted; (Par is working to improve performance)     REAL time: 30 secs 
 
-Phase  6  : 0 unrouted; (Par is working to improve performance)     REAL time: 25 secs 
+Phase  6  : 0 unrouted; (Par is working to improve performance)     REAL time: 30 secs 
 
-Phase  7  : 0 unrouted; (Par is working to improve performance)     REAL time: 25 secs 
+Phase  7  : 0 unrouted; (Par is working to improve performance)     REAL time: 30 secs 
 
-Phase  8  : 0 unrouted; (Par is working to improve performance)     REAL time: 25 secs 
+Phase  8  : 0 unrouted; (Par is working to improve performance)     REAL time: 30 secs 
 
-Phase  9  : 0 unrouted; (Par is working to improve performance)     REAL time: 25 secs 
+Phase  9  : 0 unrouted; (Par is working to improve performance)     REAL time: 30 secs 
 
-Phase 10  : 0 unrouted; (Par is working to improve performance)     REAL time: 26 secs 
-Total REAL time to Router completion: 26 secs 
-Total CPU time to Router completion: 26 secs 
+Phase 10  : 0 unrouted; (Par is working to improve performance)     REAL time: 31 secs 
+Total REAL time to Router completion: 31 secs 
+Total CPU time to Router completion: 31 secs 
 
 Partition Implementation Status
 -------------------------------
@@ -151,14 +151,14 @@ Asterisk (*) preceding a constraint indicates it was not met.
   Constraint                                |    Check    | Worst Case |  Best Case | Timing |   Timing   
                                             |             |    Slack   | Achievable | Errors |    Score   
 ----------------------------------------------------------------------------------------------------------
-  Autotimespec constraint for clock net clk | SETUP       |         N/A|     5.724ns|     N/A|           0
-  _180mhz                                   | HOLD        |     0.293ns|            |       0|           0
+  Autotimespec constraint for clock net u_i | SETUP       |         N/A|     1.965ns|     N/A|           0
+  nverter/clk_10MHz_BUFG                    | HOLD        |     0.444ns|            |       0|           0
 ----------------------------------------------------------------------------------------------------------
-  Autotimespec constraint for clock net u_i | SETUP       |         N/A|     2.120ns|     N/A|           0
-  nverter_de/INVERTER_DE/clk_10MHz_BUFG     | HOLD        |     0.435ns|            |       0|           0
+  Autotimespec constraint for clock net clk | SETUP       |         N/A|     8.849ns|     N/A|           0
+  _180mhz                                   | HOLD        |     0.311ns|            |       0|           0
 ----------------------------------------------------------------------------------------------------------
-  Autotimespec constraint for clock net Kin | SETUP       |         N/A|     4.693ns|     N/A|           0
-  etic_module/Task_No_2_BUFG                | HOLD        |     0.439ns|            |       0|           0
+  Autotimespec constraint for clock net Kin | SETUP       |         N/A|     4.731ns|     N/A|           0
+  etic_module/Task_No_2_BUFG                | HOLD        |     0.479ns|            |       0|           0
 ----------------------------------------------------------------------------------------------------------
 
 
@@ -174,10 +174,10 @@ Generating Pad Report.
 
 All signals are completely routed.
 
-Total REAL time to PAR completion: 26 secs 
-Total CPU time to PAR completion: 27 secs 
+Total REAL time to PAR completion: 31 secs 
+Total CPU time to PAR completion: 32 secs 
 
-Peak Memory Usage:  424 MB
+Peak Memory Usage:  4688 MB
 
 Placer: Placement generated during map.
 Routing: Completed - No errors found.
