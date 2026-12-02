@@ -15,13 +15,6 @@ Done.
 Annotating constraints to design from ucf file "main.ucf" ...
 Resolving constraint associations...
 Checking Constraint Associations...
-INFO:ConstraintSystem:178 - TNM 'SYS_CLK20', used in period specification
-   'TS_SYS_CLK20', was traced into PLL_ADV instance PLL_ADV. The following new
-   TNM groups and period specifications were generated at the PLL_ADV output(s):
-    
-   CLKOUT2: <TIMESPEC TS_u_clock_CLOCK_clkout2 = PERIOD "u_clock_CLOCK_clkout2"
-   TS_SYS_CLK20 / 9 HIGH 50% INPUT_JITTER 500 ps>
-
 Done...
 
 Checking expanded design ...
@@ -37,7 +30,7 @@ NGDBUILD Design Results Summary:
   Number of errors:     0
   Number of warnings:   0
 
-Total memory usage is 165752 kilobytes
+Total memory usage is 163188 kilobytes
 
 Writing NGD file "Top_5PMSM.ngd" ...
 Total REAL time to NGDBUILD completion:  2 sec

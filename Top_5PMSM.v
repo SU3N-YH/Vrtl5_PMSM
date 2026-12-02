@@ -36,11 +36,11 @@ module Top_5PMSM (
     // input  wire         epwm_4B, 
     input  wire         epwm_5A,
     // input  wire         epwm_5B,
-    input  wire         rst_n
+    input  wire         rst_n,
     // [2026-11-10 16:39 CST] Disable the unused PWM input; GPIO61 drives grid channel 1.
     // input  wire         epwm_7A,
-    // input  wire         GPIO61,
-    // output wire         ePWM_ua_Grid,
+    input  wire         GPIO61,
+    output wire         ePWM_ua_Grid
     // input  wire         epwm_8A,
     // output wire         ePWM_ub_Grid
 );
@@ -128,7 +128,7 @@ module Top_5PMSM (
         .FPGAtoSTM32_Signal_6({bEMF_a_q17[34], bEMF_a_q17[24:9]}),
         .FPGAtoSTM32_Signal_7({mutual_emf_a_q17[34], mutual_emf_a_q17[18:3]}),
         .FPGAtoSTM32_Signal_8({bemf3_a_q17[34], bemf3_a_q17[24:9]}),  //observe in Q8 format.
-        .FPGAtoSTM32_Signal_9(),
+        .FPGAtoSTM32_Signal_9(eOMG_S18_Q4[15:0]),  //Q4 to Q2
         .FPGAtoSTM32_Signal_10(Vn_stm32),
         .FPGAtoSTM32_Signal_11(ePOS_in),  
         .FPGAtoSTM32_Signal_12(),
@@ -326,7 +326,7 @@ module Top_5PMSM (
     CORDIC_TDM u_cordic_tdm (
         .clk(clk_180mhz),
         .rst_n(rst_n),
-        .epos_S18_360({ePOS_in, 2'b0}),
+        .epos_S18_360(ePOS_S18_360), //({ePOS_in, 2'b0}), //formerly from stm32.
         .sin_a_q17(trig_sin_a_q17),
         .sin_b_q17(trig_sin_b_q17),
         .sin_c_q17(trig_sin_c_q17),
@@ -408,7 +408,7 @@ module Top_5PMSM (
         .sin_c_q17(trig_sin_c_q17),
         .sin_d_q17(trig_sin_d_q17),
         .sin_e_q17(trig_sin_e_q17),
-        .eOMG_S16_Q2(eOMG_in),
+        .eOMG_S16_Q2(eOMG_S18_Q4[15:0]),  // Q4 to Q2
         .flux_S16_Q15(flux_S16_Q15),
         .eA_S35_Q17(bEMF_a_q17),
         .eB_S35_Q17(bEMF_b_q17),
@@ -489,22 +489,17 @@ module Top_5PMSM (
         .ePOS_S18_360(ePOS_S18_360), 
         .eOMG_S18_Q4(eOMG_S18_Q4)
     );
-
-
-
-
+    
     // Schematic: PE5/TIM9_CH1 -> GPIO61 (T4, IO_L63N_2) -> ePWM_ua_Grid (B16).
     // B16 feeds external U2 PWM_In1/Out1; PA4/DAC_OUT1 feeds Analog_In4/Out4.
-
-    // In2Out grid_pwm_passthru (
-    //     .In1(GPIO61),
-    //     .In2(epwm_8A),
-    //     .In3(1'b0),
-
-    //     .Out1(ePWM_ua_Grid),
-    //     .Out2(ePWM_ub_Grid),
-    //     .Out3() // Intentionally open, as in main.sch.
-    // );
+    IN_equals_OUT grid_PWM_passthru (
+        .In1(GPIO61),
+        .In2(1'b0),
+        .In3(1'b0),
+        .Out1(ePWM_ua_Grid),
+        .Out2(),
+        .Out3() // Intentionally open, as in main.sch.
+    );
 
 endmodule
 

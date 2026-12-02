@@ -84,3 +84,23 @@ map -intstyle ise -p xc6slx25-ftg256-2 -w -logic_opt off -ol high -t 1 -xt 0 -re
 par -w -intstyle ise -ol high -mt off Top_5PMSM_map.ncd Top_5PMSM.ncd Top_5PMSM.pcf 
 trce -intstyle ise -v 3 -s 2 -n 3 -fastpaths -xml Top_5PMSM.twx Top_5PMSM.ncd -o Top_5PMSM.twr Top_5PMSM.pcf -ucf main.ucf 
 bitgen -intstyle ise -f Top_5PMSM.ut Top_5PMSM.ncd 
+xst -intstyle ise -ifn "E:/SUEN27/Vrtl5_PMSM/Top_5PMSM.xst" -ofn "E:/SUEN27/Vrtl5_PMSM/Top_5PMSM.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc main.ucf -p xc6slx25-ftg256-2 Top_5PMSM.ngc Top_5PMSM.ngd  
+map -intstyle ise -p xc6slx25-ftg256-2 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Top_5PMSM_map.ncd Top_5PMSM.ngd Top_5PMSM.pcf 
+par -w -intstyle ise -ol high -mt off Top_5PMSM_map.ncd Top_5PMSM.ncd Top_5PMSM.pcf 
+trce -intstyle ise -v 3 -s 2 -n 3 -fastpaths -xml Top_5PMSM.twx Top_5PMSM.ncd -o Top_5PMSM.twr Top_5PMSM.pcf -ucf main.ucf 
+bitgen -intstyle ise -f Top_5PMSM.ut Top_5PMSM.ncd 
+xst -intstyle ise -ifn "E:/SUEN27/Vrtl5_PMSM/Top_5PMSM.xst" -ofn "E:/SUEN27/Vrtl5_PMSM/Top_5PMSM.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc main.ucf -p xc6slx25-ftg256-2 Top_5PMSM.ngc Top_5PMSM.ngd  
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc main.ucf -p xc6slx25-ftg256-2 Top_5PMSM.ngc Top_5PMSM.ngd  
+xst -intstyle ise -ifn "E:/SUEN27/Vrtl5_PMSM/Top_5PMSM.xst" -ofn "E:/SUEN27/Vrtl5_PMSM/Top_5PMSM.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc main.ucf -p xc6slx25-ftg256-2 Top_5PMSM.ngc Top_5PMSM.ngd  
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc main.ucf -p xc6slx25-ftg256-2 Top_5PMSM.ngc Top_5PMSM.ngd  
+map -intstyle ise -p xc6slx25-ftg256-2 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Top_5PMSM_map.ncd Top_5PMSM.ngd Top_5PMSM.pcf 
+par -w -intstyle ise -ol high -mt off Top_5PMSM_map.ncd Top_5PMSM.ncd Top_5PMSM.pcf 
+xst -intstyle ise -ifn "E:/SUEN27/Vrtl5_PMSM/Top_5PMSM.xst" -ofn "E:/SUEN27/Vrtl5_PMSM/Top_5PMSM.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc main.ucf -p xc6slx25-ftg256-2 Top_5PMSM.ngc Top_5PMSM.ngd  
+map -intstyle ise -p xc6slx25-ftg256-2 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Top_5PMSM_map.ncd Top_5PMSM.ngd Top_5PMSM.pcf 
+par -w -intstyle ise -ol high -mt off Top_5PMSM_map.ncd Top_5PMSM.ncd Top_5PMSM.pcf 
+trce -intstyle ise -v 3 -s 2 -n 3 -fastpaths -xml Top_5PMSM.twx Top_5PMSM.ncd -o Top_5PMSM.twr Top_5PMSM.pcf -ucf main.ucf 
+bitgen -intstyle ise -f Top_5PMSM.ut Top_5PMSM.ncd 
